@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">3686</journal-id><journal-id journal-id-type="pmc-domain">acsomega</journal-id><journal-title-group><journal-title>ACS Omega</journal-title><abbrev-journal-title>ACS Omega</abbrev-journal-title></journal-title-group><publisher><publisher-name>American Chemical Society</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC7191570</article-id><article-id pub-id-type="pmcaid">7191570</article-id><article-id pub-id-type="pmcaiid">7191570</article-id><article-id pub-id-type="pmid">32363266</article-id><article-id pub-id-type="doi">10.1021/acsomega.9b04361</article-id><title-group><article-title>Structure and Properties of Poly-α-olefins Containing
+Quaternary Carbon Centers</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Zhao</surname><given-names initials="R">Ruida</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Mi</surname><given-names initials="P">Puke</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Xu</surname><given-names initials="S">Sheng</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Dong</surname><given-names initials="S">Suqin</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib></contrib-group><aff id="aff1"><label>†</label>Shanghai
+Key Laboratory of Advanced Polymeric Materials, Key Laboratory for
+Ultrafine Materials of Ministry of Education, School of Materials
+Science and Engineering, East China University
+of Science and Technology, Shanghai 200237, China</aff><aff id="aff2"><label>‡</label>School
+of Chemical and Molecular Engineering, East
+China University of Science and Technology, Shanghai 200237, China</aff><author-notes><fn id="cor1"><label>*</label><p>Email: <email>pkmi@ecust.edu.cn</email>.</p></fn></author-notes><pub-date><day>13</day><month>4</month><year>2020</year></pub-date><volume>5</volume><issue>16</issue><fpage>9142</fpage><page-range>9142–9150</page-range><pub-history><event event-type="pmc-release"><date><day>1</day><month>5</month><year>2020</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2020 American Chemical Society</copyright-statement><license><license-p>This is an open access article published under an ACS AuthorChoice <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/page/policy/authorchoice_termsofuse.html" ext-link-type="uri">License</ext-link>, which permits copying and redistribution of the article or any adaptations for non-commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ao9b04361.pdf" content-type="pmc-pdf"><?cloudpmc-path 7c56/7191570/7abd52449e99/ao9b04361.pdf?><?cloudpmc-bucket app?><?size 1794387?></self-uri><abstract id="abstract1"><title>Abstract</title><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="ab-tgr1" xlink:href="ao9b04361_0009.jpg"><?cloudpmc-path blobs/7c56/7191570/2a47c852a098/ao9b04361_0009.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1120?><?original-width 1495?><?scaled-height 560?><?scaled-width 747?></graphic><p>In this paper, poly-α-olefins
+(PAO) containing quaternary
+carbon centers were prepared by two-step oligomerization using a metallocene
+catalyst followed by a Ziegler–Natta catalyst. First, the 1-decene
+dimer was oligomerized with [<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub>, and the effects of the oligomerization temperature, Al/Zr molar
+ratio, and catalyst loading on the oligomerization were investigated.
+In the second step, the obtained 1-decene dimers were copolymerized
+with 1-decene with TiCl<sub>4</sub>/Et<sub>2</sub>AlCl, and the effects
+of the catalysts, monomer/dimer ratio, and α-olefin species
+on the copolymerization were investigated. The composition and structure
+of the dimers and copolymerization products were characterized by
+gas chromatography (GC) and <sup>1</sup>H NMR and <sup>13</sup>C NMR
+spectroscopy. The results of GC and <sup>13</sup>C NMR analyses indicated
+that the metallocene catalyzed the formation of the 1-decene oligomerization
+product, resulting in the branched olefin dimer being the major product,
+and the existence of quaternary carbons in the 1-decene/1-decene dimer
+copolymerization product could also be found. The polymerization mechanism
+for the formation of the quaternary carbon centers is proposed. The
+1-decene/1-decene dimer copolymerization product containing quaternary
+carbon centers has a kinematic viscosity of 10.8 mm<sup>2</sup>/s
+at 100 °C, a viscosity index of 165, and a pour point of −52
+°C; thus, the product with quaternary carbon centers has a better
+viscosity–temperature performance and low-temperature fluidity
+than those of the 1-decene oligomerization product and typical PAO
+products, but the kinematic viscosity is similar.</p></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2019 Dec 19; Accepted 2020 Apr 2; Collection date 2020 Apr 28.</p></sec></notes></front><body><sec id="sec1" disp-level="1"><title>Introduction</title><p>The synthetic lubricating
+base oil poly-α-olefin (PAO) has
+the advantages of high viscosity index, excellent low-temperature
+performance, good high-temperature oxidation stability, minimal environmental
+impact, low energy consumption, and long working lifetime, and it
+is widely used in the automobile industry, machinery industry, and
+aerospace industry.<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref2" ref-type="bibr">2</xref></sup> The monomers used in the synthesis
+of PAO are mainly linear C8–C12 α-olefins, and of these,
+PAO synthesized from 1-decene shows the best performance. PAOs synthesized
+from linear α-olefins usually have a wide product distribution,
+and in practice, the α-olefin dimer has problems such as high
+volatility; therefore, dimers of the α-olefin are usually removed
+after the completion of polymerization.<sup><xref rid="ref3" ref-type="bibr">3</xref></sup> This not only increases processing costs but also leads to a substantial
+waste of valuable materials. Therefore, developing a method to prepare
+PAOs with excellent performance using α-olefin dimers as reactants
+is of great importance. Kissin and Schwab<sup><xref rid="ref4" ref-type="bibr">4</xref></sup> separated dimers and trimers from an α-olefin oligomerization
+product mixture, and the separated vinylidene-containing dimers and
+trimers were polymerized by a cationic catalyst. The obtained polymerization
+product had excellent performance, and approximately 80% of the components
+in the product were C40 hydrocarbons. Nifant’ev et al.<sup><xref rid="ref5" ref-type="bibr">5</xref></sup> validated the results reported by Yury, and the
+oligomerization products from the oligomer have a “star-branched
+configuration”, meaning that the hydrocarbons have one or two
+alkyl groups of 6–10 carbons each attached near the center
+of normal paraffin, such as a trimer of 1-decene, and star-branched
+oligomers containing a quaternary carbon center have been shown to
+have the best lubricating properties.<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref6" ref-type="bibr">6</xref>−<xref rid="ref8" ref-type="bibr">8</xref></sup> Nelson and Heckelsberg<sup><xref rid="ref9" ref-type="bibr">9</xref></sup> used a two-step
+method to obtain the product of this star-branched oligomer. In the
+first step, a mixture of 1-octene and 1-decene monomers was reacted
+using a ruthenium catalyst to produce C14 and C16 species as well
+as a C18 species with an internal olefin. In the second step, a C28–36
+olefin product containing a star-branched oligomer was obtained by
+the BF<sub>3</sub>-catalyzed polymerization of the internal olefin
+obtained in the first step, but the ratio of the conversion of the
+internal olefin formed in the first step to the internal olefin selectivity
+was relatively low. The performance of the polymerization product
+obtained from the second step was affected, and its viscosity index
+could only range from 105 to 134. Evans et al.<sup><xref rid="ref10" ref-type="bibr">10</xref></sup> and Vautravers et al.<sup><xref rid="ref11" ref-type="bibr">11</xref></sup> used
+different catalysts to obtain dimers of olefins. Blewett and Turner<sup><xref rid="ref12" ref-type="bibr">12</xref></sup> provided a process whereby the dimer fraction
+obtained from a boron-trifluoride-catalyzed oligomerization process
+is reacted with an α-olefin in the presence of a phosphoric-acid-modified
+boron trifluoride catalyst to produce higher oligomeric products typically
+having viscosities (210 °F) in the 4–8 centiStoke (cSt)
+range. Their research has shown us the possibility to use α-olefin
+dimers as reactants for further polymerization. Dong et al.<sup><xref rid="ref13" ref-type="bibr">13</xref></sup> used a metallocene catalyst followed by a Ziegler–Natta
+catalyst to prepare a single-component polymer with an α-olefin
+tetramer content of 89.6% by the oligomerization of an α-olefin
+dimer. The product was shown to have a star-branched structure and
+contain α-olefins with quaternary carbon centers. Sadjadi et
+al.<sup><xref rid="ref14" ref-type="bibr">14</xref></sup> used an AlCl<sub>3</sub>/H<sub>2</sub>O catalytic system to oligomerize 1-hexene, 1-octene, and 1-decene,
+and the relationship between the monomer of the PAO homopolymer and
+CH + CH<sub>2</sub>/CH<sub>3</sub> (S1/S2, the ratio of peak areas
+in the <sup>1</sup>H NMR spectrum) was found by molecular weight analysis
+of the product, and this result provides a new platform for considering
+the relationships among the PAO molecular structure, the composition,
+and the performance. At present, there are few studies on α-olefin
+monomer/dimer copolymerization, and there are few studies on the relationships
+among the catalytic method, the PAO microstructure, and the properties
+of the product.</p><p>In this paper, vinylidene-containing 1-decene
+dimers were oligomerized
+by [<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub> and then the obtained 1-decene
+dimers were copolymerized with 1-decene with TiCl<sub>4</sub>/Et<sub>2</sub>AlCl, thus providing a method for synthesizing PAOs containing
+quaternary carbon centers using an α-olefin dimer as a reactant.
+The relationships among the product composition, structure, and properties
+were investigated. Further research results suggested that the good
+viscosity–temperature performance and the excellent low-temperature
+fluidity of the 1-decene/1-decene dimer copolymerization product can
+be attributed to the presence of quaternary carbon centers. The polymerization
+mechanism to form the quaternary carbon centers is proposed according
+to the gas chromatography (GC), <sup>1</sup>H NMR, and <sup>13</sup>C NMR characterization results.</p></sec><sec id="sec2" disp-level="1"><title>Results and Discussion</title><sec id="sec2.1" disp-level="2"><title>Effect
+of Reaction Conditions on the Oligomerization of 1-Decene</title><p>The effects of the oligomerization conditions on the oligomerization
+of 1-decene were investigated. The results are presented in <xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref>. Since the catalyst
+occlusion angle α is only 89.9°,<sup><xref rid="ref15" ref-type="bibr">15</xref></sup> it can be regarded as an open structure, indicating there is substantial
+space around the active center for polymerization and that the 1-decene
+monomer can freely coordinate in this large space. This leads to a
+relatively high conversion rate and dimerization selectivity.<sup><xref rid="ref16" ref-type="bibr">16</xref></sup></p><table-wrap id="tbl1" position="float"><?disp-level 3?><label>Table 1</label><caption><title>Effect of Conditions
+on the Oligomerization
+of 1-Decene<xref rid="t1fn1" ref-type="table-fn"><sup>a</sup></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">run</th><th style="border:none;" align="center" colspan="1" rowspan="1">catalyst loading
+(μmol)</th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic>n</italic>Al/<italic>n</italic>Zr</th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic>T</italic> (°C)</th><th style="border:none;" align="center" colspan="1" rowspan="1">conversion
+rate (%)</th><th style="border:none;" align="center" colspan="1" rowspan="1">dimer in products (wt %)</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="center" colspan="1" rowspan="1">10</td><td style="border:none;" align="center" colspan="1" rowspan="1">300</td><td style="border:none;" align="center" colspan="1" rowspan="1">70</td><td style="border:none;" align="center" colspan="1" rowspan="1">84.3</td><td style="border:none;" align="center" colspan="1" rowspan="1">68.6</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">2</td><td style="border:none;" align="center" colspan="1" rowspan="1">30</td><td style="border:none;" align="center" colspan="1" rowspan="1">300</td><td style="border:none;" align="center" colspan="1" rowspan="1">70</td><td style="border:none;" align="center" colspan="1" rowspan="1">84.4</td><td style="border:none;" align="center" colspan="1" rowspan="1">70.5</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">3</td><td style="border:none;" align="center" colspan="1" rowspan="1">50</td><td style="border:none;" align="center" colspan="1" rowspan="1">300</td><td style="border:none;" align="center" colspan="1" rowspan="1">70</td><td style="border:none;" align="center" colspan="1" rowspan="1">89.4</td><td style="border:none;" align="center" colspan="1" rowspan="1">72.6</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">4</td><td style="border:none;" align="center" colspan="1" rowspan="1">90</td><td style="border:none;" align="center" colspan="1" rowspan="1">300</td><td style="border:none;" align="center" colspan="1" rowspan="1">70</td><td style="border:none;" align="center" colspan="1" rowspan="1">88.5</td><td style="border:none;" align="center" colspan="1" rowspan="1">82.3</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">5</td><td style="border:none;" align="center" colspan="1" rowspan="1">90</td><td style="border:none;" align="center" colspan="1" rowspan="1">200</td><td style="border:none;" align="center" colspan="1" rowspan="1">70</td><td style="border:none;" align="center" colspan="1" rowspan="1">80.3</td><td style="border:none;" align="center" colspan="1" rowspan="1">81.9</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">6</td><td style="border:none;" align="center" colspan="1" rowspan="1">90</td><td style="border:none;" align="center" colspan="1" rowspan="1">100</td><td style="border:none;" align="center" colspan="1" rowspan="1">70</td><td style="border:none;" align="center" colspan="1" rowspan="1">77.2</td><td style="border:none;" align="center" colspan="1" rowspan="1">81.6</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">7</td><td style="border:none;" align="center" colspan="1" rowspan="1">90</td><td style="border:none;" align="center" colspan="1" rowspan="1">50</td><td style="border:none;" align="center" colspan="1" rowspan="1">70</td><td style="border:none;" align="center" colspan="1" rowspan="1">76.6</td><td style="border:none;" align="center" colspan="1" rowspan="1">80.6</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">8</td><td style="border:none;" align="center" colspan="1" rowspan="1">90</td><td style="border:none;" align="center" colspan="1" rowspan="1">50</td><td style="border:none;" align="center" colspan="1" rowspan="1">80</td><td style="border:none;" align="center" colspan="1" rowspan="1">83.4</td><td style="border:none;" align="center" colspan="1" rowspan="1">82.9</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">9</td><td style="border:none;" align="center" colspan="1" rowspan="1">90</td><td style="border:none;" align="center" colspan="1" rowspan="1">50</td><td style="border:none;" align="center" colspan="1" rowspan="1">90</td><td style="border:none;" align="center" colspan="1" rowspan="1">56.8</td><td style="border:none;" align="center" colspan="1" rowspan="1">87.0</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">10</td><td style="border:none;" align="center" colspan="1" rowspan="1">90</td><td style="border:none;" align="center" colspan="1" rowspan="1">50</td><td style="border:none;" align="center" colspan="1" rowspan="1">100</td><td style="border:none;" align="center" colspan="1" rowspan="1">36.9</td><td style="border:none;" align="center" colspan="1" rowspan="1">89.2</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p>Catalyst, [<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub>. Reaction conditions: 1-decene, 50
+mL; time, 3 h; and cocatalyst,
+methylaluminoxane (MAO).</p></fn></table-wrap-foot></table-wrap><p>As the catalyst loading was increased, the 1-decene monomer conversion
+rate and the dimer ratio increased gradually because the number of
+available catalytic active sites increased (<xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref>, runs 1–4). As the number of catalytic
+active sites increased, a greater number of 1-decene monomers can
+initiate polymerization, resulting in shorter molecular chains and
+lower molecular weight. As the molar ratio of Al/Zr increases, the
+content of alkyl aluminum in the MAO increases, a great number of
+stable active sites can form in the catalytic system and the monomer
+conversion increases. MAO itself is also a chain-transfer agent, and
+excess MAO will hinder the formation of Zr active sites. For the above
+two reasons, the increase in the proportion of dimers formed was not
+significant when excess MAO was added (<xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref>, runs 4–7). Increasing the temperature
+caused the chain-transfer rate to increase, which facilitates the
+diffusion and oligomerization of the monomer. When the temperature
+was further increased, the conversion rate decreased (<xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref>, runs 7–10). The active
+site of the catalyst is gradually deactivated due to excessive temperature.
+Therefore, as long as the catalyst is thermally stable, suitable increases
+in temperature will facilitate the oligomerization of the monomer.</p></sec><sec id="sec2.2" disp-level="2"><title>Structural Analysis of the α-Olefin Dimer</title><p>Under
+optimal reaction conditions, the metallocene ([<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub>) catalyzed the oligomerization of α-olefins to afford
+a mixture of the corresponding oligomers, and after distillation under
+reduced pressure to remove the dimer, the content and structure of
+the dimer were determined. The results are shown in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>–<xref rid="fig3" ref-type="fig">3</xref>.</p><fig id="fig1" position="float"><?disp-level 3?><label>Figure 1</label><caption><p>GC chromatogram of the 1-decene dimer.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="ao9b04361_0001.jpg"><?cloudpmc-path blobs/7c56/7191570/d1f3ef7ae619/ao9b04361_0001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1328?><?original-width 1600?><?scaled-height 664?><?scaled-width 800?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao9b04361_0001.gif"><?cloudpmc-path blobs/7c56/7191570/01b222d3f401/ao9b04361_0001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><fig id="fig3" position="float"><?disp-level 3?><label>Figure 3</label><caption><p>(a–c) Three different
+structures of 1-decene olefin dimers.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="ao9b04361_0003.jpg"><?cloudpmc-path blobs/7c56/7191570/2d045cac1664/ao9b04361_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1931?><?original-width 2400?><?scaled-height 668?><?scaled-width 830?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao9b04361_0003.gif"><?cloudpmc-path blobs/7c56/7191570/2de1b2bbfe37/ao9b04361_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>As seen from the analysis in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>, distilling the oligomer mixture under reduced pressure
+afforded a small amount (3.6%) of 1-decene trimer (C30) in addition
+to the 1-decene dimer (C20). The unsaturated C20 olefins accounted
+for 91.3% of the material, and saturated alkanes (which were not affected
+by the second polymerization) accounted for 5.1% of the material.
+The 1-olefins and isomerized C20 olefins can be used for further polymerization.</p><p><xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref> shows the <sup>13</sup>C NMR spectrum of the dimer (C20) obtained by the oligomerization
+of 1-decene. The <sup>13</sup>C NMR spectrum shows that three distinct
+1-decene dimers (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>a–c) were formed by catalytic [<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub>, and they each contain a double bond
+that can be used for the second step of the copolymerization with
+1-decene, which is consistent with the results of GC and <sup>1</sup>H NMR (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acsomega.9b04361/suppl_file/ao9b04361_si_001.pdf" ext-link-type="uri">Figure S1</ext-link>, Supporting Information).
+Combined with the GC results, the alkane accounts for a small amount
+of the dimer and does not affect the subsequent polymerization with
+TiCl<sub>4</sub>/Et<sub>2</sub>AlCl. Therefore, there will be no further
+discussion of the alkane dimers. According to the integration of the
+quantitative carbon spectrum, the a/b/c ratio is 1:0.05:0.04, and
+the 1-olefin dimer (dimer (a)) accounts for an extremely large proportion
+of the dimers obtained by oligomerization of 1-decene using [<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub>. Based on the above analysis, the
+contents of the dimers are presented in <xref rid="tbl2" ref-type="table">Table <xref rid="tbl2" ref-type="table">2</xref></xref>. When a conversion rate of &gt;83% is maintained,
+the dimerization selectivity is &gt;82% and the 1-olefin dimer accounts
+for &gt;88% of the product. This indicates that the metallocene catalyst
+([<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub>) is a highly selective dimerization
+catalyst under the developed conditions, the product uniformity is
+high, and the structure is quite regular, making the oligomerization
+dimers an ideal raw material for preparing lubricating base oil.</p><fig id="fig2" position="float"><?disp-level 3?><label>Figure 2</label><caption><p><sup>13</sup>C NMR spectrum of C20.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="ao9b04361_0002.jpg"><?cloudpmc-path blobs/7c56/7191570/28dcf84ce543/ao9b04361_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1366?><?original-width 1960?><?scaled-height 546?><?scaled-width 784?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao9b04361_0002.gif"><?cloudpmc-path blobs/7c56/7191570/928d040208c3/ao9b04361_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><table-wrap id="tbl2" position="float"><?disp-level 3?><label>Table 2</label><caption><title>Oligomerization of α-Olefin
+and Proportions of Dimers<xref rid="t2fn1" ref-type="table-fn"><sup>a</sup></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">α-olefin</th><th style="border:none;" align="center" colspan="1" rowspan="1">conv. after 3 h, (%)</th><th style="border:none;" align="center" colspan="1" rowspan="1">dimer in products (wt %)<xref rid="t2fn2" ref-type="table-fn"><sup>b</sup></xref></th><th style="border:none;" align="center" colspan="1" rowspan="1">dimer in the separator (wt %)<xref rid="t2fn5" ref-type="table-fn"><sup>c</sup></xref></th><th style="border:none;" align="center" colspan="1" rowspan="1">1-olefin in
+the dimer (wt %)<xref rid="t2fn3" ref-type="table-fn"><sup>d</sup></xref></th><th style="border:none;" align="center" colspan="1" rowspan="1">1-olefin in the separator (wt %)<xref rid="t2fn4" ref-type="table-fn"><sup>e</sup></xref></th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">1-decene</td><td style="border:none;" align="left" colspan="1" rowspan="1">83.4</td><td style="border:none;" align="left" colspan="1" rowspan="1">82.9</td><td style="border:none;" align="left" colspan="1" rowspan="1">96.4</td><td style="border:none;" align="left" colspan="1" rowspan="1">91.7</td><td style="border:none;" align="left" colspan="1" rowspan="1">88.4</td></tr></tbody></table><table-wrap-foot><fn id="t2fn1"><label>a</label><p>Reactionconditions: α-olefin,
+50 mL; metallocene catalyst, 90 μmol; <italic>n</italic>Al/<italic>n</italic>Zr= 50:1; <italic>T</italic>, 80 °C; and <italic>t</italic>, 3 h.</p></fn><fn id="t2fn2"><label>b</label><p>Determined by GC.</p></fn><fn id="t2fn5"><label>c</label><p>Determined by GC.</p></fn><fn id="t2fn3"><label>d</label><p>Determined by <sup>13</sup>C NMR
+spectrocopy.</p></fn><fn id="t2fn4"><label>e</label><p><italic>e</italic> = c × d.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec2.3" disp-level="2"><title>α-Olefin
+Monomer/Dimer Copolymerization</title><p>The effects
+of the α-olefin species on the results of the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed α-olefin monomer/dimer copolymerization
+were investigated, and the properties of the copolymerization products
+were compared with those of typical PAOs. When the reactants are 1-hexene,
+1-octene, 1-decene, and their dimers, the copolymerization products
+all show relatively high viscosity index values and conversion rates
+(<xref rid="tbl3" ref-type="table">Table <xref rid="tbl3" ref-type="table">3</xref></xref>, runs 1–3).
+The kinematic viscosity of the copolymer of the 1-decene/1-decene
+dimer at 100 °C is significantly higher than those of the products
+obtained from 1-hexene and 1-octene. This is because the copolymer
+of 1-decene has longer branches. As the interactions between the molecules
+and the adhesion between the liquid and the solid wall increase, the
+difference between the moving speeds of the inner and outer layers
+increases and the frictional resistance between adjacent liquid layers
+increases, which leads to an increase in the viscosity.<sup><xref rid="ref17" ref-type="bibr">17</xref></sup> The product of the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed monomer/dimer copolymerization of 1-hexene and 1-octene
+has a higher viscosity index than that of the typical PAO6<sup>3</sup> (<xref rid="tbl3" ref-type="table">Table <xref rid="tbl3" ref-type="table">3</xref></xref>, runs 1,
+2, and 4). When the kinematic viscosity is similar, the low-temperature
+fluidity is significantly improved (<xref rid="tbl3" ref-type="table">Table <xref rid="tbl3" ref-type="table">3</xref></xref>, runs 2 and 4). Due to the presence of quaternary
+carbon centers, oligomers with a lower polymerization degree have
+a smaller radius of gyration than that of oligomers with a higher
+polymerization degree and will have a greater impact on the low-temperature
+fluidity of the PAOs. 1-Octene PAOs have more trimer and tetramer
+contents than those of 1-hexene PAOs, which can better improve the
+low-temperature fluidity and lead to a lower pour point for the same
+viscosity grade (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acsomega.9b04361/suppl_file/ao9b04361_si_001.pdf" ext-link-type="uri">Figure S2</ext-link>, Supporting
+Information). The 1-decene/1-decene dimer copolymerization product
+also showed a higher viscosity index and lower pour point than those
+of the typical PAO10<sup>3</sup> (<xref rid="tbl3" ref-type="table">Table <xref rid="tbl3" ref-type="table">3</xref></xref>, runs 3 and 5). In conclusion, the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed α-olefin monomer/dimer
+copolymerization products have excellent performance, a high viscosity
+index, and a low pour point and can be used as a high-quality lubricant
+base oil.</p><table-wrap id="tbl3" position="float"><?disp-level 3?><label>Table 3</label><caption><title>Effect of the α-Olefin Species
+on the α-Olefin Monomer/Dimer Copolymerization<xref rid="t3fn1" ref-type="table-fn"><sup>a</sup></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">run</th><th style="border:none;" align="center" colspan="1" rowspan="1">catalyst</th><th style="border:none;" align="center" colspan="1" rowspan="1">α-olefin</th><th style="border:none;" align="center" colspan="1" rowspan="1">KV<sup>100</sup> (cSt)</th><th style="border:none;" align="center" colspan="1" rowspan="1">viscosity index</th><th style="border:none;" align="center" colspan="1" rowspan="1">conversion
+rate (%)</th><th style="border:none;" align="center" colspan="1" rowspan="1">PP (°C)</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">TiCl<sub>4</sub>/Et<sub>2</sub>AlCl</td><td style="border:none;" align="left" colspan="1" rowspan="1">1-hexene</td><td style="border:none;" align="center" colspan="1" rowspan="1">5.0</td><td style="border:none;" align="center" colspan="1" rowspan="1">183</td><td style="border:none;" align="center" colspan="1" rowspan="1">84.3</td><td style="border:none;" align="center" colspan="1" rowspan="1">–54</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">TiCl<sub>4</sub>/Et<sub>2</sub>AlCl</td><td style="border:none;" align="left" colspan="1" rowspan="1">1-octene</td><td style="border:none;" align="center" colspan="1" rowspan="1">5.4</td><td style="border:none;" align="center" colspan="1" rowspan="1">190</td><td style="border:none;" align="center" colspan="1" rowspan="1">81.2</td><td style="border:none;" align="center" colspan="1" rowspan="1">–60</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">TiCl<sub>4</sub>/Et<sub>2</sub>AlCl</td><td style="border:none;" align="left" colspan="1" rowspan="1">1-decene</td><td style="border:none;" align="center" colspan="1" rowspan="1">10.8</td><td style="border:none;" align="center" colspan="1" rowspan="1">165</td><td style="border:none;" align="center" colspan="1" rowspan="1">70.7</td><td style="border:none;" align="center" colspan="1" rowspan="1">–52</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1">PAO6<sup>3</sup></td><td style="border:none;" align="center" colspan="1" rowspan="1">5.9</td><td style="border:none;" align="center" colspan="1" rowspan="1">139</td><td style="border:none;" align="center" colspan="1" rowspan="1"> </td><td style="border:none;" align="center" colspan="1" rowspan="1">–54</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1">PAO10<sup>3</sup></td><td style="border:none;" align="center" colspan="1" rowspan="1">10.1</td><td style="border:none;" align="center" colspan="1" rowspan="1">133</td><td style="border:none;" align="center" colspan="1" rowspan="1"> </td><td style="border:none;" align="center" colspan="1" rowspan="1">–45</td></tr></tbody></table><table-wrap-foot><fn id="t3fn1"><label>a</label><p>Runs 1–3: TiCl<sub>4</sub> =
+4 wt %; <italic>V</italic> (solvent)/<italic>V</italic> (α-olefin)
+= 1:4; mol (dimer)/mol (monomer) = 1:2; <italic>n</italic>Al/<italic>n</italic>Ti = 0.5; reaction temperature, 60 °C; and reaction
+time, 4 h.</p></fn></table-wrap-foot></table-wrap><p><xref rid="tbl4" ref-type="table">Table <xref rid="tbl4" ref-type="table">4</xref></xref> shows the
+viscosity–temperature performance and pour point data of the
+products of the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed copolymerization
+reactions with different ratios of the 1-decene/1-decene dimer. Also,
+the experiments were also carried out using AlCl<sub>3</sub> as the
+catalyst for comparison. In general, the viscosity index of the 1-decene/1-decene
+dimer copolymer obtained with catalytic TiCl<sub>4</sub>/Et<sub>2</sub>AlCl is higher than that of the product obtained with AlCl<sub>3</sub> and the low-temperature fluidity is better. This is because the
+coordination polymerization process with the Ziegler–Natta
+catalyst has stereotactic selectivity, resulting in a product with
+higher stereoregularity.</p><table-wrap id="tbl4" position="float"><?disp-level 3?><label>Table 4</label><caption><title>Effect of the C20/C10
+Ratio on the
+Copolymerization Results<xref rid="t4fn1" ref-type="table-fn"><sup>a</sup></xref><sup>,</sup><xref rid="t4fn2" ref-type="table-fn"><sup>b</sup></xref><sup>,</sup><xref rid="t4fn3" ref-type="table-fn"><sup>c</sup></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="char" char=":" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">run</th><th style="border:none;" align="center" colspan="1" rowspan="1">catalyst</th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic>m</italic> (dimer)/<italic>m</italic> (monomer)</th><th style="border:none;" align="center" colspan="1" rowspan="1">conversion rate (%)</th><th style="border:none;" align="center" colspan="1" rowspan="1">KV<sup>100</sup> (cSt)</th><th style="border:none;" align="center" colspan="1" rowspan="1">viscosity index</th><th style="border:none;" align="center" colspan="1" rowspan="1">PP (°C)</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">TiCl<sub>4</sub>/Et<sub>2</sub>AlCl</td><td style="border:none;" align="center" colspan="1" rowspan="1">1:0</td><td style="border:none;" align="center" colspan="1" rowspan="1">72.2</td><td style="border:none;" align="center" colspan="1" rowspan="1">6.3</td><td style="border:none;" align="center" colspan="1" rowspan="1">144</td><td style="border:none;" align="center" colspan="1" rowspan="1">–62</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">TiCl<sub>4</sub>/Et<sub>2</sub>AlCl</td><td style="border:none;" align="center" colspan="1" rowspan="1">2:1</td><td style="border:none;" align="center" colspan="1" rowspan="1">64.5</td><td style="border:none;" align="center" colspan="1" rowspan="1">7.0</td><td style="border:none;" align="center" colspan="1" rowspan="1">162</td><td style="border:none;" align="center" colspan="1" rowspan="1">–58</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">TiCl<sub>4</sub>/Et<sub>2</sub>AlCl</td><td style="border:none;" align="center" colspan="1" rowspan="1">1:1</td><td style="border:none;" align="center" colspan="1" rowspan="1">61.5</td><td style="border:none;" align="center" colspan="1" rowspan="1">7.7</td><td style="border:none;" align="center" colspan="1" rowspan="1">167</td><td style="border:none;" align="center" colspan="1" rowspan="1">–58</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">TiCl<sub>4</sub>/Et<sub>2</sub>AlCl</td><td style="border:none;" align="center" colspan="1" rowspan="1">1:2</td><td style="border:none;" align="center" colspan="1" rowspan="1">70.7</td><td style="border:none;" align="center" colspan="1" rowspan="1">10.8</td><td style="border:none;" align="center" colspan="1" rowspan="1">165</td><td style="border:none;" align="center" colspan="1" rowspan="1">–52</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1">TiCl<sub>4</sub>/Et<sub>2</sub>AlCl</td><td style="border:none;" align="center" colspan="1" rowspan="1">1:3</td><td style="border:none;" align="center" colspan="1" rowspan="1">59.7</td><td style="border:none;" align="center" colspan="1" rowspan="1">12.7</td><td style="border:none;" align="center" colspan="1" rowspan="1">175</td><td style="border:none;" align="center" colspan="1" rowspan="1">–50</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">6</td><td style="border:none;" align="left" colspan="1" rowspan="1">TiCl<sub>4</sub>/Et<sub>2</sub>AlCl</td><td style="border:none;" align="center" colspan="1" rowspan="1">0:1</td><td style="border:none;" align="center" colspan="1" rowspan="1">67.9</td><td style="border:none;" align="center" colspan="1" rowspan="1">26.0</td><td style="border:none;" align="center" colspan="1" rowspan="1">169</td><td style="border:none;" align="center" colspan="1" rowspan="1">–31</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">7</td><td style="border:none;" align="left" colspan="1" rowspan="1">TiCl<sub>4</sub>/Et<sub>2</sub>AlCl</td><td style="border:none;" align="center" colspan="1" rowspan="1">0:1</td><td style="border:none;" align="center" colspan="1" rowspan="1">55.4</td><td style="border:none;" align="center" colspan="1" rowspan="1">12.2</td><td style="border:none;" align="center" colspan="1" rowspan="1">163</td><td style="border:none;" align="center" colspan="1" rowspan="1">–44</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">8</td><td style="border:none;" align="left" colspan="1" rowspan="1">AlCl<sub>3</sub></td><td style="border:none;" align="center" colspan="1" rowspan="1">1:0</td><td style="border:none;" align="center" colspan="1" rowspan="1">88.2</td><td style="border:none;" align="center" colspan="1" rowspan="1">8.9</td><td style="border:none;" align="center" colspan="1" rowspan="1">141</td><td style="border:none;" align="center" colspan="1" rowspan="1">–46</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">9</td><td style="border:none;" align="left" colspan="1" rowspan="1">AlCl<sub>3</sub></td><td style="border:none;" align="center" colspan="1" rowspan="1">2:1</td><td style="border:none;" align="center" colspan="1" rowspan="1">70.5</td><td style="border:none;" align="center" colspan="1" rowspan="1">10.2</td><td style="border:none;" align="center" colspan="1" rowspan="1">152</td><td style="border:none;" align="center" colspan="1" rowspan="1">–42</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">10</td><td style="border:none;" align="left" colspan="1" rowspan="1">AlCl<sub>3</sub></td><td style="border:none;" align="center" colspan="1" rowspan="1">1:1</td><td style="border:none;" align="center" colspan="1" rowspan="1">78.4</td><td style="border:none;" align="center" colspan="1" rowspan="1">10.0</td><td style="border:none;" align="center" colspan="1" rowspan="1">136</td><td style="border:none;" align="center" colspan="1" rowspan="1">–42</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">11</td><td style="border:none;" align="left" colspan="1" rowspan="1">AlCl<sub>3</sub></td><td style="border:none;" align="center" colspan="1" rowspan="1">1:2</td><td style="border:none;" align="center" colspan="1" rowspan="1">88.3</td><td style="border:none;" align="center" colspan="1" rowspan="1">10.4</td><td style="border:none;" align="center" colspan="1" rowspan="1">137</td><td style="border:none;" align="center" colspan="1" rowspan="1">–41</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">12</td><td style="border:none;" align="left" colspan="1" rowspan="1">AlCl<sub>3</sub></td><td style="border:none;" align="center" colspan="1" rowspan="1">1:3</td><td style="border:none;" align="center" colspan="1" rowspan="1">76.7</td><td style="border:none;" align="center" colspan="1" rowspan="1">10.2</td><td style="border:none;" align="center" colspan="1" rowspan="1">132</td><td style="border:none;" align="center" colspan="1" rowspan="1">–41</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">13</td><td style="border:none;" align="left" colspan="1" rowspan="1">AlCl<sub>3</sub></td><td style="border:none;" align="center" colspan="1" rowspan="1">0:1</td><td style="border:none;" align="center" colspan="1" rowspan="1">81.5</td><td style="border:none;" align="center" colspan="1" rowspan="1">10.5</td><td style="border:none;" align="center" colspan="1" rowspan="1">126</td><td style="border:none;" align="center" colspan="1" rowspan="1">–41</td></tr></tbody></table><table-wrap-foot><fn id="t4fn1"><label>a</label><p>Runs 1–6: TiCl<sub>4</sub> = 4 wt %; <italic>V</italic> (solvent)/<italic>V</italic> (1-decene)
+= 1:4; <italic>n</italic>Al/<italic>n</italic>Ti = 0.5; reaction temperature,
+60 °C; and reaction time, 4 h.</p></fn><fn id="t4fn2"><label>b</label><p>Runs 7: TiCl<sub>4</sub> = 2.5 wt
+%; <italic>V</italic> (solvent)/<italic>V</italic> (1-decene) = 1:4; <italic>n</italic>Al/<italic>n</italic>Ti = 0.5; reaction temperature, 80
+°C; and reaction time, 4 h.</p></fn><fn id="t4fn3"><label>c</label><p>Runs 8–13: AlCl<sub>3</sub> = 4 wt %; <italic>V</italic> (solvent)/<italic>V</italic> (1-decene)
+= 1:4; reaction temperature, 60 °C; and reaction time, 4 h.</p></fn></table-wrap-foot></table-wrap><p>The effects of the 1-decene/1-decene
+dimer ratio on the viscosity–temperature
+performance and pour point data of the products obtained with catalytic
+TiCl<sub>4</sub>/Et<sub>2</sub>AlCl are presented in <xref rid="tbl4" ref-type="table">Table <xref rid="tbl4" ref-type="table">4</xref></xref>, runs 1–7. When the
+kinematic viscosities of the products at 100 °C are similar,
+the viscosity index of the polymerization product obtained using the
+1-olefin dimer as the reactant (<xref rid="tbl4" ref-type="table">Table <xref rid="tbl4" ref-type="table">4</xref></xref>, run 3) is higher than that of the 1-decene oligomerization
+product (<xref rid="tbl4" ref-type="table">Table <xref rid="tbl4" ref-type="table">4</xref></xref>, run
+5), and the pour point of the product obtained in run 3 is lower than
+that of the oligomerization product. The improvements in the viscosity–temperature
+behavior and the low-temperature fluidity are related to the microstructure
+of the polymerization product.<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref7" ref-type="bibr">7</xref>−<xref rid="ref9" ref-type="bibr">9</xref>,<xref rid="ref13" ref-type="bibr">13</xref></sup> As the content of 1-olefin dimer
+in the reaction mixture decreases, the kinematic viscosity at 100
+°C and the pour point of the product obtained with catalytic
+TiCl<sub>4</sub>/Et<sub>2</sub>AlCl increase (<xref rid="tbl4" ref-type="table">Table <xref rid="tbl4" ref-type="table">4</xref></xref>, runs 1–6). The steric hindrance
+causes 1-decene to polymerize to a higher degree than that seen with
+the 1-decene dimer, and it leads to an increase in the degree of polymerization
+and the molecular weight of the product, causing the kinematic viscosity
+to increase and the low-temperature fluidity to decrease. As the 1-olefin
+dimer content in the reaction mixture decreased, the viscosity index
+of the product tended to increase, which is caused by the increase
+in the viscosity index that occurs as the product’s kinematic
+viscosity increases<sup><xref rid="ref18" ref-type="bibr">18</xref>,<xref rid="ref19" ref-type="bibr">19</xref></sup> (<xref rid="tbl4" ref-type="table">Table <xref rid="tbl4" ref-type="table">4</xref></xref>, runs 2–5).</p><p>The performance
+data of the AlCl<sub>3</sub>-catalyzed 1-decene/1-decene
+dimer copolymerization products are shown in <xref rid="tbl4" ref-type="table">Table <xref rid="tbl4" ref-type="table">4</xref></xref>, runs 8–13. The rapid chain transfer
+in the process of AlCl<sub>3</sub>-catalyzed polymerization and its
+resulting “light polymer” have a significant impact
+on the copolymerization products of the 1-decene/1-decene dimer.<sup><xref rid="ref20" ref-type="bibr">20</xref>,<xref rid="ref21" ref-type="bibr">21</xref></sup> Due to the presence of the block dimer in the PAO, the copolymerization
+products with different 1-decene/1-decene dimer ratios have different
+viscosity indexes. These phenomena are worthy of more experimental
+and theoretical research in subsequent work. In conclusion, TiCl<sub>4</sub>/Et<sub>2</sub>AlCl is the more suitable catalyst to copolymerize
+the 1-decene/1-decene dimer than AlCl<sub>3</sub> because of the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed products’ better viscosity–temperature
+performance and low-temperature fluidity.</p></sec><sec id="sec2.4" disp-level="2"><title>Structure and Properties
+of 1-Decene/1-Decene Dimer Copolymerization
+Products</title><p><xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref> shows the GC chromatograph of the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed 1-decene/1-decene dimer copolymerization product.
+After distillation under reduced pressure, the obtained product contained
+almost no dimer. The peak at 19.23 min can be attributed to the 1-decene
+trimer, and the peak at 24.188 min can be attributed to the 1-decene
+tetramer. The pentamer and hexamer correspond to the peaks at 27.491
+and 30.185 min, respectively. The main components in the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed 1-decene/1-decene dimer copolymerization
+product are trimers and tetramers.</p><fig id="fig4" position="float"><?disp-level 3?><label>Figure 4</label><caption><p>GC chromatograph of the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed
+C20/C10 copolymerization product. Polymerization conditions: TiCl<sub>4</sub> = 4 wt %; <italic>V</italic> (solvent)/<italic>V</italic> (1-decene) = 1:4; <italic>m</italic> (C20)/<italic>m</italic> (C10)
+= 1:2; <italic>n</italic>Al/<italic>n</italic>Ti = 0.5; reaction temperature,
+60 °C; and reaction time, 4 h.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="ao9b04361_0004.jpg"><?cloudpmc-path blobs/7c56/7191570/dad3d7137071/ao9b04361_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 2012?><?original-width 2400?><?scaled-height 684?><?scaled-width 816?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao9b04361_0004.gif"><?cloudpmc-path blobs/7c56/7191570/cc66bd8d8d43/ao9b04361_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The <sup>13</sup>C NMR spectrum of the product (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>) showed that the trimer and
+tetramer were obtained in the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed
+1-decene/1-decene dimer copolymerization (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>). There are four main trimer and tetramer
+structures: olefins and alkanes with a head-to-tail structure and
+olefins and alkanes with a star-branched structures containing a quaternary
+carbon. The chemical shift of the quaternary carbon in the 1-decene
+trimer alkane is 30.95 ppm, the chemical shift of the methyl branched-CH<sub>3</sub> connected to the quaternary carbon is 25.78 ppm, and the
+chemical shifts of the α-CH<sub>2</sub> and β-CH<sub>2</sub> groups connected to the quaternary carbon are 39.40 and 23.98 ppm,
+respectively. The quaternary carbon in the star-branched 1-decene
+trimer olefin has a chemical shift of 27.88 ppm due to the presence
+of the double bond. The chemical shifts of the remaining carbons are
+similar to those in the corresponding alkane structures. The chemical
+shifts of α-CH<sub>2</sub> connected to CH groups in 1-decene
+tetramer alkanes are 45.68 and 36.87 ppm. The chemical shifts of the
+quaternary carbon and −CH<sub>3</sub> group carbon in the 1-decene
+star-branched tetramer olefin are 27.38 and 25.89 ppm, respectively,
+due to the presence of double bonds, and the chemical shifts of the
+remaining carbons are also similar to those of the corresponding alkane.</p><fig id="fig5" position="float"><?disp-level 3?><label>Figure 5</label><caption><p><sup>13</sup>C NMR spectrum of the TiCl<sub>4</sub>/-Et<sub>2</sub>AlCl-catalyzed
+copolymerization products.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr5" xlink:href="ao9b04361_0005.jpg"><?cloudpmc-path blobs/7c56/7191570/043ca65f3cf4/ao9b04361_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1731?><?original-width 2510?><?scaled-height 494?><?scaled-width 717?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao9b04361_0005.gif"><?cloudpmc-path blobs/7c56/7191570/a83cd516ada2/ao9b04361_0005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><fig id="fig6" position="float"><?disp-level 3?><label>Figure 6</label><caption><p>(a) Trimer
+in the C20/C10 copolymerization product mixture obtained
+with catalytic TiCl<sub>4</sub>/Et<sub>2</sub>AlCl. (b) Tetramer in
+the C20/C10 copolymerization product mixture obtained with catalytic
+TiCl<sub>4</sub>/Et<sub>2</sub>AlCl. Polymerization conditions: TiCl<sub>4</sub> = 4 wt %; <italic>V</italic> (solvent)/<italic>V</italic> (1-decene) = 1:4; <italic>m</italic> (C20)/<italic>m</italic> (C10)
+= 1:2; <italic>n</italic>Al/<italic>n</italic>Ti = 0.5; reaction temperature,
+60 °C; and reaction time, 4 h.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr6" xlink:href="ao9b04361_0006.jpg"><?cloudpmc-path blobs/7c56/7191570/3d7d347f5689/ao9b04361_0006.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 4831?><?original-width 2400?><?scaled-height 1550?><?scaled-width 770?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao9b04361_0006.gif"><?cloudpmc-path blobs/7c56/7191570/8e4d17e1858d/ao9b04361_0006.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The <sup>13</sup>C NMR spectrum shows that one of the products
+of the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed 1-decene/1-decene
+dimer copolymerization contains a quaternary carbon center. This quaternary
+carbon will cause the product to have excellent viscosity–temperature
+performance and a low pour point<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref7" ref-type="bibr">7</xref>−<xref rid="ref9" ref-type="bibr">9</xref>,<xref rid="ref13" ref-type="bibr">13</xref></sup> (<xref rid="tbl4" ref-type="table">Table <xref rid="tbl4" ref-type="table">4</xref></xref>). This is because products containing quaternary
+carbons have more carbon atoms distributed on the branch chains, the
+product is structurally more compact, and the product has a higher
+degree of linearity with a linear polymer backbone and other branches.
+The polymers with quaternary carbon centers have a smaller rotation
+radius than polymers without such centers<sup><xref rid="ref9" ref-type="bibr">9</xref></sup> and have weaker interactions with adjacent molecular segments and
+a smaller sweep volume, which gives products with quaternary carbon
+centers excellent low-temperature flow performance. Besides, further
+research shows that products containing quaternary carbons have better
+oxidation stability compared to that of the commercial PAO base oil
+because of the saturation of quaternary carbons (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acsomega.9b04361/suppl_file/ao9b04361_si_001.pdf" ext-link-type="uri">Table S1</ext-link>, Supporting Information).</p></sec><sec id="sec2.5" disp-level="2"><title>Mechanism of the Polymerization
+to form Quaternary Carbon Centers</title><p>Due to the high content
+of the 1-olefin dimer in the reactant,
+it can be speculated that not only do the trimeric and tetrameric
+products from the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed 1-decene/1-decene
+dimer copolymerization contain a quaternary carbon center but also
+there must be a quaternary carbon structure in the pentameric and
+higher oligomers. Therefore, the reaction mechanism of quaternary
+carbon formation in the 1-decene/1-decene dimer copolymerization catalyzed
+by TiCl<sub>4</sub>/Et<sub>2</sub>AlCl was speculated based on the
+product structure (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>). TiCl<sub>4</sub> is activated by Et<sub>2</sub>AlCl to afford catalytically active Ti complex II.<sup><xref rid="ref22" ref-type="bibr">22</xref>−<xref rid="ref25" ref-type="bibr">25</xref></sup> The catalytically active Ti complex coordinates to the C=C
+bond of monomeric 1-decene (II → III), and then the C=C
+bond breaks and inserts into the Ti–C bond to form a new Ti–C
+bond (III → IV).<sup><xref rid="ref26" ref-type="bibr">26</xref></sup> The new Ti–C
+bond then coordinates with the C=C bond to complete the chain
+growth process (IV → V). During the chain growth process, the
+1-decene dimer also inserts into the Ti–C bond (V →
+VI), the β-H elimination occurs in the polymer chain, and the
+product with a quaternary carbon structure is obtained (<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>).</p><fig id="fig7" position="float"><?disp-level 3?><label>Figure 7</label><caption><p>Mechanism of quaternary
+carbon formation.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr7" xlink:href="ao9b04361_0007.jpg"><?cloudpmc-path blobs/7c56/7191570/ab006ac43e7b/ao9b04361_0007.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 2170?><?original-width 2900?><?scaled-height 543?><?scaled-width 725?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao9b04361_0007.gif"><?cloudpmc-path blobs/7c56/7191570/f04c1e2acc5f/ao9b04361_0007.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><fig id="fig8" position="float"><?disp-level 3?><label>Figure 8</label><caption><p>Metallocene catalyst
+[<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub>.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr8" xlink:href="ao9b04361_0008.jpg"><?cloudpmc-path blobs/7c56/7191570/2a9b5384872e/ao9b04361_0008.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 69?><?original-width 54?><?scaled-height 69?><?scaled-width 54?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ao9b04361_0008.gif"><?cloudpmc-path blobs/7c56/7191570/bc102b5efdb7/ao9b04361_0008.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec></sec><sec id="sec3" disp-level="1"><title>Experimental Section</title><sec id="sec3.1" disp-level="2"><title>Main Raw Materials</title><p>Toluene and hexane
+(analytically
+pure, Shanghai Lingfeng Chemical Reagent Co., Ltd.) were refluxed
+over sodium metal for 24 h using benzophenone as an indicator. A-olefin
+(polymerization grade, 95%, Beijing Bailingwei Technology Co., Ltd.)
+was purified by precolumn chromatography, dried for 48 h, and then
+distilled from sodium hydride. MAO (1.5 mol/L toluene solution) was
+obtained from Lanzhou Chemical Research Center, China National Petroleum
+Corporation. TiCl<sub>4</sub> (AR, 99%) was obtained from Shanghai
+Aladdin Biotechnology Co., Ltd. Et<sub>2</sub>AlCl (1 mol/L toluene
+solution) was obtained from Sinopharm Chemical Reagent Co., Ltd. The
+metallocene catalyst ([<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub>) was synthesized
+according to a previously reported procedure.<sup><xref rid="ref27" ref-type="bibr">27</xref></sup></p></sec><sec id="sec3.2" disp-level="2"><title>Preparation of the Dimer</title><p>All synthetic experiments
+were conducted under an argon atmosphere. A three-necked 250 mL flask
+was charged with 50 mL of freshly distilled α-olefin using a
+hypodermic syringe. Next, 1.5 M MAO solution was added. The reaction
+was initiated by the addition of toluene solution of the metallocene
+catalyst after heating to the desired reaction temperature. After
+reacting for 3 h, the reaction was terminated by the addition of ethanolic
+hydrochloric acid, and the product was separated by filtration; washed
+sequentially with base and water; and the ethanol, toluene, and unreacted
+monomer were removed by distillation under atmospheric pressure. The
+dimer was obtained by distillation under reduced pressure. The basic
+properties (boiling point and GC retention time) of the polymers of
+the oligomers are shown in <xref rid="tbl5" ref-type="table">Table <xref rid="tbl5" ref-type="table">5</xref></xref>. The distillations were carried out based on the boiling
+point, and the content of each product was confirmed by GC.</p><table-wrap id="tbl5" position="float"><?disp-level 3?><label>Table 5</label><caption><title>Boiling Points and GC Retention Times
+of the Oligomers</title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">α-olefin</th><th style="border:none;" align="center" colspan="1" rowspan="1">characteristic</th><th style="border:none;" align="center" colspan="1" rowspan="1">dimer</th><th style="border:none;" align="center" colspan="1" rowspan="1">trimer</th><th style="border:none;" align="center" colspan="1" rowspan="1">tetramer</th><th style="border:none;" align="center" colspan="1" rowspan="1">pentamer</th><th style="border:none;" align="center" colspan="1" rowspan="1">hexamer</th></tr></thead><tbody><tr><td rowspan="2" style="border:none;" align="left" colspan="1">1-hexene</td><td style="border:none;" align="left" colspan="1" rowspan="1">bp (°C/mm Hg)</td><td style="border:none;" align="left" colspan="1" rowspan="1">80/7</td><td style="border:none;" align="left" colspan="1" rowspan="1">120/0.5</td><td style="border:none;" align="left" colspan="1" rowspan="1">145/0.2</td><td style="border:none;" align="left" colspan="1" rowspan="1">190/0.2</td><td style="border:none;" align="center" colspan="1" rowspan="1"> </td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">GC
+retention time, min</td><td style="border:none;" align="left" colspan="1" rowspan="1">6.4</td><td style="border:none;" align="left" colspan="1" rowspan="1">8.7</td><td style="border:none;" align="left" colspan="1" rowspan="1">13.7</td><td style="border:none;" align="left" colspan="1" rowspan="1">16.8</td><td style="border:none;" align="center" colspan="1" rowspan="1">19.6</td></tr><tr><td rowspan="2" style="border:none;" align="left" colspan="1">1-octene</td><td style="border:none;" align="left" colspan="1" rowspan="1">bp (°C/mm Hg)</td><td style="border:none;" align="left" colspan="1" rowspan="1">105/0.8</td><td style="border:none;" align="left" colspan="1" rowspan="1">166/0.8</td><td style="border:none;" align="left" colspan="1" rowspan="1">212/0.8</td><td style="border:none;" align="left" colspan="1" rowspan="1">242/0.2</td><td style="border:none;" align="center" colspan="1" rowspan="1"> </td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">GC
+retention time, min</td><td style="border:none;" align="left" colspan="1" rowspan="1">6.4</td><td style="border:none;" align="left" colspan="1" rowspan="1">14.5</td><td style="border:none;" align="left" colspan="1" rowspan="1">19.5</td><td style="border:none;" align="left" colspan="1" rowspan="1">22.7</td><td style="border:none;" align="center" colspan="1" rowspan="1">25.3</td></tr><tr><td rowspan="2" style="border:none;" align="left" colspan="1">1-decene</td><td style="border:none;" align="left" colspan="1" rowspan="1">bp (°C/mm Hg)</td><td style="border:none;" align="left" colspan="1" rowspan="1">125/0.5</td><td style="border:none;" align="left" colspan="1" rowspan="1">182/0.3</td><td style="border:none;" align="left" colspan="1" rowspan="1">235/0.3</td><td style="border:none;" align="left" colspan="1" rowspan="1">290/0.2</td><td style="border:none;" align="center" colspan="1" rowspan="1"> </td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">GC
+retention time, min</td><td style="border:none;" align="left" colspan="1" rowspan="1">13.6</td><td style="border:none;" align="left" colspan="1" rowspan="1">19.3</td><td style="border:none;" align="left" colspan="1" rowspan="1">24.3</td><td style="border:none;" align="left" colspan="1" rowspan="1">27.5</td><td style="border:none;" align="center" colspan="1" rowspan="1">30.0</td></tr></tbody></table></table-wrap></sec><sec id="sec3.3" disp-level="2"><title>Copolymerization of the α-Olefin Monomer/Dimer</title><p>All synthetic experiments were conducted under an argon atmosphere.
+A three-necked 250 mL flask was charged with freshly distilled α-olefin
+using a hypodermic syringe, and then a hexane solution of the obtained
+α-olefin dimer was added. Next, the cocatalyst was slowly added
+to the flask with sufficient agitation. TiCl<sub>4</sub> was added
+after the desired reaction temperature was reached. After reacting
+for 4 h, the reaction was quenched by the addition of ethanolic hydrochloric
+acid. The product was separated by filtration; sequentially washed
+with a base and water; and the ethanol, hexane, and unreacted monomer
+were removed by distillation under atmospheric pressure. A small amount
+of unreacted dimer was removed by distillation under reduced pressure.</p></sec><sec id="sec3.4" disp-level="2"><title>Oligomer Analysis Method</title><sec id="sec3.4.1" disp-level="3"><title>Determination of the Kinematic Viscosity
+(KV), Viscosity Index
+(VI), and Pour Point (PP) of the Oligomers</title><p>The kinematic
+viscosity (unit, cSt) of the oligomers was measured at 40 and 100
+°C with a GB/T-265 kinematic viscometer, the VI was measured
+based on the kinematic viscosity according to ASTM D2270-10 (2016),
+and the PP was measured according to the ASTM D97 method.</p></sec><sec id="sec3.4.2" disp-level="3"><title>Determination
+of the Composition of the Oligomer</title><p>The
+compositions of the oligomers were measured by GC–mass spectrometry
+(MS), and the contents and ratios of the different components were
+obtained by an internal standard method. GC–MS analyses were
+performed on a PY-7890A-5975C color-mass spectrometer, model Agilent
+7890A GC/5975C MSD, using a hydrogen flame ionization detector. The
+carrier gas was nitrogen, the column front pressure was 0.07 MPa,
+the hydrogen flow rate was 30 mL/min, the carrier gas flow rate was
+250 mL/min, the inlet temperature was 250 °C, the detector temperature
+was 400 °C, the vaporization chamber temperature was 450 °C,
+and the split ratio was 100:1. The temperature was programmed as follows:
+the initial temperature was 50 °C, this temperature was maintained
+for 10 min, the temperature was increased at 9 °C/min to 380
+°C, and this temperature was held for 10 min.</p></sec><sec id="sec3.4.3" disp-level="3"><title>Nuclear Magnetic
+Resonance Analysis of the Oligomer (<sup>13</sup>C NMR and <sup>1</sup>H NMR Spectroscopy)</title><p>A Bruker AVANCE-6
+nuclear magnetic resonance spectrometer (manufactured by Bruker) was
+used with CDCl<sub>3</sub> as the solvent, tetramethylsilane (TMS)
+as the internal standard, and a pulse angle of 90°. The NMR spectra
+of samples with a mass fraction of 15% were acquired at room temperature.</p></sec></sec></sec><sec id="sec4" disp-level="1"><title>Conclusions</title><list list-type="label"><list-item><label>(1)</label><p>Dimeric 1-decene was prepared with
+a metallocene catalyst ([<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub>) with high dimerization
+selectivity. The dimerization ratio reached 83.1%. GC and <sup>13</sup>C NMR analyses confirmed that 1-olefin dimers accounted for the vast
+majority of the dimer species. This dimer mixture is an ideal raw
+material for further polymerization to prepare PAO.</p></list-item><list-item><label>(2)</label><p>Compared with PAO prepared with catalytic
+AlCl<sub>3</sub> and typical PAO, the PAO product obtained by 1-decene/1-decene
+dimer copolymerization using TiCl<sub>4</sub>/Et<sub>2</sub>AlCl shows
+excellent viscosity–temperature performance and good low-temperature
+fluidity. PAOs with different kinematic viscosities can be prepared
+by changing the ratio of the 1-decene/1-decene dimer.</p></list-item><list-item><label>(3)</label><p>The GC and <sup>13</sup>C NMR results
+show that the products of the TiCl<sub>4</sub>/Et<sub>2</sub>AlCl-catalyzed
+1-decene/1-decene dimer copolymerization possess quaternary carbon,
+making these products more consistent with the ideal structure of
+lubricating base oils, namely, star-branched structures. The quaternary
+structure is the molecular-level reason for the products’ excellent
+viscosity–temperature performance and good low-temperature
+fluidity.</p></list-item></list><p>In this paper, a two-step polymerization
+method was used to prepare
+PAO lubricating base oils. The dimers synthesized with a metallocene
+catalyst with high dimerization selectivity were polymerized with
+TiCl<sub>4</sub>/Et<sub>2</sub>AlCl to afford PAO lubricating base
+oils with good viscosity–temperature properties and low-temperature
+fluidity. The quaternary carbon center in the polymerization product
+greatly improved product performance. This two-step polymerization
+method for preparing PAO lubricating base oils has great value for
+further research.</p></sec><sec id="ack1" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>We are grateful to the National Key R&amp;D Program
+of China
+(2017YFB0306701) and Project of Shanghai Key Discipline and Key Laboratory,
+China (Nos. B502, 08DZ2230500).</p></sec><sec id="notes-1" disp-level="1"><title>Supporting Information Available</title><p>The Supporting Information
+is available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/10.1021/acsomega.9b04361?goto=supporting-info" ext-link-type="uri">https://pubs.acs.org/doi/10.1021/acsomega.9b04361</ext-link>.</p><list list-type="simple" id="silist"><list-item><p><sup>1</sup>H NMR spectrum
+of 1-decene dimers catalyzed
+by [<italic>t</italic>-BuN(Me)<sub>2</sub>C(η<sup>5</sup>-C<sub>5</sub>H<sub>4</sub>)]ZrCl<sub>2</sub>, GC chromatograms of 1-octene
+PAOs and 1-hexene PAOs, and oxidation stability test data of the PAOs
+prepared (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pubs.acs.org/doi/suppl/10.1021/acsomega.9b04361/suppl_file/ao9b04361_si_001.pdf" ext-link-type="uri">PDF</ext-link>)</p></list-item></list></sec><sec id="NOTES-d7e2000-autogenerated" disp-level="1"><p>The authors declare no
+competing financial interest.</p></sec><sec id="sec17" disp-level="1"><title>Supplementary Material</title><supplementary-material id="sifile1" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ao9b04361_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 7c56/7191570/fdbcab0cabee/ao9b04361_si_001.pdf?><?cloudpmc-bucket app?><?size 202643?><caption><p>ao9b04361_si_001.pdf</p></caption></media></supplementary-material></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Kioupis L. I.; Maginn E. J.
+Molecular Simulation
+of Poly-α-olefin Synthetic
+Lubricants: Impact of Molecular Architecture on Performance Properties. J. Phys. Chem. B
+1999, 103, 10781–10790. 10.1021/jp992399n.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/jp992399n"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. B&amp;title=Molecular Simulation of Poly-α-olefin Synthetic Lubricants: Impact of Molecular Architecture on Performance Properties&amp;author=L. I. Kioupis&amp;author=E. J. Maginn&amp;volume=103&amp;publication_year=1999&amp;pages=10781-10790&amp;doi=10.1021/jp992399n&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Ray S.; Rao P. V. C.; Choudary N. V.
+Poly-α-Olefin-Based
+Synthetic
+Lubricants: A Short Review on Various Synthetic Routes. Lubr. Sci.
+2012, 24, 23–44. 10.1002/ls.166.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/ls.166"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Lubr. Sci.&amp;title=Poly-α-Olefin-Based Synthetic Lubricants: A Short Review on Various Synthetic Routes&amp;author=S. Ray&amp;author=P. V. C. Rao&amp;author=N. V. Choudary&amp;volume=24&amp;publication_year=2012&amp;pages=23-44&amp;doi=10.1002/ls.166&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Zhang J.-T.; Hou X.-Y.; Li K.-W.; Liang S.-R.; Zhang J.-H.
+Use Situation
+and Processing Technology of PAO (group IV) Base Stocks. J. Xi’an Shiyou Univ., Nat. Sci. Ed.
+2007, 22, 52–57.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Xi’an Shiyou Univ., Nat. Sci. Ed.&amp;title=Use Situation and Processing Technology of PAO (group IV) Base Stocks&amp;author=J.-T. Zhang&amp;author=X.-Y. Hou&amp;author=K.-W. Li&amp;author=S.-R. Liang&amp;author=J.-H. Zhang&amp;volume=22&amp;publication_year=2007&amp;pages=52-57&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Kissin Y. V.; Schwab F. C.
+Post-Oligomerization
+of α-Olefin Oligomers: A
+Route to Single-Component and Multicomponent Synthetic Lubricating
+Oils. J. Appl. Polym. Sci.
+2009, 111, 273–280. 10.1002/app.29030.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/app.29030"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Appl. Polym. Sci.&amp;title=Post-Oligomerization of α-Olefin Oligomers: A Route to Single-Component and Multicomponent Synthetic Lubricating Oils&amp;author=Y. V. Kissin&amp;author=F. C. Schwab&amp;volume=111&amp;publication_year=2009&amp;pages=273-280&amp;doi=10.1002/app.29030&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Nifant’ev I. E.; Vinogradov A. A.; Vinogradov A. A.; Sedov I. V.; Dorokhov V. G.; Lyadov A. S.; Ivchenko P. V.
+Structurally Uniform 1-Hexene, 1-Octene,
+and 1-Decene Oligomers: Zirconocene/Mao-Catalyzed Preparation, Characterization,
+and Prospects of their Use as Low-Viscosity Low-Temperature Oil Base
+Stocks. Appl. Catal., A
+2018, 549, 40–50. 10.1016/j.apcata.2017.09.016.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.apcata.2017.09.016"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Catal., A&amp;title=Structurally Uniform 1-Hexene, 1-Octene, and 1-Decene Oligomers: Zirconocene/Mao-Catalyzed Preparation, Characterization, and Prospects of their Use as Low-Viscosity Low-Temperature Oil Base Stocks&amp;author=I. E. Nifant’ev&amp;author=A. A. Vinogradov&amp;author=A. A. Vinogradov&amp;author=I. V. Sedov&amp;author=V. G. Dorokhov&amp;volume=549&amp;publication_year=2018&amp;pages=40-50&amp;doi=10.1016/j.apcata.2017.09.016&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">Nifant’ev I.; Ivchenko P.; Tavtorkin A.; Vinogradov A.; Vinogradov A.
+Non-Traditional Ziegler-Natta Catalysis
+in A-Olefin
+Transformations: Reaction Mechanisms and Product Design. Pure Appl. Chem.
+2017, 89, 1017–1032. 10.1515/pac-2016-1131.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1515/pac-2016-1131"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Pure Appl. Chem.&amp;title=Non-Traditional Ziegler-Natta Catalysis in A-Olefin Transformations: Reaction Mechanisms and Product Design&amp;author=I. Nifant’ev&amp;author=P. Ivchenko&amp;author=A. Tavtorkin&amp;author=A. Vinogradov&amp;author=A. Vinogradov&amp;volume=89&amp;publication_year=2017&amp;pages=1017-1032&amp;doi=10.1515/pac-2016-1131&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Graessley W. W.
+Effect
+of Long Branches on the Flow Properties of Polymers. Acc. Chem. Res.
+1977, 10, 332–339. 10.1021/ar50117a004.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/ar50117a004"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Acc. Chem. Res.&amp;title=Effect of Long Branches on the Flow Properties of Polymers&amp;author=W. W. Graessley&amp;volume=10&amp;publication_year=1977&amp;pages=332-339&amp;doi=10.1021/ar50117a004&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Miller S. J.; O’Rear D. J.; Rosenbaum J.. Processes for
+Producing Lubricant Base Oils with Optimized Branching. U.S. Patent US7018525B2, 2010.</named-content></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Nelson W. T.; Heckelsberg L. F.
+Synthetic Lubricants: Star-Branched Oligomers via Metathesis/Dimerization
+of 1-Octene and or 1-Decene. Ind. Eng. Chem.
+Prod. Res. Dev.
+1983, 22, 178–181. 10.1021/i300010a005.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/i300010a005"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Ind. Eng. Chem. Prod. Res. Dev.&amp;title=Synthetic Lubricants: Star-Branched Oligomers via Metathesis/Dimerization of 1-Octene and or 1-Decene&amp;author=W. T. Nelson&amp;author=L. F. Heckelsberg&amp;volume=22&amp;publication_year=1983&amp;pages=178-181&amp;doi=10.1021/i300010a005&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Evans M. E.; Atienza C. C. H.; Canich J. A. M.; Hagadorn J. R.; Cano D. A.; Day G. S.; Chen P. C.. Production
+of Olefin Dimers. WO Patent WO20190052592019.</named-content></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Vautravers N.; Teles J. H.; Berkessel A.; Paul M.; Yatham V. R.. Process for the Dimerization
+of Activated Olefins. U.S. Patent US9796654B2, 2017.</named-content></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Blewett C. W.; Turner S. W.. Converting
+α-Olefin Dimers to Higher More Useful Oligomers. U.S. Patent US4469912A, 1984.</named-content></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Dong S. Q.; Mi P. K.; Xu S.; Zhang J.; Zhao R. D.
+Preparation
+and Characterization of Single-Component Poly-α-Olefin Oil Base
+Stocks. Energy Fuels
+2019, 33, 9796–9804. 10.1021/acs.energyfuels.9b02938.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.energyfuels.9b02938"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Energy Fuels&amp;title=Preparation and Characterization of Single-Component Poly-α-Olefin Oil Base Stocks&amp;author=S. Q. Dong&amp;author=P. K. Mi&amp;author=S. Xu&amp;author=J. Zhang&amp;author=R. D. Zhao&amp;volume=33&amp;publication_year=2019&amp;pages=9796-9804&amp;doi=10.1021/acs.energyfuels.9b02938&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Sadjadi S.; Bahri-Laleh N.; Nekoomanesh-Haghighi M.; Ziaee F.; Dehghani S.; Shirbakht S.; Rahbar A.; Barough M. S.; Mirmohammadi S. A.
+Rationalizing
+Chain Microstructure in the Polyα-Olefins
+Synthesized by Cationic AlCl3/H2O Catalytic System. Int. J. Polym. Anal. Charact.
+2019, 24, 556–570. 10.1080/1023666X.2019.1627027.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1080/1023666X.2019.1627027"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Polym. Anal. Charact.&amp;title=Rationalizing Chain Microstructure in the Polyα-Olefins Synthesized by Cationic AlCl3/H2O Catalytic System&amp;author=S. Sadjadi&amp;author=N. Bahri-Laleh&amp;author=M. Nekoomanesh-Haghighi&amp;author=F. Ziaee&amp;author=S. Dehghani&amp;volume=24&amp;publication_year=2019&amp;pages=556-570&amp;doi=10.1080/1023666X.2019.1627027&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Xu S.; Huang J.
+Syntheses of Bulkily Substituted Zirconocene Dichloride
+Complexes
+and Study on their Intramolecular Elimination Reaction. Acta Chim. Sin.
+2005, 63, 1318–1322.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Acta Chim. Sin.&amp;title=Syntheses of Bulkily Substituted Zirconocene Dichloride Complexes and Study on their Intramolecular Elimination Reaction&amp;author=S. Xu&amp;author=J. Huang&amp;volume=63&amp;publication_year=2005&amp;pages=1318-1322&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Gao Z.; Gu J.; Mi P.; Zhang Y.
+Oligomerization of 1-Decene with
+Different Structure Metallocene Catalysts. Pet.
+Process. Petrochem.
+2016, 47, 14–19.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Pet. Process. Petrochem.&amp;title=Oligomerization of 1-Decene with Different Structure Metallocene Catalysts&amp;author=Z. Gao&amp;author=J. Gu&amp;author=P. Mi&amp;author=Y. Zhang&amp;volume=47&amp;publication_year=2016&amp;pages=14-19&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Guo Q.-P.; Yao T.; Fei Y.-W.; Yang H.-W.
+Property Analysis of Poly-α-Olefin
+Synthetic Aviation Lubricating Base Oil. Contemp.
+Chem. Ind.
+2014, 43, 1790–1792.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Contemp. Chem. Ind.&amp;title=Property Analysis of Poly-α-Olefin Synthetic Aviation Lubricating Base Oil&amp;author=Q.-P. Guo&amp;author=T. Yao&amp;author=Y.-W. Fei&amp;author=H.-W. Yang&amp;volume=43&amp;publication_year=2014&amp;pages=1790-1792&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Verdier S.; Coutinho J. A. P.; Silva A. M. S.; Alkilde O. F.; Hansen J. A.
+A Critical
+Approach to Viscosity Index. Fuel
+2009, 88, 2199–2206. 10.1016/j.fuel.2009.05.016.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.fuel.2009.05.016"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Fuel&amp;title=A Critical Approach to Viscosity Index&amp;author=S. Verdier&amp;author=J. A. P. Coutinho&amp;author=A. M. S. Silva&amp;author=O. F. Alkilde&amp;author=J. A. Hansen&amp;volume=88&amp;publication_year=2009&amp;pages=2199-2206&amp;doi=10.1016/j.fuel.2009.05.016&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Xiang W.; Xiong C.; Dong J.; Jin K.
+Preparation of Low
+Viscosity Synthetic Oil from Cracked Olefins of Slack Wax. Pet. Process. Petrochem.
+2000, 31, 13–16.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Pet. Process. Petrochem.&amp;title=Preparation of Low Viscosity Synthetic Oil from Cracked Olefins of Slack Wax&amp;author=W. Xiang&amp;author=C. Xiong&amp;author=J. Dong&amp;author=K. Jin&amp;volume=31&amp;publication_year=2000&amp;pages=13-16&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Dimitrov P.; Emert J.; Hua J.; Keki S.; Faust R.
+Mechanism
+of Isomerization in the Cationic Polymerization of Isobutylene. Macromolecules
+2011, 44, 1831–1840. 10.1021/ma102645w.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/ma102645w"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Macromolecules&amp;title=Mechanism of Isomerization in the Cationic Polymerization of Isobutylene&amp;author=P. Dimitrov&amp;author=J. Emert&amp;author=J. Hua&amp;author=S. Keki&amp;author=R. Faust&amp;volume=44&amp;publication_year=2011&amp;pages=1831-1840&amp;doi=10.1021/ma102645w&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Jiang Y.; Sun E.; Liu T.; Yan Y.; Cao Y.; Zhao T.
+Research on
+Viscosity Temperature Characteristics and Low Temperature Performance
+of Oligomer from 1- Decene Catalyzed by AlCl3. Adv. Fine Petrochem.
+2016, 17, 41–44.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Fine Petrochem.&amp;title=Research on Viscosity Temperature Characteristics and Low Temperature Performance of Oligomer from 1- Decene Catalyzed by AlCl3&amp;author=Y. Jiang&amp;author=E. Sun&amp;author=T. Liu&amp;author=Y. Yan&amp;author=Y. Cao&amp;volume=17&amp;publication_year=2016&amp;pages=41-44&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Asanuma T.; Nishimori Y.; Ito M.; Uchikawa N.; Shiomura T.
+Preparation
+of Syndiotactic Polyolefins by Using Metallocene Catalysts. Polym. Bull.
+1991, 25, 567–570. 10.1007/BF00293515.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/BF00293515"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Polym. Bull.&amp;title=Preparation of Syndiotactic Polyolefins by Using Metallocene Catalysts&amp;author=T. Asanuma&amp;author=Y. Nishimori&amp;author=M. Ito&amp;author=N. Uchikawa&amp;author=T. Shiomura&amp;volume=25&amp;publication_year=1991&amp;pages=567-570&amp;doi=10.1007/BF00293515&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Yang H.; Zhang L.; Zang D.; Fu Z.; Fan Z.
+Effects of
+Alkylaluminum as Cocatalyst on the Active Center Distribution of 1-Hexene
+Polymerization with MgCl2-Supported Ziegler–Natta Catalysts. Catal. Commun.
+2015, 62, 104–106. 10.1016/j.catcom.2015.01.023.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.catcom.2015.01.023"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Catal. Commun.&amp;title=Effects of Alkylaluminum as Cocatalyst on the Active Center Distribution of 1-Hexene Polymerization with MgCl2-Supported Ziegler–Natta Catalysts&amp;author=H. Yang&amp;author=L. Zhang&amp;author=D. Zang&amp;author=Z. Fu&amp;author=Z. Fan&amp;volume=62&amp;publication_year=2015&amp;pages=104-106&amp;doi=10.1016/j.catcom.2015.01.023&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Kaminsky W.Polyolefins: 50 Years
+after Ziegler and Natta I[M]//Polyolefins: 50 years after Ziegler
+and Natta II; Springer: Berlin Heidelberg, 2013.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=Polyolefins: 50 Years after Ziegler and Natta I[M]//Polyolefins: 50 years after Ziegler and Natta II&amp;publication_year=2013&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Nayeri H. H.; Taromi F. A.; Hemmati M.; Rekabdar F.
+Preparation Method
+of Superactive Ziegler–Natta Catalysts to Produce Ultra-High
+Molecular Weight Amorphous Poly(1-Octene), Poly(1-Decene), and their
+Copolymers. J. Coord. Chem.
+2014, 67, 3270–3278. 10.1080/00958972.2014.958475.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1080/00958972.2014.958475"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Coord. Chem.&amp;title=Preparation Method of Superactive Ziegler–Natta Catalysts to Produce Ultra-High Molecular Weight Amorphous Poly(1-Octene), Poly(1-Decene), and their Copolymers&amp;author=H. H. Nayeri&amp;author=F. A. Taromi&amp;author=M. Hemmati&amp;author=F. Rekabdar&amp;volume=67&amp;publication_year=2014&amp;pages=3270-3278&amp;doi=10.1080/00958972.2014.958475&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Wang S.; Li L.; Sun E.; Jiang Y.; Cao Y.; Wang J.
+Ziegler-Natta
+Catalyst System with Two Co-Catalysts for Synthesis of Lube Base Oil
+from Mixed Decene. Petrochem. Technol.
+2017, 46, 433–438.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Petrochem. Technol.&amp;title=Ziegler-Natta Catalyst System with Two Co-Catalysts for Synthesis of Lube Base Oil from Mixed Decene&amp;author=S. Wang&amp;author=L. Li&amp;author=E. Sun&amp;author=Y. Jiang&amp;author=Y. Cao&amp;volume=46&amp;publication_year=2017&amp;pages=433-438&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Mi P. K.; Kong X. J.; Xu S.; Zhu Y. L.; Cheng L.
+Synthesis
+of sp3C1-Bridged Constrained Geometry Complexes and their Application
+for Copolymerization of Ethylene and 1-Octene. Adv. Mater. Res.
+2013, 683, 280–288. 10.4028/www.scientific.net/AMR.683.280.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.4028/www.scientific.net/AMR.683.280"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Adv. Mater. Res.&amp;title=Synthesis of sp3C1-Bridged Constrained Geometry Complexes and their Application for Copolymerization of Ethylene and 1-Octene&amp;author=P. K. Mi&amp;author=X. J. Kong&amp;author=S. Xu&amp;author=Y. L. Zhu&amp;author=L. Cheng&amp;volume=683&amp;publication_year=2013&amp;pages=280-288&amp;doi=10.4028/www.scientific.net/AMR.683.280&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ao9b04361_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 7c56/7191570/fdbcab0cabee/ao9b04361_si_001.pdf?><?cloudpmc-bucket app?><?size 202643?><caption><p>ao9b04361_si_001.pdf</p></caption></media></supplementary-material></sec></sec></body></article>

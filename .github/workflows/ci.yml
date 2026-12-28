@@ -1,0 +1,33 @@
+name: check
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.36.0 via elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build all 7 pure-Std V3 modules (289 theorems) + 4 V2 base modules and audit axioms
+        run: |
+          bash src/v3_lean.sh /tmp/v3-lean-ci
+          diff -u logs/v3_lean_ci/axioms.txt /tmp/v3-lean-ci/axioms.txt
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install minimal verification dependencies
+        run: pip install --no-cache-dir pytest rdkit
+      - name: Run non-mutating archive hash + pytest suite (incl. 236-certificate replay)
+        run: bash verify_v3.sh --quick
+  checksums:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sha256sum -c --quiet SHA256SUMS_V3.txt

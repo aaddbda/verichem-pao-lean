@@ -1,0 +1,3588 @@
+{
+  "audit_name": "reverse33_pure_structural_revpeelstep_audit",
+  "canonicalizer_decoupled_from_v3_verify": true,
+  "canonicalizer_method": "local_bfs_tree_center_nested_tuple_zero_v3_verify_imports",
+  "total_certificates": 33,
+  "by_dataset": {
+    "D2": 12,
+    "D2_holdout": 19,
+    "D3": 2
+  },
+  "total_archived_states": 179,
+  "archived_t2_tagged_states": 62,
+  "structural_expanded_states_without_t2_pruning": 180,
+  "extra_t4_pruned_leaves_total": 21,
+  "extra_t4_leaf_certificates": [
+    "D2-117",
+    "D2-118",
+    "D2-119",
+    "D2-120",
+    "H053",
+    "H056",
+    "H059"
+  ],
+  "extra_t4_all_i_insert_eq_neg1": true,
+  "extra_non_t4_states_without_t2_pruning_total": 1,
+  "extra_non_t4_certificates": [
+    "H039"
+  ],
+  "total_structural_non_monomer_closed_states": 201,
+  "total_structural_closed_states": 201,
+  "branched_monomer_leaves_with_t4_cutoff": 26,
+  "branched_monomer_leaves_note": "Branched monomer leaves encountered under T4-only cutoffs (skipping T2 pruning; monomers classified prior to T4).",
+  "unpruned_non_monomer_states": 207,
+  "unpruned_branched_monomer_leaves": 35,
+  "unpruned_reachable_linear_monomers": 0,
+  "reachable_monomers_found": 0,
+  "certificates": [
+    {
+      "dataset": "D2",
+      "id": "D2-073",
+      "regime": "W",
+      "archived_states": 5,
+      "archived_t2_tagged_states": 3,
+      "structural_expanded_states": 5,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 2,
+      "unpruned_non_monomer_states": 5,
+      "unpruned_branched_monomer_leaves": 2,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-074",
+      "regime": "W",
+      "archived_states": 12,
+      "archived_t2_tagged_states": 5,
+      "structural_expanded_states": 12,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 3,
+      "unpruned_non_monomer_states": 12,
+      "unpruned_branched_monomer_leaves": 3,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-075",
+      "regime": "W",
+      "archived_states": 9,
+      "archived_t2_tagged_states": 4,
+      "structural_expanded_states": 9,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 2,
+      "unpruned_non_monomer_states": 9,
+      "unpruned_branched_monomer_leaves": 2,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-076",
+      "regime": "W",
+      "archived_states": 19,
+      "archived_t2_tagged_states": 7,
+      "structural_expanded_states": 19,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 4,
+      "unpruned_non_monomer_states": 19,
+      "unpruned_branched_monomer_leaves": 4,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-077",
+      "regime": "W",
+      "archived_states": 14,
+      "archived_t2_tagged_states": 5,
+      "structural_expanded_states": 14,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 3,
+      "unpruned_non_monomer_states": 14,
+      "unpruned_branched_monomer_leaves": 3,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-078",
+      "regime": "W",
+      "archived_states": 11,
+      "archived_t2_tagged_states": 6,
+      "structural_expanded_states": 11,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 4,
+      "unpruned_non_monomer_states": 11,
+      "unpruned_branched_monomer_leaves": 4,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-079",
+      "regime": "W",
+      "archived_states": 8,
+      "archived_t2_tagged_states": 4,
+      "structural_expanded_states": 8,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 3,
+      "unpruned_non_monomer_states": 8,
+      "unpruned_branched_monomer_leaves": 3,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-080",
+      "regime": "W",
+      "archived_states": 5,
+      "archived_t2_tagged_states": 3,
+      "structural_expanded_states": 5,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 2,
+      "unpruned_non_monomer_states": 5,
+      "unpruned_branched_monomer_leaves": 2,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-117",
+      "regime": "Q",
+      "archived_states": 4,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 4,
+      "extra_t4_leaves_count": 4,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 8,
+      "unpruned_branched_monomer_leaves": 3,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [
+        {
+          "nC": 24,
+          "rem_f": [
+            10,
+            14
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              4,
+              2
+            ],
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              12,
+              11
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              15,
+              2
+            ],
+            [
+              16,
+              8
+            ],
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              15
+            ],
+            [
+              18,
+              10
+            ],
+            [
+              19,
+              6
+            ],
+            [
+              19,
+              8
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              21,
+              10
+            ],
+            [
+              21,
+              17
+            ],
+            [
+              22,
+              4
+            ],
+            [
+              22,
+              3
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              23,
+              5
+            ]
+          ]
+        },
+        {
+          "nC": 26,
+          "rem_f": [
+            12,
+            14
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              5,
+              2
+            ],
+            [
+              10,
+              7
+            ],
+            [
+              10,
+              8
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              13,
+              12
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              14,
+              11
+            ],
+            [
+              15,
+              6
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              17,
+              9
+            ],
+            [
+              17,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              19,
+              11
+            ],
+            [
+              20,
+              7
+            ],
+            [
+              20,
+              9
+            ],
+            [
+              21,
+              3
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              22,
+              11
+            ],
+            [
+              22,
+              0
+            ],
+            [
+              23,
+              11
+            ],
+            [
+              23,
+              18
+            ],
+            [
+              24,
+              5
+            ],
+            [
+              24,
+              4
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              25,
+              6
+            ]
+          ]
+        },
+        {
+          "nC": 22,
+          "rem_f": [
+            10,
+            12
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              3,
+              1
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              11,
+              10
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              9
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              7
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              9
+            ],
+            [
+              18,
+              5
+            ],
+            [
+              18,
+              7
+            ],
+            [
+              19,
+              9
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              20,
+              9
+            ],
+            [
+              20,
+              16
+            ],
+            [
+              21,
+              3
+            ],
+            [
+              21,
+              2
+            ]
+          ]
+        },
+        {
+          "nC": 20,
+          "rem_f": [
+            10,
+            10
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              3,
+              1
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              10,
+              9
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              14,
+              12
+            ],
+            [
+              15,
+              8
+            ],
+            [
+              16,
+              4
+            ],
+            [
+              16,
+              6
+            ],
+            [
+              17,
+              8
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              18,
+              8
+            ],
+            [
+              18,
+              14
+            ],
+            [
+              19,
+              3
+            ],
+            [
+              19,
+              2
+            ]
+          ]
+        }
+      ],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-118",
+      "regime": "Q",
+      "archived_states": 3,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 3,
+      "extra_t4_leaves_count": 3,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 6,
+      "unpruned_branched_monomer_leaves": 2,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [
+        {
+          "nC": 22,
+          "rem_f": [
+            8,
+            14
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              6,
+              5
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              11,
+              10
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              12
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              18,
+              13
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              20,
+              3
+            ],
+            [
+              21,
+              20
+            ],
+            [
+              21,
+              10
+            ]
+          ]
+        },
+        {
+          "nC": 16,
+          "rem_f": [
+            8,
+            8
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              10,
+              0
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              12,
+              9
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              15,
+              14
+            ]
+          ]
+        },
+        {
+          "nC": 28,
+          "rem_f": [
+            14,
+            14
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              2,
+              1
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              9,
+              8
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              12,
+              11
+            ],
+            [
+              13,
+              11
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              16,
+              15
+            ],
+            [
+              16,
+              3
+            ],
+            [
+              17,
+              7
+            ],
+            [
+              17,
+              14
+            ],
+            [
+              18,
+              5
+            ],
+            [
+              19,
+              9
+            ],
+            [
+              20,
+              3
+            ],
+            [
+              21,
+              0
+            ],
+            [
+              22,
+              4
+            ],
+            [
+              22,
+              20
+            ],
+            [
+              23,
+              18
+            ],
+            [
+              23,
+              0
+            ],
+            [
+              24,
+              19
+            ],
+            [
+              24,
+              21
+            ],
+            [
+              25,
+              6
+            ],
+            [
+              26,
+              5
+            ],
+            [
+              27,
+              26
+            ],
+            [
+              27,
+              15
+            ]
+          ]
+        }
+      ],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-119",
+      "regime": "Q",
+      "archived_states": 2,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 2,
+      "extra_t4_leaves_count": 1,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 3,
+      "unpruned_branched_monomer_leaves": 1,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [
+        {
+          "nC": 28,
+          "rem_f": [
+            14,
+            14
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              5,
+              4
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              8
+            ],
+            [
+              14,
+              7
+            ],
+            [
+              14,
+              5
+            ],
+            [
+              15,
+              12
+            ],
+            [
+              15,
+              3
+            ],
+            [
+              16,
+              11
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              18,
+              13
+            ],
+            [
+              19,
+              13
+            ],
+            [
+              20,
+              1
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              21,
+              13
+            ],
+            [
+              23,
+              19
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              24,
+              22
+            ],
+            [
+              25,
+              3
+            ],
+            [
+              25,
+              17
+            ],
+            [
+              26,
+              16
+            ],
+            [
+              26,
+              0
+            ],
+            [
+              27,
+              10
+            ],
+            [
+              27,
+              22
+            ]
+          ]
+        }
+      ],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2",
+      "id": "D2-120",
+      "regime": "Q",
+      "archived_states": 4,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 4,
+      "extra_t4_leaves_count": 4,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 8,
+      "unpruned_branched_monomer_leaves": 3,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [
+        {
+          "nC": 22,
+          "rem_f": [
+            8,
+            14
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              12,
+              7
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              16,
+              12
+            ],
+            [
+              16,
+              8
+            ],
+            [
+              17,
+              13
+            ],
+            [
+              17,
+              14
+            ],
+            [
+              18,
+              10
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              19,
+              11
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              21,
+              5
+            ],
+            [
+              21,
+              18
+            ]
+          ]
+        },
+        {
+          "nC": 24,
+          "rem_f": [
+            10,
+            14
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              13,
+              7
+            ],
+            [
+              14,
+              4
+            ],
+            [
+              14,
+              8
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              17,
+              11
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              18,
+              13
+            ],
+            [
+              18,
+              9
+            ],
+            [
+              19,
+              15
+            ],
+            [
+              19,
+              16
+            ],
+            [
+              20,
+              11
+            ],
+            [
+              21,
+              16
+            ],
+            [
+              21,
+              12
+            ],
+            [
+              22,
+              11
+            ],
+            [
+              23,
+              5
+            ],
+            [
+              23,
+              20
+            ]
+          ]
+        },
+        {
+          "nC": 18,
+          "rem_f": [
+            8,
+            10
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              13,
+              9
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              14,
+              6
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              15,
+              7
+            ],
+            [
+              16,
+              6
+            ],
+            [
+              17,
+              3
+            ],
+            [
+              17,
+              14
+            ]
+          ]
+        },
+        {
+          "nC": 20,
+          "rem_f": [
+            10,
+            10
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              5,
+              4
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              8
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              14,
+              6
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              15,
+              12
+            ],
+            [
+              16,
+              8
+            ],
+            [
+              17,
+              12
+            ],
+            [
+              17,
+              9
+            ],
+            [
+              18,
+              8
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              19,
+              16
+            ]
+          ]
+        }
+      ],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H031",
+      "regime": "W",
+      "archived_states": 8,
+      "archived_t2_tagged_states": 5,
+      "structural_expanded_states": 8,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 8,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H032",
+      "regime": "W",
+      "archived_states": 4,
+      "archived_t2_tagged_states": 1,
+      "structural_expanded_states": 4,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 4,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H033",
+      "regime": "W",
+      "archived_states": 2,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 2,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 2,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H034",
+      "regime": "W",
+      "archived_states": 3,
+      "archived_t2_tagged_states": 1,
+      "structural_expanded_states": 3,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 3,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H035",
+      "regime": "W",
+      "archived_states": 10,
+      "archived_t2_tagged_states": 4,
+      "structural_expanded_states": 10,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 10,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H036",
+      "regime": "W",
+      "archived_states": 3,
+      "archived_t2_tagged_states": 1,
+      "structural_expanded_states": 3,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 3,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H038",
+      "regime": "W",
+      "archived_states": 2,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 2,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 2,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H039",
+      "regime": "W",
+      "archived_states": 5,
+      "archived_t2_tagged_states": 3,
+      "structural_expanded_states": 6,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 1,
+      "branched_monomer_leaves_count": 1,
+      "unpruned_non_monomer_states": 6,
+      "unpruned_branched_monomer_leaves": 1,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [
+        {
+          "nC": 24,
+          "rem_f": [
+            12,
+            12
+          ],
+          "edges": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              10,
+              8
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              12,
+              11
+            ],
+            [
+              13,
+              12
+            ],
+            [
+              14,
+              12
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              14
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              19,
+              16
+            ],
+            [
+              20,
+              17
+            ],
+            [
+              21,
+              18
+            ],
+            [
+              22,
+              20
+            ],
+            [
+              23,
+              21
+            ]
+          ]
+        }
+      ],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H040",
+      "regime": "W",
+      "archived_states": 7,
+      "archived_t2_tagged_states": 3,
+      "structural_expanded_states": 7,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 7,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H051",
+      "regime": "Q",
+      "archived_states": 1,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 1,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 1,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H052",
+      "regime": "Q",
+      "archived_states": 1,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 1,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 1,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H053",
+      "regime": "Q",
+      "archived_states": 2,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 2,
+      "extra_t4_leaves_count": 5,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 10,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [
+        {
+          "nC": 42,
+          "rem_f": [
+            8,
+            10,
+            12,
+            12
+          ],
+          "q_n4": 2,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 2,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              12,
+              9
+            ],
+            [
+              13,
+              9
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              16,
+              11
+            ],
+            [
+              17,
+              11
+            ],
+            [
+              18,
+              12
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              20,
+              15
+            ],
+            [
+              21,
+              16
+            ],
+            [
+              22,
+              18
+            ],
+            [
+              23,
+              19
+            ],
+            [
+              24,
+              20
+            ],
+            [
+              25,
+              21
+            ],
+            [
+              26,
+              22
+            ],
+            [
+              27,
+              23
+            ],
+            [
+              28,
+              24
+            ],
+            [
+              29,
+              25
+            ],
+            [
+              30,
+              27
+            ],
+            [
+              31,
+              28
+            ],
+            [
+              32,
+              29
+            ],
+            [
+              33,
+              30
+            ],
+            [
+              34,
+              31
+            ],
+            [
+              35,
+              32
+            ],
+            [
+              36,
+              34
+            ],
+            [
+              37,
+              36
+            ],
+            [
+              38,
+              37
+            ],
+            [
+              39,
+              38
+            ],
+            [
+              40,
+              39
+            ],
+            [
+              41,
+              40
+            ]
+          ]
+        },
+        {
+          "nC": 44,
+          "rem_f": [
+            10,
+            10,
+            12,
+            12
+          ],
+          "q_n4": 2,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 2,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              13,
+              9
+            ],
+            [
+              14,
+              9
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              16,
+              11
+            ],
+            [
+              17,
+              11
+            ],
+            [
+              18,
+              11
+            ],
+            [
+              19,
+              12
+            ],
+            [
+              20,
+              13
+            ],
+            [
+              21,
+              15
+            ],
+            [
+              22,
+              16
+            ],
+            [
+              23,
+              17
+            ],
+            [
+              24,
+              20
+            ],
+            [
+              25,
+              21
+            ],
+            [
+              26,
+              22
+            ],
+            [
+              27,
+              23
+            ],
+            [
+              28,
+              24
+            ],
+            [
+              29,
+              25
+            ],
+            [
+              30,
+              26
+            ],
+            [
+              31,
+              27
+            ],
+            [
+              32,
+              29
+            ],
+            [
+              33,
+              30
+            ],
+            [
+              34,
+              31
+            ],
+            [
+              35,
+              32
+            ],
+            [
+              36,
+              33
+            ],
+            [
+              37,
+              34
+            ],
+            [
+              38,
+              36
+            ],
+            [
+              39,
+              38
+            ],
+            [
+              40,
+              39
+            ],
+            [
+              41,
+              40
+            ],
+            [
+              42,
+              41
+            ],
+            [
+              43,
+              42
+            ]
+          ]
+        },
+        {
+          "nC": 42,
+          "rem_f": [
+            8,
+            10,
+            12,
+            12
+          ],
+          "q_n4": 2,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 2,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              13,
+              9
+            ],
+            [
+              14,
+              9
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              16,
+              11
+            ],
+            [
+              17,
+              11
+            ],
+            [
+              18,
+              11
+            ],
+            [
+              19,
+              12
+            ],
+            [
+              20,
+              13
+            ],
+            [
+              21,
+              15
+            ],
+            [
+              22,
+              16
+            ],
+            [
+              23,
+              17
+            ],
+            [
+              24,
+              19
+            ],
+            [
+              25,
+              20
+            ],
+            [
+              26,
+              21
+            ],
+            [
+              27,
+              23
+            ],
+            [
+              28,
+              24
+            ],
+            [
+              29,
+              25
+            ],
+            [
+              30,
+              26
+            ],
+            [
+              31,
+              27
+            ],
+            [
+              32,
+              28
+            ],
+            [
+              33,
+              30
+            ],
+            [
+              34,
+              31
+            ],
+            [
+              35,
+              32
+            ],
+            [
+              36,
+              33
+            ],
+            [
+              37,
+              34
+            ],
+            [
+              38,
+              35
+            ],
+            [
+              39,
+              38
+            ],
+            [
+              40,
+              39
+            ],
+            [
+              41,
+              40
+            ]
+          ]
+        },
+        {
+          "nC": 44,
+          "rem_f": [
+            10,
+            10,
+            12,
+            12
+          ],
+          "q_n4": 2,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 2,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              12,
+              8
+            ],
+            [
+              13,
+              9
+            ],
+            [
+              14,
+              9
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              16,
+              11
+            ],
+            [
+              17,
+              11
+            ],
+            [
+              18,
+              11
+            ],
+            [
+              19,
+              12
+            ],
+            [
+              20,
+              13
+            ],
+            [
+              21,
+              15
+            ],
+            [
+              22,
+              16
+            ],
+            [
+              23,
+              17
+            ],
+            [
+              24,
+              19
+            ],
+            [
+              25,
+              20
+            ],
+            [
+              26,
+              21
+            ],
+            [
+              27,
+              22
+            ],
+            [
+              28,
+              23
+            ],
+            [
+              29,
+              24
+            ],
+            [
+              30,
+              25
+            ],
+            [
+              31,
+              26
+            ],
+            [
+              32,
+              27
+            ],
+            [
+              33,
+              28
+            ],
+            [
+              34,
+              29
+            ],
+            [
+              35,
+              31
+            ],
+            [
+              36,
+              33
+            ],
+            [
+              37,
+              34
+            ],
+            [
+              38,
+              35
+            ],
+            [
+              39,
+              36
+            ],
+            [
+              40,
+              37
+            ],
+            [
+              41,
+              40
+            ],
+            [
+              42,
+              41
+            ],
+            [
+              43,
+              42
+            ]
+          ]
+        },
+        {
+          "nC": 22,
+          "rem_f": [
+            10,
+            12
+          ],
+          "q_n4": 1,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 1,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              12,
+              9
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              14,
+              11
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              19,
+              17
+            ],
+            [
+              20,
+              19
+            ],
+            [
+              21,
+              20
+            ]
+          ]
+        }
+      ],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H054",
+      "regime": "Q",
+      "archived_states": 1,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 1,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 1,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H055",
+      "regime": "Q",
+      "archived_states": 4,
+      "archived_t2_tagged_states": 1,
+      "structural_expanded_states": 4,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 4,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H056",
+      "regime": "Q",
+      "archived_states": 1,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 1,
+      "extra_t4_leaves_count": 1,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 2,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [
+        {
+          "nC": 38,
+          "rem_f": [
+            8,
+            10,
+            10,
+            10
+          ],
+          "q_n4": 2,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 2,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              10,
+              7
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              12,
+              9
+            ],
+            [
+              13,
+              9
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              16,
+              12
+            ],
+            [
+              17,
+              14
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              19,
+              17
+            ],
+            [
+              20,
+              18
+            ],
+            [
+              21,
+              19
+            ],
+            [
+              22,
+              20
+            ],
+            [
+              23,
+              22
+            ],
+            [
+              24,
+              23
+            ],
+            [
+              25,
+              24
+            ],
+            [
+              26,
+              24
+            ],
+            [
+              27,
+              24
+            ],
+            [
+              28,
+              25
+            ],
+            [
+              29,
+              26
+            ],
+            [
+              30,
+              28
+            ],
+            [
+              31,
+              29
+            ],
+            [
+              32,
+              30
+            ],
+            [
+              33,
+              31
+            ],
+            [
+              34,
+              32
+            ],
+            [
+              35,
+              34
+            ],
+            [
+              36,
+              35
+            ],
+            [
+              37,
+              36
+            ]
+          ]
+        }
+      ],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H057",
+      "regime": "Q",
+      "archived_states": 3,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 3,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 3,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H058",
+      "regime": "Q",
+      "archived_states": 11,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 11,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 11,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H059",
+      "regime": "Q",
+      "archived_states": 1,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 1,
+      "extra_t4_leaves_count": 3,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 7,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [
+        {
+          "nC": 52,
+          "rem_f": [
+            10,
+            14,
+            14,
+            14
+          ],
+          "q_n4": 2,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 2,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              10,
+              8
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              16,
+              12
+            ],
+            [
+              17,
+              13
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              19,
+              16
+            ],
+            [
+              20,
+              17
+            ],
+            [
+              21,
+              19
+            ],
+            [
+              22,
+              20
+            ],
+            [
+              23,
+              20
+            ],
+            [
+              24,
+              20
+            ],
+            [
+              25,
+              21
+            ],
+            [
+              26,
+              22
+            ],
+            [
+              27,
+              23
+            ],
+            [
+              28,
+              25
+            ],
+            [
+              29,
+              26
+            ],
+            [
+              30,
+              27
+            ],
+            [
+              31,
+              28
+            ],
+            [
+              32,
+              29
+            ],
+            [
+              33,
+              30
+            ],
+            [
+              34,
+              31
+            ],
+            [
+              35,
+              32
+            ],
+            [
+              36,
+              33
+            ],
+            [
+              37,
+              34
+            ],
+            [
+              38,
+              35
+            ],
+            [
+              39,
+              37
+            ],
+            [
+              40,
+              38
+            ],
+            [
+              41,
+              39
+            ],
+            [
+              42,
+              40
+            ],
+            [
+              43,
+              41
+            ],
+            [
+              44,
+              42
+            ],
+            [
+              45,
+              43
+            ],
+            [
+              46,
+              44
+            ],
+            [
+              47,
+              45
+            ],
+            [
+              48,
+              46
+            ],
+            [
+              49,
+              48
+            ],
+            [
+              50,
+              49
+            ],
+            [
+              51,
+              50
+            ]
+          ]
+        },
+        {
+          "nC": 52,
+          "rem_f": [
+            10,
+            14,
+            14,
+            14
+          ],
+          "q_n4": 2,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 2,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              10,
+              8
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              16,
+              12
+            ],
+            [
+              17,
+              13
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              19,
+              16
+            ],
+            [
+              20,
+              17
+            ],
+            [
+              21,
+              17
+            ],
+            [
+              22,
+              19
+            ],
+            [
+              23,
+              20
+            ],
+            [
+              24,
+              20
+            ],
+            [
+              25,
+              20
+            ],
+            [
+              26,
+              21
+            ],
+            [
+              27,
+              23
+            ],
+            [
+              28,
+              24
+            ],
+            [
+              29,
+              26
+            ],
+            [
+              30,
+              27
+            ],
+            [
+              31,
+              28
+            ],
+            [
+              32,
+              29
+            ],
+            [
+              33,
+              30
+            ],
+            [
+              34,
+              31
+            ],
+            [
+              35,
+              32
+            ],
+            [
+              36,
+              33
+            ],
+            [
+              37,
+              34
+            ],
+            [
+              38,
+              35
+            ],
+            [
+              39,
+              36
+            ],
+            [
+              40,
+              38
+            ],
+            [
+              41,
+              39
+            ],
+            [
+              42,
+              40
+            ],
+            [
+              43,
+              41
+            ],
+            [
+              44,
+              42
+            ],
+            [
+              45,
+              43
+            ],
+            [
+              46,
+              44
+            ],
+            [
+              47,
+              45
+            ],
+            [
+              48,
+              47
+            ],
+            [
+              49,
+              48
+            ],
+            [
+              50,
+              49
+            ],
+            [
+              51,
+              50
+            ]
+          ]
+        },
+        {
+          "nC": 52,
+          "rem_f": [
+            10,
+            14,
+            14,
+            14
+          ],
+          "q_n4": 2,
+          "m_m44": 0,
+          "i_insert": -1,
+          "d_dimer": 2,
+          "t_trimer": 0,
+          "reason": "t4NegativeInsertCount",
+          "edges": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              10,
+              8
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              16,
+              12
+            ],
+            [
+              17,
+              13
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              19,
+              16
+            ],
+            [
+              20,
+              17
+            ],
+            [
+              21,
+              17
+            ],
+            [
+              22,
+              19
+            ],
+            [
+              23,
+              20
+            ],
+            [
+              24,
+              20
+            ],
+            [
+              25,
+              20
+            ],
+            [
+              26,
+              21
+            ],
+            [
+              27,
+              22
+            ],
+            [
+              28,
+              23
+            ],
+            [
+              29,
+              24
+            ],
+            [
+              30,
+              26
+            ],
+            [
+              31,
+              27
+            ],
+            [
+              32,
+              28
+            ],
+            [
+              33,
+              29
+            ],
+            [
+              34,
+              30
+            ],
+            [
+              35,
+              31
+            ],
+            [
+              36,
+              32
+            ],
+            [
+              37,
+              33
+            ],
+            [
+              38,
+              34
+            ],
+            [
+              39,
+              35
+            ],
+            [
+              40,
+              37
+            ],
+            [
+              41,
+              38
+            ],
+            [
+              42,
+              39
+            ],
+            [
+              43,
+              41
+            ],
+            [
+              44,
+              42
+            ],
+            [
+              45,
+              43
+            ],
+            [
+              46,
+              44
+            ],
+            [
+              47,
+              45
+            ],
+            [
+              48,
+              46
+            ],
+            [
+              49,
+              47
+            ],
+            [
+              50,
+              48
+            ],
+            [
+              51,
+              50
+            ]
+          ]
+        }
+      ],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D2_holdout",
+      "id": "H060",
+      "regime": "Q",
+      "archived_states": 6,
+      "archived_t2_tagged_states": 0,
+      "structural_expanded_states": 6,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 0,
+      "unpruned_non_monomer_states": 6,
+      "unpruned_branched_monomer_leaves": 0,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D3",
+      "id": "D3-A07_8-10-12_W",
+      "regime": "W",
+      "archived_states": 4,
+      "archived_t2_tagged_states": 3,
+      "structural_expanded_states": 4,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 1,
+      "unpruned_non_monomer_states": 4,
+      "unpruned_branched_monomer_leaves": 1,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    },
+    {
+      "dataset": "D3",
+      "id": "D3-A07_8-10-12_Q",
+      "regime": "Q",
+      "archived_states": 4,
+      "archived_t2_tagged_states": 3,
+      "structural_expanded_states": 4,
+      "extra_t4_leaves_count": 0,
+      "extra_non_t4_states_count": 0,
+      "branched_monomer_leaves_count": 1,
+      "unpruned_non_monomer_states": 4,
+      "unpruned_branched_monomer_leaves": 1,
+      "unpruned_reachable_linear_monomers": 0,
+      "extra_t4_leaves": [],
+      "extra_non_t4_states": [],
+      "reachable_monomers": 0
+    }
+  ]
+}

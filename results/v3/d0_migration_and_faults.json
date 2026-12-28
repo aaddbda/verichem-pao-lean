@@ -1,0 +1,78 @@
+{
+  "rules_version": "v3.0-frozen",
+  "v2_library_migrated_ok": 248,
+  "v2_library_total": 248,
+  "t4_quaternary_checked_ok": 95,
+  "t4_class_counts": [
+    {
+      "i": 0,
+      "d": 0,
+      "t": 1,
+      "q_n4": 2,
+      "m_m44": 1,
+      "count": 19
+    },
+    {
+      "i": 0,
+      "d": 1,
+      "t": 0,
+      "q_n4": 1,
+      "m_m44": 0,
+      "count": 32
+    },
+    {
+      "i": 0,
+      "d": 2,
+      "t": 0,
+      "q_n4": 2,
+      "m_m44": 0,
+      "count": 8
+    },
+    {
+      "i": 1,
+      "d": 1,
+      "t": 0,
+      "q_n4": 1,
+      "m_m44": 0,
+      "count": 36
+    }
+  ],
+  "fault_injection_and_controls": [
+    {
+      "id": "F1_claimed_monomers_99",
+      "expected": "REJECT",
+      "accepted": false,
+      "reason": "monomerCountMismatch"
+    },
+    {
+      "id": "F2_one_carbon_fake_dimer",
+      "expected": "REJECT",
+      "accepted": false,
+      "reason": "unapprovedFragmentTemplate"
+    },
+    {
+      "id": "F3_unconstructible_6_6_7_C20_fragment",
+      "expected": "REJECT",
+      "accepted": false,
+      "reason": "unapprovedFragmentTemplate"
+    },
+    {
+      "id": "F4_corrupted_vertex_bijection",
+      "expected": "REJECT",
+      "accepted": false,
+      "reason": "isomorphismCheckFailed"
+    },
+    {
+      "id": "F5_unconsumed_feedstock",
+      "expected": "REJECT",
+      "accepted": false,
+      "reason": "unconsumedFeedstock"
+    },
+    {
+      "id": "C1_valid_VL221_C40_trimer_coupling",
+      "expected": "ACCEPT",
+      "accepted": true,
+      "reason": null
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "kuznetsov2020_polym12092153": {
+    "doi": "10.3390/polym12092153",
+    "pmcid": "PMC7570275",
+    "file": "data/raw/v3_d3/pmc7570275_kuznetsov2020_polym12092153.xml",
+    "bytes": 157859,
+    "sha256": "12a34e1ae7a547f94c5750e86b051eebead444ad79668819929c5a76cca3c616",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7570275/fullTextXML",
+    "complete_article_tag": true
+  },
+  "nifantev2020_polym12071590": {
+    "doi": "10.3390/polym12071590",
+    "pmcid": "PMC7407618",
+    "file": "data/raw/v3_d3/pmc7407618_nifantev2020_polym12071590.xml",
+    "bytes": 186189,
+    "sha256": "2bc8bdb970a07e1388c0dba7ab7d9ec44cfc979e0963e687cb996f92ad560036",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7407618/fullTextXML",
+    "complete_article_tag": true
+  },
+  "nifantev2020_polym12051082": {
+    "doi": "10.3390/polym12051082",
+    "pmcid": "PMC7285168",
+    "file": "data/raw/v3_d3/pmc7285168_nifantev2020_polym12051082.xml",
+    "bytes": 415775,
+    "sha256": "fdb3d9e649a7a6aec0a4b36cdbd63f6166ef941e1d579e109db9702908fa711b",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7285168/fullTextXML",
+    "complete_article_tag": true
+  },
+  "liu2019_sciadv_aav5487_cached": {
+    "doi": "10.1126/sciadv.aav5487",
+    "pmcid": "PMC6358318",
+    "file": "data/raw/pmc6358318_sciadv_aav5487.xml",
+    "bytes": 116881,
+    "sha256": "e73fd33cfd496f49eaada9569403db8c9b1dd5d23e808d0929f7ceececd5e5a5",
+    "source_url": "cached_from_phase0",
+    "complete_article_tag": true
+  },
+  "zhao2020_acsomega_9b04361_cached": {
+    "doi": "10.1021/acsomega.9b04361",
+    "pmcid": "PMC7191570",
+    "file": "data/raw/pmc7191570_acsomega_9b04361.xml",
+    "bytes": 91902,
+    "sha256": "ffeb5f5dc9abc5bab1229053bceaeb5d17684f27bdc6e6aeb33a0c0bf34fbff7",
+    "source_url": "cached_from_phase0",
+    "complete_article_tag": true
+  },
+  "kuznetsov2020_fig1_png": {
+    "doi": "10.3390/polym12092153",
+    "pmcid": "PMC7570275",
+    "file": "data/raw/v3_d3/pmc7570275_fig1.png",
+    "bytes": 45655,
+    "sha256": "67e02d1a12986e34cbf8d14096bdd464f6f5beba740038045ca75aee9c31f91b",
+    "source_url": "https://www.mdpi.com/polymers/polymers-12-02153/article_deploy/html/images/polymers-12-02153-g001.png",
+    "complete_article_tag": true
+  },
+  "nifantev2020_sch11_png": {
+    "doi": "10.3390/polym12051082",
+    "pmcid": "PMC7285168",
+    "file": "data/raw/v3_d3/pmc7285168_sch11.png",
+    "bytes": 8461,
+    "sha256": "ff29dbd4ec994034f6061226dec9ebb57f88a5508dca1ce62b988ab824ab9930",
+    "source_url": "https://www.mdpi.com/polymers/polymers-12-01082/article_deploy/html/images/polymers-12-01082-sch011.png",
+    "complete_article_tag": true
+  }
+}

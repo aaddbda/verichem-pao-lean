@@ -1,0 +1,25 @@
+sample_id,material_class,catalyst,feedstock_or_ratio,reference_smiles,nu_40_mm2s,nu_100_mm2s,vi_reported,vi_astm_d2270,pour_point_C,pour_point_note,source_doi,table_or_row_id,notes
+Xu2020_T3_run1_1-hexene,characterized_quaternary_pao_oligomer_mixture,TiCl4/Et2AlCl,1-hexene,,,5.0,183.0,,-54.0,exact,10.1021/acsomega.9b04361,Table_3_run_1,conv=84.3%; PMC7191570 Table 3; quaternary-carbon oligomer base stock
+Xu2020_T3_run2_1-octene,characterized_quaternary_pao_oligomer_mixture,TiCl4/Et2AlCl,1-octene,,,5.4,190.0,,-60.0,exact,10.1021/acsomega.9b04361,Table_3_run_2,conv=81.2%; PMC7191570 Table 3; quaternary-carbon oligomer base stock
+Xu2020_T3_run3_1-decene,characterized_quaternary_pao_oligomer_mixture,TiCl4/Et2AlCl,1-decene,,,10.8,165.0,,-52.0,exact,10.1021/acsomega.9b04361,Table_3_run_3,conv=70.7%; PMC7191570 Table 3; quaternary-carbon oligomer base stock
+Xu2020_T3_run4_PAO6,commercial_pao_blend_reference,commercial,PAO6,,,5.9,139.0,,-54.0,exact,10.1021/acsomega.9b04361,Table_3_run_4,Commercial reference listed in PMC7191570 Table 3 (PAO6/PAO10)
+Xu2020_T3_run5_PAO10,commercial_pao_blend_reference,commercial,PAO10,,,10.1,133.0,,-45.0,exact,10.1021/acsomega.9b04361,Table_3_run_5,Commercial reference listed in PMC7191570 Table 3 (PAO6/PAO10)
+Xu2020_T4_run1_TiCl4_Et2AlCl_1to0,characterized_quaternary_pao_oligomer_mixture,TiCl4/Et2AlCl,C20/C10=1:0,,,6.3,144.0,,-62.0,exact,10.1021/acsomega.9b04361,Table_4_run_1,conv=72.2%; PMC7191570 Table 4
+Xu2020_T4_run2_TiCl4_Et2AlCl_2to1,characterized_quaternary_pao_oligomer_mixture,TiCl4/Et2AlCl,C20/C10=2:1,,,7.0,162.0,,-58.0,exact,10.1021/acsomega.9b04361,Table_4_run_2,conv=64.5%; PMC7191570 Table 4
+Xu2020_T4_run3_TiCl4_Et2AlCl_1to1,characterized_quaternary_pao_oligomer_mixture,TiCl4/Et2AlCl,C20/C10=1:1,,,7.7,167.0,,-58.0,exact,10.1021/acsomega.9b04361,Table_4_run_3,conv=61.5%; PMC7191570 Table 4
+Xu2020_T4_run4_TiCl4_Et2AlCl_1to2,characterized_quaternary_pao_oligomer_mixture,TiCl4/Et2AlCl,C20/C10=1:2,,,10.8,165.0,,-52.0,exact,10.1021/acsomega.9b04361,Table_4_run_4,conv=70.7%; PMC7191570 Table 4
+Xu2020_T4_run5_TiCl4_Et2AlCl_1to3,characterized_quaternary_pao_oligomer_mixture,TiCl4/Et2AlCl,C20/C10=1:3,,,12.7,175.0,,-50.0,exact,10.1021/acsomega.9b04361,Table_4_run_5,conv=59.7%; PMC7191570 Table 4
+Xu2020_T4_run6_TiCl4_Et2AlCl_0to1,characterized_quaternary_pao_oligomer_mixture,TiCl4/Et2AlCl,C20/C10=0:1,,,26.0,169.0,,-31.0,exact,10.1021/acsomega.9b04361,Table_4_run_6,conv=67.9%; PMC7191570 Table 4
+Xu2020_T4_run7_TiCl4_Et2AlCl_0to1,characterized_quaternary_pao_oligomer_mixture,TiCl4/Et2AlCl,C20/C10=0:1,,,12.2,163.0,,-44.0,exact,10.1021/acsomega.9b04361,Table_4_run_7,conv=55.4%; PMC7191570 Table 4
+Xu2020_T4_run8_AlCl3_1to0,characterized_quaternary_pao_oligomer_mixture,AlCl3,C20/C10=1:0,,,8.9,141.0,,-46.0,exact,10.1021/acsomega.9b04361,Table_4_run_8,conv=88.2%; PMC7191570 Table 4
+Xu2020_T4_run9_AlCl3_2to1,characterized_quaternary_pao_oligomer_mixture,AlCl3,C20/C10=2:1,,,10.2,152.0,,-42.0,exact,10.1021/acsomega.9b04361,Table_4_run_9,conv=70.5%; PMC7191570 Table 4
+Xu2020_T4_run10_AlCl3_1to1,characterized_quaternary_pao_oligomer_mixture,AlCl3,C20/C10=1:1,,,10.0,136.0,,-42.0,exact,10.1021/acsomega.9b04361,Table_4_run_10,conv=78.4%; PMC7191570 Table 4
+Xu2020_T4_run11_AlCl3_1to2,characterized_quaternary_pao_oligomer_mixture,AlCl3,C20/C10=1:2,,,10.4,137.0,,-41.0,exact,10.1021/acsomega.9b04361,Table_4_run_11,conv=88.3%; PMC7191570 Table 4
+Xu2020_T4_run12_AlCl3_1to3,characterized_quaternary_pao_oligomer_mixture,AlCl3,C20/C10=1:3,,,10.2,132.0,,-41.0,exact,10.1021/acsomega.9b04361,Table_4_run_12,conv=76.7%; PMC7191570 Table 4
+Xu2020_T4_run13_AlCl3_0to1,characterized_quaternary_pao_oligomer_mixture,AlCl3,C20/C10=0:1,,,10.5,126.0,,-41.0,exact,10.1021/acsomega.9b04361,Table_4_run_13,conv=81.5%; PMC7191570 Table 4
+Dong2019_C10_tetramer_89.6pct,single_component_enriched_pao_tetramer,Metallocene + Ziegler-Natta,1-decene tetramer (89.6%),,,6.4,148,,,not_in_open_abstract,10.1021/acs.energyfuels.9b02938,Abstract,89.6% alpha-olefin tetramer product reported in Dong et al. (2019) Energy & Fuels 33(10):9796-9804
+Liu2019_T2_C30_FL1,synthesized_furan_lubricant_non_alkane,Aquivion PW98,C30-FL1,,12.91,3.14,105.0,104.08,-63.0,upper_bound,10.1126/sciadv.aav5487,Table_2_row_1,PMC6358318 Table 2
+Liu2019_T2_C30_SFL1,synthesized_furan_lubricant_non_alkane,Pd/C,C30-SFL1,,17.92,3.91,113.0,112.46,-60.0,upper_bound,10.1126/sciadv.aav5487,Table_2_row_2,PMC6358318 Table 2
+Liu2019_T2_C30_BPAOL1,synthesized_bpaol_86pct_yield,Aquivion PW98 / Ir-ReOx/SiO2,C30-BPAOL1,CCCCCCCCCCCC(CCCCCCCCC)CCCCCCCCC,11.84,3.19,140.0,140.04,-21.0,exact,10.1126/sciadv.aav5487,Table_2_row_3,PMC6358318 Table 2; C30-BPAOL1 HDO yield 86% (minor C21/C9 cracking noted in text)
+Liu2019_T2_ExxonMobil_PAO4,commercial_base_oil_reference,commercial,ExxonMobil PAO4,,19.0,4.1,126.0,116.83,-66.0,exact,10.1126/sciadv.aav5487,Table_2_row_4,PMC6358318 Table 2
+Liu2019_T2_Group_II_150_N,commercial_base_oil_reference,commercial,Group II (150 N),,30.6,5.3,106.0,105.07,-13.0,exact,10.1126/sciadv.aav5487,Table_2_row_5,PMC6358318 Table 2

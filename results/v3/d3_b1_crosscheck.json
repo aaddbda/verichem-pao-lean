@@ -1,0 +1,628 @@
+{
+  "audit_name": "d3_grade_a_b1_crosscheck",
+  "non_wadj_cells_checked": 42,
+  "wadj_cells_forward_bfs_only": 14,
+  "disagreements_b2_vs_b1": 0,
+  "total_b1_expansions": 67,
+  "all_b1_certs_verified": true,
+  "cells": [
+    {
+      "entry_id": "D3-A01",
+      "feedstock": [
+        4,
+        4
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A01",
+      "feedstock": [
+        4,
+        4
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A01",
+      "feedstock": [
+        4,
+        4
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A02",
+      "feedstock": [
+        6,
+        6
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A02",
+      "feedstock": [
+        6,
+        6
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A02",
+      "feedstock": [
+        6,
+        6
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A03",
+      "feedstock": [
+        8,
+        8
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A03",
+      "feedstock": [
+        8,
+        8
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A03",
+      "feedstock": [
+        8,
+        8
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A04",
+      "feedstock": [
+        10,
+        10
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A04",
+      "feedstock": [
+        10,
+        10
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A04",
+      "feedstock": [
+        10,
+        10
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A04",
+      "feedstock": [
+        8,
+        12
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A04",
+      "feedstock": [
+        8,
+        12
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A04",
+      "feedstock": [
+        8,
+        12
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A05",
+      "feedstock": [
+        8,
+        8
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "reverse_closed_set_neg",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A05",
+      "feedstock": [
+        8,
+        8
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A05",
+      "feedstock": [
+        8,
+        8
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A06",
+      "feedstock": [
+        6,
+        6
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "reverse_closed_set_neg",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A06",
+      "feedstock": [
+        6,
+        6
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "reverse_closed_set_neg",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A06",
+      "feedstock": [
+        6,
+        6
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "reverse_closed_set_neg",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A07",
+      "feedstock": [
+        10,
+        10,
+        10
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "reverse_closed_set_neg",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A07",
+      "feedstock": [
+        10,
+        10,
+        10
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "reverse_closed_set_neg",
+      "b1_verify_ok": true,
+      "b1_expansions": 2,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A07",
+      "feedstock": [
+        10,
+        10,
+        10
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "reverse_closed_set_neg",
+      "b1_verify_ok": true,
+      "b1_expansions": 2,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A07",
+      "feedstock": [
+        8,
+        10,
+        12
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "reverse_closed_set_neg",
+      "b1_verify_ok": true,
+      "b1_expansions": 1,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A07",
+      "feedstock": [
+        8,
+        10,
+        12
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "reverse_closed_set_neg",
+      "b1_verify_ok": true,
+      "b1_expansions": 4,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A07",
+      "feedstock": [
+        8,
+        10,
+        12
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "reverse_closed_set_neg",
+      "b1_verify_ok": true,
+      "b1_expansions": 4,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A08",
+      "feedstock": [
+        6,
+        6,
+        6
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 2,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A08",
+      "feedstock": [
+        6,
+        6,
+        6
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 2,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A08",
+      "feedstock": [
+        6,
+        6,
+        6
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 2,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A09",
+      "feedstock": [
+        8,
+        8,
+        8
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 2,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A09",
+      "feedstock": [
+        8,
+        8,
+        8
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 2,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A09",
+      "feedstock": [
+        8,
+        8,
+        8
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 2,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A10",
+      "feedstock": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 3,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A10",
+      "feedstock": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 3,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A10",
+      "feedstock": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 3,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A11",
+      "feedstock": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 3,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A11",
+      "feedstock": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 3,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A11",
+      "feedstock": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 3,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A12",
+      "feedstock": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "regime": "M",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "short_neg_B0",
+      "b1_verify_ok": true,
+      "b1_expansions": 0,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A12",
+      "feedstock": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "regime": "W",
+      "b2_archived_verdict": "NO",
+      "b1_verdict": "NO",
+      "b1_cert_type": "short_neg_B0",
+      "b1_verify_ok": true,
+      "b1_expansions": 0,
+      "agree": true
+    },
+    {
+      "entry_id": "D3-A12",
+      "feedstock": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "regime": "Q",
+      "b2_archived_verdict": "YES",
+      "b1_verdict": "YES",
+      "b1_cert_type": "positive_trace_bijection",
+      "b1_verify_ok": true,
+      "b1_expansions": 2,
+      "agree": true
+    }
+  ]
+}

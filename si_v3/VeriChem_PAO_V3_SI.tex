@@ -1,0 +1,446 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.82in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,microtype,xcolor,graphicx,placeins,array}
+\usepackage{xurl}
+\definecolor{ink}{HTML}{173753}
+\definecolor{teal}{HTML}{006B66}
+\definecolor{rust}{HTML}{A63C1C}
+\usepackage[colorlinks,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+
+\setlength{\parskip}{2.8pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{6em}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\hbadness=10000
+\renewcommand{\topfraction}{0.90}
+\renewcommand{\bottomfraction}{0.88}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.82}
+\renewcommand{\thetable}{S\arabic{table}}
+\raggedbottom
+
+\title{\color{ink}\bfseries Supporting Information for:\\Feedstock Identifiability and Verified Reachability of Poly-$\alpha$-Olefin Carbon Skeletons}
+\author{Wangchaohong Ke\\
+\small School of Chemistry and Molecular Engineering,\\
+\small East China University of Science and Technology, 130 Meilong Road, Shanghai 200237, China\\
+\small \href{mailto:kewangchaohong@gmail.com}{kewangchaohong@gmail.com} \quad
+ORCID: \href{https://orcid.org/0009-0005-2875-719X}{0009-0005-2875-719X}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{S1. File Inventory, Audit Closure, and Abbreviations}
+
+Table~\ref{tab:s1_inv} indexes primary V3 artifacts, Table~\ref{tab:s1_close} summarizes review-item closure, and Table~\ref{tab:s1_abbr} defines abbreviations used across the manuscript and SI.
+
+\begin{table}[htbp]
+\centering
+\caption{Inventory of VeriChem-PAO~V3 primary artifacts.}\label{tab:s1_inv}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lll@{}}
+\toprule
+Artifact Path & Category & Summary \\
+\midrule
+\texttt{docs/V3\_RULES\_SPEC.md} & Spec & Frozen \texttt{v3.0-frozen} rules ($\mathrm{M}/\mathrm{W}/\mathrm{W}_{\mathrm{adj}}/\mathrm{Q}$) \\
+\texttt{docs/V3\_CLAIMS\_MATRIX.md} & Ledger & Claims C1--C8 \& verification gates G1--G6 \\
+\texttt{lean\_v3/V3*.lean} (8 files) & Lean 4.36.0 & 7 proof modules (289 theorems) + \texttt{V3Audit.lean} \\
+\texttt{logs/v3\_lean\_ci/axioms.txt} & Audit Log & Exact \texttt{\#print axioms} output (289 standard-axiom theorems) \\
+\texttt{src/v3\_rules.py}, \texttt{v3\_search.py}, \texttt{v3\_verify.py} & Engine & Exact AHU iso, \textbf{T1/T2/T4}, \texttt{B0/B1/B2}, hardened standalone verifier \\
+\texttt{src/v3\_audit\_*.py} (5 scripts) & Audit & \texttt{reverse\_33}, \texttt{d3\_b1}, \texttt{bootstrap}, \texttt{renumbering}, \texttt{qspr\_provenance} \\
+\texttt{src/v3\_generate\_replay480.py} & Replay Gen. & Deterministic seed \texttt{20261227} 480-case Lean emitter \\
+\texttt{data/v3/dimers\_d0.jsonl} & Dev (\texttt{D0}) & 36 dimer queries (12 each in $\mathrm{M}/\mathrm{W}/\mathrm{Q}$; 12 target/feedstock specs) \\
+\texttt{data/v3/d2\_blind\_120.jsonl} & Stress Test & Frozen 120-target $C_{38}$--$C_{70}$ set ($\ge 1$ $C_{14}$ monomer; SHA-256) \\
+\texttt{data/v3/d2\_holdout\_60.jsonl} & Holdout & Separately generated 60-target $C_{32}$--$C_{64}$ set (seed \texttt{20261228}) \\
+\texttt{data/v3/d3\_literature\_structures.csv} & Lit. Set & 18 entries (A=12, B=5, C=1) from OA XML, CC-BY figs, US8373011B2 \\
+\texttt{results/v3/*.jsonl}, \texttt{*audit.json} & Certs / Audit & 236 certs + 5 audit JSONs (\texttt{reverse33}, \texttt{bootstrap}, \texttt{renumbering}, \texttt{qspr}, \texttt{d3\_b1}) \\
+\texttt{README\_V3.md}, \texttt{verify\_v3.sh}, \texttt{SHA256SUMS\_V3.txt} & Repro. & Entry-point guide + non-mutating end-to-end check covering all archive entries \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Resolution of independent review items across V3.}\label{tab:s1_close}
+\renewcommand{\arraystretch}{0.88}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{5.8cm}@{}}
+\toprule
+Audit Item & Earlier Status & V3 Closure (\texttt{v3.0-frozen}) \\
+\midrule
+\textbf{T2} converse overclaim & \texttt{checkT2EqualLenW} worded as iff & Fixed to \texttt{EqualLenWDecomp} iff + one-way checker + \texttt{midJoin55} Lean proof \\
+\addlinespace
+Loose raw-graph guard & Count check on 400 neg.; \texttt{Q [4]} rejected & Fixed \texttt{Q [4]} guard; added strict bijection check + \texttt{Y(1,8,10)} vs \texttt{Y(1,7,11)} \texttt{rfl} \\
+\addlinespace
+\textbf{T4} step count \& \textbf{T3} closure & Existential $(i,d,t)$; shared peel code & Proved \texttt{theorem\_T4\_\allowbreak step\_counts}, \texttt{V3ReversePeel.lean} (\textbf{T3d--f}), standalone \texttt{src/v3\_verify.py} (0 imports from \texttt{v3\_search.py}) \\
+\addlinespace
+Python solver edge cases & \texttt{M} monomer, \texttt{W\_adj}, \texttt{OTHER}, 0-budget, \texttt{raw\_fragment} & All fixed; strict non-bool \texttt{int}/JSON schema, shared \texttt{W\_adj} deadline, verified-exit guard (no raw \texttt{assert}) \\
+\addlinespace
+\texttt{D2} certs \& holdout & Summary-only \texttt{NO}; combined gen/eval & 120/120 verified certs + 5-mutation tamper audit + sensitivity + 60-query synthetic holdout \\
+\addlinespace
+\texttt{D3} provenance \& \texttt{WP3} & XML-only A=7; global filter; stale S11/S12 & Expanded to A=12 (56/56 certs, incl.\ \texttt{D22h} \texttt{US8373011B2}); fold-internal filter; S11/S12 synced \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Summary of abbreviations and symbols.}\label{tab:s1_abbr}
+\renewcommand{\arraystretch}{0.88}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{5.1cm}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{5.1cm}@{}}
+\toprule
+Term & Meaning & Term & Meaning \\
+\midrule
+\texttt{AHU} & Aho--Hopcroft--Ullman tree canonicalization & \texttt{B0/B1/B2} & Screen / unpruned / \textbf{T1+T2+T4} solver \\
+\texttt{OOF} & Out-of-fold cross-validation prediction & \texttt{D0--D3} & Dev, 48-set, stress-test, literature sets \\
+\texttt{per-FS} & Best model within a single feature set & \texttt{WP1/WP3} & Nested $C_{30+}$ audit / strong baselines \\
+$i, d, t$ & Insertions, dimer, trimer couplings & \texttt{CV} & Cross-validation (\texttt{GroupKFold($n_{\mathrm{C}}$)}) \\
+\texttt{KRR} / \texttt{WL} & Kernel Ridge / Weisfeiler--Lehman kernel & \texttt{ET} / \texttt{XGB} & ExtraTrees / XGBoost regressor \\
+\texttt{MAPIE} & Cross-conformal interval estimator (90\%) & $n_4, m_{44}$ & Quaternary atoms / quat--quat edges \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\FloatBarrier
+\section*{S2. Lean 4.36.0 Kernel Audit and Deduplicated 480-Case Replay}
+
+\texttt{bash src/v3\_lean.sh} compiles the 4 read-only V2 base modules (\textbf{95} bundled theorems; \textbf{449} in the separate sealed V2 archive, SHA-256 \texttt{dc9f22ab\allowbreak e2036185\allowbreak 50973588\allowbreak 407aeced\allowbreak c743502e\allowbreak 063f8903\allowbreak 2d4352fd\allowbreak 2c70c570}) and all 7 V3 modules in Lean~4.36.0 with zero warnings, zero forbidden tokens, single \mbox{namespace} per file, and exact \texttt{\#print axioms} verification across \textbf{289} theorems in 102.0~s (axioms strictly within \texttt{\{propext, Classical.choice, Quot.sound\}}). The \texttt{lean\_v3/V3ReversePeel.lean} module (\textbf{26} theorems) proves active-site degree invariants (\texttt{runV3\_metalSite\_deg\_le2\_or\_4}), unused-feedstock stripping, the necessary structural-parent condition \texttt{theorem\_T3\_reverse\_peel\_complete} (\textbf{T3d}; \texttt{RevPeelStep} abstracts away metal-site and walk history), conditional reverse closed-set soundness \texttt{theorem\_T3\_reverse\_closed\_set\_sound} (\textbf{T3e}, parameterized by \texttt{hclosed}), post-exhaustion walk elimination \texttt{theorem\_T3\_post\_exhaustion\_walk\_eliminable} (\textbf{T3f}), and concrete \texttt{D22h} dual-route witnesses (\texttt{d22h\_distinct\_Q\_witnesses}). While \textbf{T3f} justifies omitting post-exhaustion walks in the forward verifier, site-preserving tree-isomorphism merging and JSON-to-Lean bridging remain implementation-layer boundaries. Archived \texttt{reverse\_closed\_set\_neg} certs (33 total: 12 \texttt{D2} + 19 \texttt{D2\_holdout} + 2 \texttt{D3}) are checked in Python by \texttt{src/v3\_verify.py} (not individually replayed in Lean), which enforces first-read duplicate-key rejection (\texttt{object\_pairs\_hook}), per-state key whitelists, exact per-branch \texttt{reason} verification (\texttt{B0}, \texttt{T4}, \texttt{T2}, \texttt{T1}, and \texttt{reverse\_closed\_set\_neg}), and exact \texttt{decode\_pure12\_sequences} checks for \texttt{short\_neg\_T1}. (In Lean, \texttt{fault\_F1\_99monomer\_rejected} tests inserting a length-99 monomer after feedstock exhaustion; the self-reported \texttt{claimed\_monomers = 99} fault is tested in Python \texttt{src/v3\_stage1\_checks.py} and \texttt{src/v3\_verify.py}.) A canonicalizer-decoupled pure-structural audit (\texttt{src/v3\_audit\_reverse\_33.py}, using a local BFS tree-center nested-tuple encoder with zero helper imports from \texttt{v3\_verify.py} $\to$ \texttt{results/v3/reverse33\_structural\_audit.json}) verifies 180 expanded states (including 1 extra $\mathrm{W}$ parent, \texttt{H039}) + 21 \textbf{T4}-pruned parent leaves (all $i = r - 1 - 2n_4 + m_{44} = -1$ across 7 $\mathrm{Q}$ certs: \texttt{D2-117--120, H053, H056, H059}), totaling \textbf{201} non-monomer closed states plus \textbf{26} branched monomer leaves encountered under \textbf{T4}-only cutoffs (skipping \textbf{T2} pruning; unpruned check without \textbf{T2/T4}: \textbf{207} non-monomer states + \textbf{35} branched monomer leaves, 0 reachable linear monomers). Table~\ref{tab:s2_replay} reports 80 valid replay blocks yielding \textbf{62} unique strict positive traces (\textbf{50} unique unlabeled target trees) and \textbf{322} unique count-level pre-screen rejections across \textbf{400} negative cases (\textbf{480} total generated cases).
+
+\begin{table}[htbp]
+\centering
+\caption{Full 480-case Lean~4.36.0 kernel replay (\texttt{lean\_v3/V3Replay480.lean}, seed \texttt{20261227}).}\label{tab:s2_replay}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Batch Theorem & Category / Verifier & Total & Unique & Kernel Verdict \\
+\midrule
+\texttt{replay480\_valid\_batch\_1..4} & Valid (\texttt{verifyPosCert}, strict bijection; 50 unique trees) & 80 & 62 & 80/80 \textsc{accept} (\texttt{:=~rfl}) \\
+\texttt{replay480\_neg\_H1} & \texttt{H1\_PENTAVALENT} (pre-screen) & 50 & 48 & 50/50 \textsc{reject} (\texttt{:=~rfl}) \\
+\texttt{replay480\_neg\_H2} & \texttt{H2\_RING\_CLOSURE} (pre-screen) & 50 & 49 & 50/50 \textsc{reject} (\texttt{:=~rfl}) \\
+\texttt{replay480\_neg\_H3} & \texttt{H3\_DISCONNECTED\_CYCLIC\_FOREST} & 50 & 32 & 50/50 \textsc{reject} (\texttt{:=~rfl}) \\
+\texttt{replay480\_neg\_H4} & \texttt{H4\_WRONG\_STOICHIOMETRY} & 50 & 21 & 50/50 \textsc{reject} (\texttt{:=~rfl}) \\
+\texttt{replay480\_neg\_H5} & \texttt{H5\_QUAT\_UNDER\_METALLOCENE12} & 50 & 49 & 50/50 \textsc{reject} (\texttt{:=~rfl}) \\
+\texttt{replay480\_neg\_H6} & \texttt{H6\_M33\_OR\_M13\_UNDER\_METALLOCENE12} & 50 & 26 & 50/50 \textsc{reject} (\texttt{:=~rfl}) \\
+\texttt{replay480\_neg\_H7} & \texttt{H7\_QUAT\_UNDER\_CHAINWALKING} & 50 & 47 & 50/50 \textsc{reject} (\texttt{:=~rfl}) \\
+\texttt{replay480\_neg\_H8} & \texttt{H8\_FEEDSTOCK\_MEMORY\_VIOLATION} & 50 & 50 & 50/50 \textsc{reject} (\texttt{:=~rfl}) \\
+\midrule
+\texttt{replay480\_total\_count} & Total replayed cases & \textbf{480} & \textbf{384} & \textbf{480/480 match} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\FloatBarrier
+\section*{S3. Complete \texttt{D1} 48-Set Verification and \texorpdfstring{$\mathrm{W}_{\mathrm{adj}}$}{W\_adj} Sensitivity}
+
+Table~\ref{tab:s3_d1} lists exact reachable unlabeled tree counts across all 16 multisets from $\{8,10,12\}$, $r \in \{2,3\}$ ($\mathrm{sym\_diff} = 0$ on 48/48 sets). Every multiset satisfies $\mathrm{Reach}(\mathrm{W}_{\mathrm{adj}}) \subseteq \mathrm{Reach}(\mathrm{W})$.
+
+\begin{table}[htbp]
+\centering
+\caption{Complete \texttt{D1} exact reachability counts and $\mathrm{W}_{\mathrm{adj}}$ sensitivity.}\label{tab:s3_d1}
+\begin{tabular}{@{}lcrrrrr@{}}
+\toprule
+Feedstock $F$ & $n_{\mathrm{C}}$ & $|\mathrm{M}|$ & $|\mathrm{W}_{\mathrm{adj}}|$ & $|\mathrm{W}|$ & $|\mathrm{Q}|$ & $|\mathrm{W} \setminus \mathrm{W}_{\mathrm{adj}}|$ \\
+\midrule
+$[8, 8]$ & 16 & 1 & 7 & 7 & 7 & 0 \\
+$[8, 10]$ & 18 & 2 & 14 & 14 & 14 & 0 \\
+$[8, 12]$ & 20 & 2 & 16 & 16 & 16 & 0 \\
+$[10, 10]$ & 20 & 1 & 9 & 9 & 9 & 0 \\
+$[10, 12]$ & 22 & 2 & 18 & 18 & 18 & 0 \\
+$[12, 12]$ & 24 & 1 & 11 & 11 & 11 & 0 \\
+\addlinespace
+$[8, 8, 8]$ & 24 & 1 & 66 & 123 & 127 & 57 \\
+$[8, 8, 10]$ & 26 & 3 & 202 & 395 & 407 & 193 \\
+$[8, 8, 12]$ & 28 & 3 & 238 & 489 & 502 & 251 \\
+$[8, 10, 10]$ & 28 & 3 & 237 & 478 & 491 & 241 \\
+$[8, 10, 12]$ & 30 & 6 & 517 & 1,086 & 1,113 & 569 \\
+$[8, 12, 12]$ & 32 & 3 & 320 & 683 & 698 & 363 \\
+$[10, 10, 10]$ & 30 & 1 & 104 & 212 & 217 & 108 \\
+$[10, 10, 12]$ & 32 & 3 & 317 & 671 & 686 & 354 \\
+$[10, 12, 12]$ & 34 & 3 & 360 & 778 & 794 & 418 \\
+$[12, 12, 12]$ & 36 & 1 & 150 & 325 & 331 & 175 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+\section*{S4. \texttt{D2} Stress-Test Breakdown and Separately Generated \texttt{D2\_holdout} Results}
+
+Table~\ref{tab:s4_d2} reports deterministic stratified paired bootstrap reductions (2,000 resamples, seed \texttt{20261227}, rows sorted by \texttt{query\_id}; reproduced by \texttt{src/v3\_audit\_bootstrap.py} $\to$ \texttt{results/v3/bootstrap\_sensitivity\_audit.json}) for \texttt{B2} vs.\ \texttt{B1} on the frozen 120-query \texttt{D2} biased hard-negative stress test ($C_{38}$--$C_{70}$, each using $\ge 1$ $C_{14}$ monomer; \texttt{tracemalloc} enabled; negative-truth provenance: 48/60 screened by \textbf{T1/T2/T4} overlapping \texttt{B2}, 8/60 by unpruned \texttt{B1}, and 4/60 \texttt{q\_neg\_broken\_dimer\_arm} by \texttt{B2}). Table~\ref{tab:s4_holdout} reports the separately generated, non-\textbf{T4}-targeted 60-query synthetic holdout (\texttt{D2\_holdout}, $C_{32}$--$C_{64}$, seed \texttt{20261228}, 60/60 verified certificates, no \texttt{tracemalloc}; do not compare absolute runtimes across datasets). Earlier V3.2 prose quoted $[-8.27\%, 17.79\%]$ (\texttt{D2} excl.\ 12 \textbf{T4}-neg.\ time) and $[1.54\%, 28.40\%]$ (\texttt{D2\_holdout} $\mathrm{W}+\mathrm{Q}$ time) under a different RNG-stream draw order; the standalone script standardizes \texttt{query\_id} sorting and per-dataset seeds (0.08--0.64~pp delta). All timing columns are frozen from the V3.2 embedded-verifier snapshot (V3.3--V3.7 refactor \texttt{src/v3\_verify.py} and re-verify archived certificates without re-benchmarking), so expansion count is the primary metric. Under \texttt{mode=B0}, \texttt{W\_adj} now runs the shared pure screen without invoking forward BFS (while \texttt{B1}/\texttt{B2} route \texttt{W\_adj} directly to forward BFS). Segmented timings sum search, trace-build (including positive JSON serialization), and verify stages; \texttt{B0}/\texttt{B1\_fwd} report real wall time alongside penalized budgets for \textsc{unknown} runs. Excluding the 120 \texttt{B1} self-comparisons in \texttt{D2}, cross-configuration disagreements are 0/520 (520/520 agreement; 0/120 \texttt{B2} vs.\ \texttt{B1}); on \texttt{D2\_holdout}, \texttt{M} negatives were screened via \textbf{T1} and \texttt{W}/\texttt{Q} negatives via unpruned \texttt{B1}, \texttt{M}/\texttt{Q} negatives were regrafted from positives, and all \texttt{W} negatives have $r=4$. Post-hoc cluster-bootstrap over the 33 \texttt{D2\_holdout} feedstock multisets gives expansion reduction 95\% CI [13.92\%, 33.99\%]. Per-query win/tie/loss and vertex-renumbering diagnostics (\texttt{src/v3\_audit\_renumbering.py} $\to$ \texttt{results/v3/renumbering\_sensitivity\_audit.json}) show: on \texttt{D2} (120), 59 saved / 61 tied / 0 increased (median 0.0); on \texttt{D2\_holdout} (60), 22 saved ($\mathrm{M}$:16, $\mathrm{W}$:2, $\mathrm{Q}$:4) / 38 tied / 0 increased (median 0.0; $\mathrm{M}$ contributes 65.5\% of saved expansions); on the 10 $\mathrm{M}$-negative holdout queries, \texttt{T1} checks 150 permutations (expansions $22 \to 10$, frozen V3.2 time $18.70 \to 27.86$~ms); on the 20 $\mathrm{W}/\mathrm{Q}$ positive holdout queries (single sequential NumPy stream, \texttt{seed=20261228}), \texttt{B1}$\to$\texttt{B2} expansions shift from $81 \to 79$ (2.47\%, 0/20 changed) under archived numbering, to $201 \to 178$ (11.44\%, 17/20 changed) under reversed numbering, and to $121 \to 110$ (9.09\%, 12/20 changed) under random permutation. Across \textbf{20 independent random vertex renumberings} (\texttt{seeds=20261228..20261247}; 7,200 verified solves, 0 disagreements): on all 60 \texttt{D2\_holdout} queries, mean reduction is \textbf{24.68\%} $\pm$ 1.38\% (range [21.21\%, 26.81\%]; mean $273.25 \to 205.95$; $\mathrm{W}+\mathrm{Q}$: 14.44\% $\pm$ 1.34\% [11.20\%, 16.67\%]; $\mathrm{M}$: 64.29\% $\pm$ 0.00\%; $\mathrm{W}$: 1.72\% $\pm$ 0.29\%; $\mathrm{Q}$: 30.32\% $\pm$ 1.90\%); on all 120 \texttt{D2} queries, mean reduction is \textbf{49.43\%} $\pm$ 1.38\% (range [47.34\%, 51.90\%]; mean $693.30 \to 350.85$; $\mathrm{W}+\mathrm{Q}$: 48.09\% $\pm$ 1.56\% [45.77\%, 50.89\%]; $\mathrm{M}$: 57.89\% $\pm$ 0.00\%; $\mathrm{W}$: 8.35\% $\pm$ 0.75\%; $\mathrm{Q}$: 73.61\% $\pm$ 1.49\%).
+
+\begin{table}[htbp]
+\centering
+\caption{Stratified paired bootstrap reductions (\texttt{B2} vs.\ \texttt{B1}) and post-hoc sensitivity on frozen 120-query \texttt{D2} (segmented times include full 120/120 independent certificate verification and positive JSON serialization; frozen V3.2 logs, \texttt{tracemalloc} enabled).}\label{tab:s4_d2}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Subset ($n$) & \texttt{B1} Exp. & \texttt{B2} Exp. & Exp.\ Red.\ [95\% CI] & \texttt{B1} Time (s) & \texttt{B2} Time (s) & Time Red.\ [95\% CI] \\
+\midrule
+All (120) & 693 & 353 & 49.06\% [35.45\%, 60.57\%] & 3.213 & 2.291 & 28.72\% [11.81\%, 43.38\%] \\
+$\mathrm{W}+\mathrm{Q}$ (80) & 598 & 313 & 47.66\% [31.42\%, 60.83\%] & 2.659 & 1.616 & 39.23\% [24.33\%, 52.94\%] \\
+$\mathrm{M}$ only (40) & 95 & 40 & 57.89\% [55.56\%, 59.60\%] & 0.555 & 0.675 & $-21.66\%$ [$-80.33\%$, $20.12\%$] \\
+$\mathrm{W}$ only (40) & 235 & 217 & 7.66\% [3.88\%, 13.25\%] & 1.272 & 1.151 & 9.48\% [0.10\%, 20.32\%] \\
+$\mathrm{Q}$ only (40) & 363 & 96 & 73.55\% [56.08\%, 82.92\%] & 1.387 & 0.465 & 66.50\% [47.40\%, 77.74\%] \\
+\midrule
+Excl.\ 12 \textbf{T4}-neg.\ (108) & 461 & 341 & 26.03\% [20.59\%, 32.18\%] & 2.409 & 2.270 & 5.75\% [$-8.35\%$, $17.60\%$] \\
+Excl.\ 12 preflight (108) & 661 & 331 & 49.92\% [36.41\%, 60.91\%] & --- & --- & Post-hoc sensitivity \\
+Positives only (60) & 292 & 209 & 28.42\% [21.89\%, 35.58\%] & --- & --- & Post-hoc sensitivity \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Separately generated 60-query synthetic holdout (\texttt{D2\_holdout}, $C_{32}$--$C_{64}$, SHA-256 \texttt{84d5e065\allowbreak 83085d09}\ldots; \texttt{B1}/\texttt{B2} 60/60 completed, 60/60 verified certs, 0 disagreements with \texttt{B1}; segmented times, no \texttt{tracemalloc}).}\label{tab:s4_holdout}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Subset ($n$) & \texttt{B1} Exp. & \texttt{B2} Exp. & Exp.\ Red.\ [95\% CI] & \texttt{B1} Time (s) & \texttt{B2} Time (s) & Time Red.\ [95\% CI] \\
+\midrule
+All (60) & 230 & 175 & 23.91\% [17.00\%, 32.56\%] & 0.300 & 0.256 & 14.70\% [1.75\%, 27.49\%] \\
+$\mathrm{W}+\mathrm{Q}$ (40) & 174 & 155 & 10.92\% [2.48\%, 21.25\%] & 0.258 & 0.219 & 15.39\% [2.08\%, 29.04\%] \\
+$\mathrm{M}$ only (20) & 56 & 20 & 64.29\% [59.18\%, 68.75\%] & 0.041 & 0.037 & 10.36\% [$-23.73\%$, $39.35\%$] \\
+$\mathrm{W}$ only (20) & 98 & 96 & 2.04\% [0.00\%, 5.26\%] & 0.126 & 0.122 & 3.04\% [$-9.36\%$, $15.06\%$] \\
+$\mathrm{Q}$ only (20) & 76 & 59 & 22.37\% [2.82\%, 41.67\%] & 0.132 & 0.096 & 27.15\% [4.34\%, 46.11\%] \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\FloatBarrier
+\section*{S5. \texttt{D3} Grading Rules, Sensitivity Analysis, and Grade-B/C Records}
+
+\textbf{Explicit \texttt{D3} Grade-A Admission Rules (R2 N3 rev.~A, V3.6/V3.7 clarity):} Rule~(1) was relaxed in V3.6 so Grade~A denotes unambiguous carbon-skeleton connectivity, separating experimental/primary entries (\texttt{A-exp}: \texttt{A02}, \texttt{A03}, \texttt{A05}, \texttt{A07}, \texttt{A08--A12}) from review-sourced structural references (\texttt{A-ref}: \texttt{A01}, \texttt{A04}, \texttt{A06}, \texttt{PMC7285168}). (1)~Open-access XML article reporting an unambiguous skeleton (\texttt{A02}, \texttt{A03}, \texttt{A05}, \texttt{A07} from primary research articles; \texttt{A01}, \texttt{A04}, \texttt{A06} from review article \texttt{PMC7285168}). (2)~CC-BY figure atomic-connectivity drawing with published NMR/MS characterization (\texttt{H3H}, \texttt{O3H}, \texttt{H4H}, \texttt{O4H} from PMC7570275 Fig.~1). (3)~For patent-derived entries, Grade~A requires a traceable experimental example that reports isolation of the target component and provides direct characterization sufficient to assign its hydrogenated carbon skeleton. The isolation and structural evidence must refer to the same component. We report product composition and isolated-component purity separately. No mass-fraction threshold determines eligibility. \emph{Revision log:} an earlier V3.4 draft (2026-12-28 UTC+8) referred to an isolated fraction presumed to contain only one isomer; V3.5 clarifies this rule without changing \texttt{v3.0-frozen} semantics or archived certificates.
+
+\textbf{\texttt{D3-A12} (\texttt{D22h}) Chemical Evidence:} In Example~1(3) and Figure~1 of U.S.\ Patent~8,373,011~B2 (Sato \& Kamimura, issued Feb~12, 2013), preparative GPC isolates \texttt{D22h} (11-methyl-11,13-dioctyltricosane, $\mathrm{C}_{40}\mathrm{H}_{82}$, 40 vertices, 39 edges, degree counts $(5,33,1,1)$; confirmed by 3-way AHU match across RDKit SMILES, independent IUPAC-name construction, and model control tree) with MS peaks $m/z=562, 281$ and long-range $^{13}\mathrm{C}$ NMR correlations assigning the quaternary and tertiary carbons separated by one methylene plus a quaternary-bound methyl. \texttt{D22h} accounted for 76~mass\% of the $\mathrm{C}_{40}$ products and 70~mass\% of the distillation residue; isolated-component purity is \emph{not reported}. For \texttt{D3-A12}, \texttt{V3ReversePeel.lean} (\texttt{d22h\_distinct\_Q\_witnesses}) formally certifies two distinct $\mathrm{Q}$ routes: Route~1 (\texttt{init12(10)} $\to$ \texttt{insert12(10)} $\to$ \texttt{coupleDimer(10,10)} $\to$ \texttt{hydrogenate}) and Route~2 (\texttt{init12(10)} $\to$ \texttt{coupleDimer(10,10)} $\to$ \texttt{chainWalk(1)} $\to$ \texttt{insert21(10)} $\to$ \texttt{hydrogenate}, archived in \texttt{d3\_certificates.jsonl}).
+
+Table~\ref{tab:s5_bc} documents the 5 Grade-B entries and 1 Grade-C mixture entry. We retain \texttt{H22h} and \texttt{O22h} in Grade~B because the available records do not link an isolated component to direct characterization establishing its connectivity for either entry. For \texttt{H22h}, the reported 87\% selectivity and 98\% conversion come from separate experiments. Table~\ref{tab:s5_sens} compares the primary \texttt{D3} analysis (12 skeletons) with three sensitivity subsets: excluding \texttt{D22h} (11 skeletons, 52/52 certs, 0 $\mathrm{Q}\setminus\mathrm{W}$ pairs), excluding review-sourced \texttt{A01/A04/A06} (9 skeletons, 10 pairs, 40/40 certs, 1 $\mathrm{Q}\setminus\mathrm{W}$ pair), and excluding both (8 skeletons, 9 pairs, 36/36 certs, 0 $\mathrm{Q}\setminus\mathrm{W}$ pairs). Note also that \texttt{A04}, \texttt{A09}, and \texttt{A11} corroborate internal V2 library entries (\texttt{VL-001}, \texttt{VL-006}, \texttt{VL-026}).
+
+\begin{table}[t!]
+\centering
+\caption{Grade-B manual compatibility records and Grade-C mixture boundary in \texttt{D3} (V3.5 archive, R2 N3 rev.~A).}\label{tab:s5_bc}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcll>{\raggedright\arraybackslash}p{5.5cm}@{}}
+\toprule
+ID & Grade & $L$ / $r$ & Source DOI & Evaluation Scope / Notes \\
+\midrule
+\texttt{D3-B01} & B & 6 / 5 & \texttt{10.3390/polym12092153} & \texttt{H5H} ($\mathrm{C}_{30}\mathrm{H}_{62}$); explicit Fig.~1 comb, excluded for $r\le 4$ scope \\
+\addlinespace
+\texttt{D3-B02} & B & 8 / 5 & \texttt{10.3390/polym12092153} & \texttt{O5H} ($\mathrm{C}_{40}\mathrm{H}_{82}$); explicit Fig.~1 comb, excluded for $r\le 4$ scope \\
+\addlinespace
+\texttt{D3-B03} & B & 6 / 4 & \texttt{10.3390/polym12051082} & \texttt{H22h}; Scheme~11 isomers collapse to 1 tree (\textbf{T4} $i=1,d=1,t=0$); no isolated-component direct characterization (87\% sel.\ \& 98\% conv.\ are separate exps.) \\
+\addlinespace
+\texttt{D3-B04} & B & 8 / 4 & \texttt{10.3390/polym12051082} & \texttt{O22h}; Scheme~11 isomers collapse to 1 tree (\textbf{T4} $i=1,d=1,t=0$); no isolated-component direct characterization \\
+\addlinespace
+\texttt{D3-B05} & B & 8 / 2 & \texttt{10.3390/polym12071590} & $\sim$3\% trisubstituted \texttt{>C=CH-}; exact position unassigned \\
+\addlinespace
+\texttt{D3-C01} & C & mix & \texttt{10.1021/acsomega.9b04361} & 18 $\mathrm{TiCl}_4/\mathrm{Et}_2\mathrm{AlCl}$ blends; forbidden as single-mol.\ truth \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begingroup
+\renewcommand{\thetable}{S8b}
+\renewcommand{\theHtable}{S8b}
+\begin{table}[htbp]
+\centering
+\caption{Primary \texttt{D3} analysis versus excluding-\texttt{D22h} (\texttt{D3-A12}), excluding-review-sourced (\texttt{A01/A04/A06}, \texttt{PMC7285168}), and excluding-both sensitivities (all retained certificates match the primary archive verbatim).}\label{tab:s5_sens}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Metric & Primary (12) & Excl.\ \texttt{D22h} (11) & Excl.\ \texttt{A01/A04/A06} (9) & Excl.\ both (8) \\
+\midrule
+Distinct Grade-A skeletons & 12 & 11 & 9 & 8 \\
+Skeleton--feedstock pairs & 14 & 13 & 10 & 9 \\
+Verified certificates & 56/56 & 52/52 & 40/40 & 36/36 \\
+$\mathrm{M}$ (\textsc{yes} / \textsc{no}) & 9 / 5 & 9 / 4 & 6 / 4 & 6 / 3 \\
+$\mathrm{W}$ (\textsc{yes} / \textsc{no}) & 10 / 4 & 10 / 3 & 7 / 3 & 7 / 2 \\
+$\mathrm{W}_{\mathrm{adj}}$ (\textsc{yes} / \textsc{no}) & 10 / 4 & 10 / 3 & 7 / 3 & 7 / 2 \\
+$\mathrm{Q}$ (\textsc{yes} / \textsc{no}) & 11 / 3 & 10 / 3 & 8 / 2 & 7 / 2 \\
+Total (\textsc{yes} / \textsc{no}) & 40 / 16 & 39 / 13 & 28 / 12 & 27 / 9 \\
+$\mathrm{Q}$-reachable, $\mathrm{W}$-unreachable pairs & 1 & 0 & 1 & 0 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\addtocounter{table}{-1}
+\endgroup
+
+\FloatBarrier
+\section*{S6. Complete \texttt{WP1} Nested QSPR and Fold-Internal \texttt{WP3} Baseline \mbox{Tables}}
+
+Tables~\ref{tab:s6_quat}--\ref{tab:s6_wp3_c30} report the complete \texttt{WP1} quaternary/non-quaternary breakdown, strict $\le C_{28}$ inner-CV winners, and fold-internal \texttt{WP3} baseline evaluations (programmatically synchronized to the 28 \mbox{December} 2026 CSVs). All models use exact-carbon-number \texttt{GroupKFold($n_{\mathrm{C}}$)} splits (seed \texttt{20261227}). For \texttt{WP3}, \mbox{RDKit}~2D finite/non-constant descriptor filtering is performed strictly inside each training fold (\texttt{FiniteNonConstantFilter} inside the sklearn \texttt{Pipeline}). \texttt{vi\_normative} is SI-only due to ASTM~D2270 $10^N$ ill-conditioning; $C_{30+}$ contains \textbf{0} quaternary alkanes ($n_4=0$). Data-driven provenance audit (\texttt{src/v3\_audit\_qspr\_provenance.py} $\to$ \texttt{results/v3/qspr\_provenance\_audit.json}; zero hardcoded counts): at \emph{both} 40\,$^\circ$C and 100\,$^\circ$C, 72/76 kinematic viscosity ($\nu$) rows, 38/38 data-derived VI rows, and 8/8 $C_{30+}$ $\nu$/VI rows use \texttt{Ewen2026\_VDNSExpansion}-fitted densities (only 4/76 use experimental ThermoML density), and all 76/76 satisfy $\nu = \eta / \rho$ ($<10^{-4}$ max diff.); \texttt{TM-020} ($\mathrm{C}_{29}$ nonacosane) is excluded from the $\le C_{28} \to C_{30+}$ split (32 train, 10 test) but retained in 5-fold \texttt{GroupKFold($n_{\mathrm{C}}$)}; \texttt{Set\_C} reads \texttt{energy\_source = GFN2-xTB} across all 80 viscosity and 43 $T_m$ molecules with 0 xTB failures. Post-hoc attribution of the four already-selected \texttt{RDKit2D\_plus\_3D/Ridge} fits (subtracting $\beta_{\mathrm{Ipc}} z_{\mathrm{Ipc}}$ with all other coefficients fixed; \emph{not} a retrained model) isolates two distinct molecules: for dynamic viscosity ($\eta$, $n=70/10$), \texttt{VP-080} ($\mathrm{C}_{48}$, missing density) drives $\max |z|=41{,}020.24$ (\texttt{log10\_eta40}: $194.588 \to 0.166$; \texttt{log10\_eta100}: $63.997 \to 0.104$), whereas for kinematic viscosity ($\nu$, $n=68/8$), \texttt{VP-079} ($\mathrm{C}_{38}$) drives $\max |z|=504.33$ (\texttt{log10\_nu40}: $2.651 \to 0.173$; \texttt{log10\_nu100}: $0.873 \to 0.100$).
+
+\begin{table}[htbp]
+\centering
+\caption{\texttt{WP1} quaternary ($n_4 \ge 1$) vs.\ non-quaternary ($n_4 = 0$) outer OOF RMSE inside $n_{\mathrm{C}} \le 28$.}\label{tab:s6_quat}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Target & $n$ ($n_4\ge 1, \le 28$) & $n$ ($n_4=0, \le 28$) & $n$ ($n_4\ge 1, \ge 30$) & Quat.\ RMSE & Non-Quat.\ RMSE & All $\le 28$ RMSE \\
+\midrule
+\texttt{log10\_eta40} & 13 & 57 & 0 & 0.1027 & 0.0750 & 0.0809 \\
+\texttt{log10\_eta100} & 13 & 57 & 0 & 0.0627 & 0.0584 & 0.0592 \\
+\texttt{log10\_nu40} & 11 & 57 & 0 & 0.1112 & 0.0747 & 0.0817 \\
+\texttt{log10\_nu100} & 11 & 57 & 0 & 0.1037 & 0.0611 & 0.0698 \\
+\texttt{dlog10\_nu} & 11 & 57 & 0 & 0.1160 & 0.0649 & 0.0756 \\
+\texttt{melting\_point\_C} & 1 & 31 & 0 & 69.78 & 10.15 & 15.87 \\
+\texttt{vi\_normative} (SI) & 5 & 25 & 0 & 147.37 & 81.67 & 95.80 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\texttt{WP1} strict $\le C_{28}$ inner-CV winners and single-shot $C_{30+}$ per-feature-set evaluations (90\% MAPIE cross-conformal coverage).}\label{tab:s6_wp1}
+\renewcommand{\arraystretch}{0.88}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllrrrrrr@{}}
+\toprule
+Target & Scope & Feature / Model & Inner RMSE & $n_{\text{tr}}/n_{\text{te}}$ & $C_{30+}$ RMSE & $R^2$ & $\rho$ & Cov.\ 90\% \\
+\midrule
+\texttt{log10\_eta40} & \textbf{NESTED} & \texttt{Set\_A / Ridge} & 0.0807 & 70/10 & 0.2115 & 0.181 & 0.772 & 0.300 \\
+\texttt{log10\_eta40} & per-FS & \texttt{Set\_B / Ridge} & 0.1010 & 70/10 & 0.0696 & 0.911 & 0.830 & 1.000 \\
+\texttt{log10\_eta40} & per-FS & \texttt{Set\_C / ET} & 0.1192 & 70/10 & 0.3767 & $-1.598$ & $-0.139$ & 0.300 \\
+\texttt{log10\_eta40} & per-FS & \texttt{Set\_BC / ET} & 0.1187 & 70/10 & 0.3763 & $-1.594$ & 0.164 & 0.400 \\
+\midrule
+\texttt{log10\_eta100} & \textbf{NESTED} & \texttt{Set\_A / Ridge} & 0.0575 & 70/10 & 0.1233 & 0.146 & 0.863 & 0.500 \\
+\texttt{log10\_eta100} & per-FS & \texttt{Set\_B / Ridge} & 0.0752 & 70/10 & 0.0522 & 0.847 & 0.988 & 1.000 \\
+\texttt{log10\_eta100} & per-FS & \texttt{Set\_C / Ridge} & 0.0769 & 70/10 & 0.0778 & 0.660 & 0.758 & 1.000 \\
+\texttt{log10\_eta100} & per-FS & \texttt{Set\_BC / Ridge} & 0.0705 & 70/10 & 0.0512 & 0.853 & 0.818 & 1.000 \\
+\midrule
+\texttt{log10\_nu40} & \textbf{NESTED} & \texttt{Set\_A / Ridge} & 0.0770 & 68/8 & 0.2084 & $-4.680$ & 0.743 & 0.250 \\
+\texttt{log10\_nu40} & per-FS & \texttt{Set\_B / Ridge} & 0.1003 & 68/8 & 0.0730 & 0.302 & 0.762 & 1.000 \\
+\texttt{log10\_nu40} & per-FS & \texttt{Set\_C / XGB} & 0.1201 & 68/8 & 0.2187 & $-5.258$ & $-0.143$ & 0.500 \\
+\texttt{log10\_nu40} & per-FS & \texttt{Set\_BC / Ridge} & 0.1022 & 68/8 & 0.0958 & $-0.200$ & 0.738 & 1.000 \\
+\midrule
+\texttt{log10\_nu100} & \textbf{NESTED} & \texttt{Set\_A / Ridge} & 0.0598 & 68/8 & 0.1084 & $-1.578$ & 0.850 & 0.375 \\
+\texttt{log10\_nu100} & per-FS & \texttt{Set\_B / Ridge} & 0.0705 & 68/8 & 0.0608 & 0.188 & 1.000 & 1.000 \\
+\texttt{log10\_nu100} & per-FS & \texttt{Set\_C / Ridge} & 0.0699 & 68/8 & 0.0780 & $-0.336$ & 0.833 & 1.000 \\
+\texttt{log10\_nu100} & per-FS & \texttt{Set\_BC / Ridge} & 0.0677 & 68/8 & 0.0390 & 0.666 & 0.881 & 1.000 \\
+\midrule
+\texttt{dlog10\_nu} & \textbf{NESTED} & \texttt{Set\_C / XGB} & 0.0707 & 68/8 & 0.0705 & $-7.696$ & $-0.619$ & 1.000 \\
+\texttt{dlog10\_nu} & per-FS & \texttt{Set\_A / Ridge} & 0.0723 & 68/8 & 0.1002 & $-16.579$ & 0.407 & 0.875 \\
+\texttt{dlog10\_nu} & per-FS & \texttt{Set\_B / ET} & 0.0737 & 68/8 & 0.0758 & $-9.068$ & $-0.167$ & 1.000 \\
+\texttt{dlog10\_nu} & per-FS & \texttt{Set\_BC / XGB} & 0.0724 & 68/8 & 0.0694 & $-7.428$ & $-0.476$ & 1.000 \\
+\midrule
+\texttt{melting\_point\_C} & \textbf{NESTED} & \texttt{Set\_A / Ridge} & 9.88 & 32/10 & 33.96 & 0.016 & 1.000 & 0.300 \\
+\texttt{melting\_point\_C} & per-FS & \texttt{Set\_B / ET} & 12.44 & 32/10 & 17.78 & 0.730 & $-0.401$ & 0.100 \\
+\texttt{melting\_point\_C} & per-FS & \texttt{Set\_C / ET} & 15.47 & 32/10 & 29.73 & 0.246 & 0.661 & 0.500 \\
+\texttt{melting\_point\_C} & per-FS & \texttt{Set\_BC / ET} & 13.16 & 32/10 & 18.88 & 0.696 & 0.394 & 0.200 \\
+\midrule
+\texttt{vi\_normative} (SI) & \textbf{NESTED} & \texttt{Set\_C / XGB} & 82.33 & 30/8 & 55.57 & $-11.442$ & $-0.310$ & 1.000 \\
+\texttt{vi\_normative} (SI) & per-FS & \texttt{Set\_A / Ridge} & 88.03 & 30/8 & 32.24 & $-3.188$ & $-0.491$ & 1.000 \\
+\texttt{vi\_normative} (SI) & per-FS & \texttt{Set\_B / ET} & 91.30 & 30/8 & 17.71 & $-0.263$ & 0.357 & 1.000 \\
+\texttt{vi\_normative} (SI) & per-FS & \texttt{Set\_BC / XGB} & 84.72 & 30/8 & 45.36 & $-7.289$ & $-0.119$ & 1.000 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\texttt{WP3} 5-fold \texttt{GroupKFold($n_{\mathrm{C}}$)} strong-baseline comparison ($\Delta\mathrm{RMSE} = \text{Baseline} - \texttt{VeriChem\_Nested}$; positive favors \texttt{VeriChem\_Nested}).}\label{tab:s6_wp3_gkf}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Target ($n$) & Method & RMSE & MAE & $R^2$ & $\rho$ & $\Delta$RMSE [95\% CI] \\
+\midrule
+\texttt{log10\_eta40} (80) & \texttt{VeriChem\_Nested} & 0.1164 & 0.0668 & 0.882 & 0.959 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & 0.3062 & 0.2402 & 0.184 & 0.469 & $+0.1898$ [$+0.1228$, $+0.2698$] \\
+ & \texttt{MorganFP\_plus\_3D} & 0.1369 & 0.0907 & 0.837 & 0.910 & $+0.0205$ [$-$0.0356, $+0.0702$] \\
+ & \texttt{RDKit2D\_plus\_3D} & 0.1248 & 0.0697 & 0.865 & 0.950 & $+0.0083$ [$-$0.0570, $+0.0753$] \\
+ & \texttt{WL\_GraphKernel\_KRR} & 0.2456 & 0.1678 & 0.475 & 0.823 & $+0.1291$ [$+0.0731$, $+0.1930$] \\
+\midrule
+\texttt{log10\_eta100} (80) & \texttt{VeriChem\_Nested} & 0.0754 & 0.0501 & 0.893 & 0.964 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & 0.2210 & 0.1752 & 0.079 & 0.364 & $+0.1457$ [$+0.1093$, $+0.1889$] \\
+ & \texttt{MorganFP\_plus\_3D} & 0.0831 & 0.0633 & 0.870 & 0.936 & $+0.0077$ [$-$0.0138, $+0.0296$] \\
+ & \texttt{RDKit2D\_plus\_3D} & 0.2024 & 0.0662 & 0.228 & 0.883 & $+0.1270$ [$-$0.0147, $+0.3009$] \\
+ & \texttt{WL\_GraphKernel\_KRR} & 0.1684 & 0.1183 & 0.466 & 0.854 & $+0.0930$ [$+0.0468$, $+0.1459$] \\
+\midrule
+\texttt{log10\_nu40} (76) & \texttt{VeriChem\_Nested} & 0.1038 & 0.0779 & 0.883 & 0.933 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & 0.3127 & 0.2395 & $-$0.057 & 0.304 & $+0.2089$ [$+0.1529$, $+0.2709$] \\
+ & \texttt{MorganFP\_plus\_3D} & 0.1522 & 0.0978 & 0.750 & 0.868 & $+0.0484$ [$+0.0127$, $+0.0857$] \\
+ & \texttt{RDKit2D\_plus\_3D} & 0.1045 & 0.0656 & 0.882 & 0.947 & $+0.0007$ [$-$0.0259, $+0.0285$] \\
+ & \texttt{WL\_GraphKernel\_KRR} & 0.3006 & 0.2121 & 0.023 & 0.695 & $+0.1968$ [$+0.1453$, $+0.2456$] \\
+\midrule
+\texttt{log10\_nu100} (76) & \texttt{VeriChem\_Nested} & 0.0709 & 0.0483 & 0.882 & 0.938 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & 0.2179 & 0.1660 & $-$0.112 & 0.215 & $+0.1470$ [$+0.1125$, $+0.1899$] \\
+ & \texttt{MorganFP\_plus\_3D} & 0.0881 & 0.0646 & 0.818 & 0.911 & $+0.0172$ [$-$0.0032, $+0.0410$] \\
+ & \texttt{RDKit2D\_plus\_3D} & 0.0622 & 0.0447 & 0.909 & 0.963 & $-$0.0087 [$-$0.0242, $+0.0089$] \\
+ & \texttt{WL\_GraphKernel\_KRR} & 0.1897 & 0.1392 & 0.158 & 0.694 & $+0.1188$ [$+0.0840$, $+0.1531$] \\
+\midrule
+\texttt{dlog10\_nu} (76) & \texttt{VeriChem\_Nested} & 0.0773 & 0.0517 & 0.537 & 0.784 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & 0.1126 & 0.0833 & 0.016 & 0.421 & $+0.0354$ [$+0.0086$, $+0.0685$] \\
+ & \texttt{MorganFP\_plus\_3D} & 0.0835 & 0.0557 & 0.459 & 0.723 & $+0.0063$ [$-$0.0109, $+0.0226$] \\
+ & \texttt{RDKit2D\_plus\_3D} & 0.0681 & 0.0445 & 0.640 & 0.819 & $-$0.0092 [$-$0.0170, $+0.0012$] \\
+ & \texttt{WL\_GraphKernel\_KRR} & 0.1301 & 0.0910 & $-$0.312 & 0.520 & $+0.0528$ [$+0.0258$, $+0.0792$] \\
+\midrule
+\texttt{melting\_point\_C} (43) & \texttt{VeriChem\_Nested} & 13.19 & 4.62 & 0.900 & 0.995 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & 28.15 & 21.05 & 0.546 & 0.635 & $+14.96$ [$+12.57$, $+20.86$] \\
+ & \texttt{MorganFP\_plus\_3D} & 12.57 & 6.81 & 0.909 & 0.964 & $-$0.62 [$-$6.86, $+9.10$] \\
+ & \texttt{RDKit2D\_plus\_3D} & 14.71 & 7.19 & 0.876 & 0.970 & $+1.52$ [$-$1.42, $+8.39$] \\
+ & \texttt{WL\_GraphKernel\_KRR} & 21.67 & 11.48 & 0.731 & 0.981 & $+8.48$ [$+4.95$, $+15.37$] \\
+\midrule
+\texttt{vi\_normative} (38, SI) & \texttt{VeriChem\_Nested} & 83.62 & 54.15 & $-$0.245 & 0.309 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & 82.45 & 59.25 & $-$0.211 & $-$0.126 & $-$1.17 [$-$12.82, $+14.37$] \\
+ & \texttt{MorganFP\_plus\_3D} & 76.07 & 53.64 & $-$0.031 & 0.245 & $-$7.55 [$-$19.47, $+8.01$] \\
+ & \texttt{RDKit2D\_plus\_3D} & 70.30 & 48.01 & 0.120 & 0.514 & $-$13.32 [$-$24.92, $-$0.78] \\
+ & \texttt{WL\_GraphKernel\_KRR} & 87.17 & 53.42 & $-$0.354 & 0.425 & $+3.56$ [$-$11.01, $+26.20$] \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\texttt{WP3} single-shot $\le C_{28} \to C_{30+}$ extrapolation comparison ($\Delta\mathrm{RMSE} = \text{Baseline} - \texttt{VeriChem\_Nested}$; positive favors \texttt{VeriChem\_Nested}).}\label{tab:s6_wp3_c30}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllrrrr@{}}
+\toprule
+Target ($n_{\text{tr}}/n_{\text{te}}$) & Method & Model & RMSE & $R^2$ & $\rho$ & $\Delta$RMSE [95\% CI] \\
+\midrule
+\texttt{log10\_eta40} (70/10) & \texttt{VeriChem\_Nested} & \texttt{Set\_A/Ridge} & 0.2115 & 0.181 & 0.772 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & \texttt{Ridge} & 0.6551 & $-$6.859 & $-$0.150 & $+0.4436$ [$+0.1795$, $+0.6624$] \\
+ & \texttt{MorganFP\_plus\_3D} & \texttt{Ridge} & 0.1801 & 0.406 & 0.503 & $-$0.0314 [$-$0.1274, $+0.0603$] \\
+ & \texttt{RDKit2D\_plus\_3D} & \texttt{Ridge} & 194.59 & $-$693{,}337 & $-$0.758 & $+194.38$ [$+0.39$, $+376.55$] \\
+ & \texttt{WL\_GraphKernel\_KRR} & \texttt{KRR(0.01)} & 0.4690 & $-$3.028 & 0.565 & $+0.2575$ [$+0.0680$, $+0.4266$] \\
+\midrule
+\texttt{log10\_eta100} (70/10) & \texttt{VeriChem\_Nested} & \texttt{Set\_A/Ridge} & 0.1233 & 0.146 & 0.863 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & \texttt{Ridge} & 0.4538 & $-$10.567 & 0.048 & $+0.3305$ [$+0.2241$, $+0.4282$] \\
+ & \texttt{MorganFP\_plus\_3D} & \texttt{Ridge} & 0.0914 & 0.531 & 0.721 & $-$0.0320 [$-$0.0945, $+0.0272$] \\
+ & \texttt{RDKit2D\_plus\_3D} & \texttt{Ridge} & 64.00 & $-$230{,}008 & $-$0.915 & $+63.87$ [$+0.08$, $+123.76$] \\
+ & \texttt{WL\_GraphKernel\_KRR} & \texttt{KRR(0.01)} & 0.2983 & $-$3.998 & 0.401 & $+0.1750$ [$+0.0893$, $+0.2617$] \\
+\midrule
+\texttt{log10\_nu40} (68/8) & \texttt{VeriChem\_Nested} & \texttt{Set\_A/Ridge} & 0.2084 & $-$4.680 & 0.743 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & \texttt{Ridge} & 0.5502 & $-$38.594 & 0.218 & $+0.3418$ [$+0.1025$, $+0.5924$] \\
+ & \texttt{MorganFP\_plus\_3D} & \texttt{Ridge} & 0.1621 & $-$2.438 & 0.476 & $-$0.0462 [$-$0.1680, $+0.0665$] \\
+ & \texttt{RDKit2D\_plus\_3D} & \texttt{Ridge} & 2.6514 & $-$918.6 & $-$0.714 & $+2.4431$ [$+0.2660$, $+4.8276$] \\
+ & \texttt{WL\_GraphKernel\_KRR} & \texttt{KRR(0.01)} & 0.3689 & $-$16.803 & 0.647 & $+0.1606$ [$-$0.0020, $+0.3316$] \\
+\midrule
+\texttt{log10\_nu100} (68/8) & \texttt{VeriChem\_Nested} & \texttt{Set\_A/Ridge} & 0.1084 & $-$1.578 & 0.850 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & \texttt{ET} & 0.3391 & $-$24.252 & 0.327 & $+0.2308$ [$+0.1642$, $+0.2916$] \\
+ & \texttt{MorganFP\_plus\_3D} & \texttt{Ridge} & 0.0849 & $-$0.582 & 0.690 & $-$0.0235 [$-$0.0959, $+0.0296$] \\
+ & \texttt{RDKit2D\_plus\_3D} & \texttt{Ridge} & 0.8729 & $-$166.3 & $-$0.833 & $+0.7646$ [$+0.0245$, $+1.5517$] \\
+ & \texttt{WL\_GraphKernel\_KRR} & \texttt{KRR(0.01)} & 0.2208 & $-$9.700 & 0.850 & $+0.1124$ [$+0.0412$, $+0.1813$] \\
+\midrule
+\texttt{dlog10\_nu} (68/8) & \texttt{VeriChem\_Nested} & \texttt{Set\_C/XGB} & 0.0705 & $-$7.696 & $-$0.619 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & \texttt{Ridge} & 0.1440 & $-$35.324 & $-$0.546 & $+0.0735$ [$+0.0003$, $+0.1406$] \\
+ & \texttt{MorganFP\_plus\_3D} & \texttt{XGB} & 0.0676 & $-$6.998 & $-$0.619 & $-$0.0029 [$-$0.0056, $+0.0012$] \\
+ & \texttt{RDKit2D\_plus\_3D} & \texttt{ET} & 0.0536 & $-$4.037 & $-$0.048 & $-$0.0168 [$-$0.0283, $-$0.0020] \\
+ & \texttt{WL\_GraphKernel\_KRR} & \texttt{KRR(0.01)} & 0.1519 & $-$39.404 & $-$0.886 & $+0.0814$ [$+0.0124$, $+0.1473$] \\
+\midrule
+\texttt{melting\_point\_C} (32/10) & \texttt{VeriChem\_Nested} & \texttt{Set\_A/Ridge} & 33.96 & 0.016 & 1.000 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & \texttt{XGB} & 38.02 & $-$0.233 & 0.522 & $+4.06$ [$-$3.63, $+13.56$] \\
+ & \texttt{MorganFP\_plus\_3D} & \texttt{Ridge} & 38.79 & $-$0.283 & 0.467 & $+4.83$ [$-$11.06, $+21.26$] \\
+ & \texttt{RDKit2D\_plus\_3D} & \texttt{ET} & 23.96 & 0.510 & 0.333 & $-$10.00 [$-$15.41, $-$6.28] \\
+ & \texttt{WL\_GraphKernel\_KRR} & \texttt{KRR(0.01)} & 21.05 & 0.622 & 1.000 & $-$12.91 [$-$17.74, $-$5.68] \\
+\midrule
+\texttt{vi\_normative} (30/8, SI) & \texttt{VeriChem\_Nested} & \texttt{Set\_C/XGB} & 55.57 & $-$11.442 & $-$0.310 & 0 (ref.) \\
+ & \texttt{MorganFP\_2048} & \texttt{ET} & 46.36 & $-$7.661 & $-$0.218 & $-$9.21 [$-$18.05, $+8.55$] \\
+ & \texttt{MorganFP\_plus\_3D} & \texttt{XGB} & 53.37 & $-$10.477 & $-$0.238 & $-$2.20 [$-$7.58, $+3.76$] \\
+ & \texttt{RDKit2D\_plus\_3D} & \texttt{XGB} & 39.35 & $-$5.238 & $-$0.071 & $-$16.22 [$-$22.89, $-$7.57] \\
+ & \texttt{WL\_GraphKernel\_KRR} & \texttt{KRR(1.0)} & 25.97 & $-$1.717 & 0.683 & $-$29.60 [$-$38.16, $-$12.01] \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\end{document}

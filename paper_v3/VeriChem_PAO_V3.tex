@@ -1,0 +1,284 @@
+\documentclass[journal=jctcce,manuscript=article,layout=traditional]{achemso}
+\setkeys{acs}{articletitle=true}
+
+\usepackage[T1]{fontenc}
+\geometry{margin=0.80in}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,xcolor,graphicx,placeins,array}
+\usepackage{xurl}
+\singlespacing
+\definecolor{ink}{HTML}{173753}
+\definecolor{teal}{HTML}{006B66}
+\definecolor{rust}{HTML}{A63C1C}
+\usepackage[colorlinks,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\newcommand{\vecw}{\mathbf{w}}
+\newcommand{\Pzero}{P^{0}}
+\newcommand{\Qfin}{Q_{n}}
+\newcommand{\regM}{\mathrm{M}}
+\newcommand{\regW}{\mathrm{W}}
+\newcommand{\regWadj}{\mathrm{W}_{\mathrm{adj}}}
+\newcommand{\regQ}{\mathrm{Q}}
+
+\setlength{\emergencystretch}{6em}
+\hyphenpenalty=300
+\hbadness=10000
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.80}
+\raggedbottom
+
+\author{Wangchaohong Ke}
+\email{kewangchaohong@gmail.com}
+\affiliation{School of Chemistry and Molecular Engineering, East China University of Science and Technology, 130 Meilong Road, Shanghai 200237, China}
+\altaffiliation{ORCID: \href{https://orcid.org/0009-0005-2875-719X}{0009-0005-2875-719X}}
+
+\title{Feedstock Identifiability and Verified Reachability of Poly-$\alpha$-Olefin Carbon Skeletons}
+
+\keywords{poly-$\alpha$-olefin, Lean~4 formal verification, catalytic reachability, feedstock identifiability, unsolvability certificates, Weisfeiler--Lehman refinement}
+
+\begin{document}
+
+\begin{abstract}
+We characterize which saturated acyclic poly-$\alpha$-olefin (PAO) carbon trees arise from a fixed linear $\alpha$-olefin monomer multiset ($L_j \ge 4$) under idealized catalytic rules ($\regM$, $\regW$, $\regWadj$, $\regQ$), proved with 289 pure-\texttt{Std} Lean~4.36.0 theorems (standard axioms only). We prove exact $\regM$ source classification (\textbf{T1}: initial-pair swap $(a,b)\leftrightarrow(b-2,a+2)$ only; unique once $F$ is fixed), equal-length $\regW$ decomposition with a one-way checker and 10-C counterexample (\textbf{T2}), closure-checked dichotomy, necessary reverse peeling, conditional closed-set soundness, and post-exhaustion walk elimination (\textbf{T3}; 62 strict positive traces across 50 trees, 322 pre-screen rejections in 480 cases), and exact $\regQ$ step-count inversion with quaternary-free $\regQ\to\regW$ reduction (\textbf{T4}). Relative to unpruned search (\texttt{B1}), pruning (\texttt{B2}) cuts expansions by 23.91\% (archived numbering, $230\to175$; 20-seed renumbering mean $24.68\% \pm 1.38\%$, [21.21\%, 26.81\%]; 0/60 disagreements) on a synthetic holdout (\texttt{D2\_holdout}, $C_{32}$--$C_{64}$) and by 49.06\% (20-seed mean $49.43\% \pm 1.38\%$, 0/520 cross-config disagreements) on a biased stress test (\texttt{D2}, $C_{38}$--$C_{70}$). Across 12 Grade-A literature skeletons (\texttt{D3}, 56/56 verified certs; sensitivity analyses in Supporting Information), all exclusions remain strictly rule-relative and neither of two verified $\regQ$ routes to the reported $\mathrm{C}_{40}$ skeleton establishes the experimental mechanism.
+\end{abstract}
+
+\begin{tocentry}
+\noindent\hspace*{-1pt}\includegraphics[width=3.25in,height=1.75in]{figures/toc_graphic.pdf}%
+\end{tocentry}
+
+\section{Introduction}
+
+Hydrogenated poly-$\alpha$-olefins (PAOs) are benchmark Group~IV synthetic lubricant base oils derived from linear $\alpha$-olefins such as $1$-hexene, $1$-octene, $1$-decene, and $1$-dodecene.\cite{nifantev2018,nifantev2020_fair,kuznetsov2020,zaccaria2024} Metallocene catalysts favor head-to-tail 1,2-insertion yielding comb-like tertiary-branched oligomers,\cite{nifantev2020_octene} whereas chain-walking/2,1-misinsertion and cationic or vinylidene-mediated coupling access internal branches and quaternary carbon centers ($n_4 > 0$).\cite{zhao2020_xu,dong2019_xu,liu2019_sciadv} In automated chemical reaction network exploration,\cite{rodriguezlopez2026_automekin,petrus2026_vizchemoton} two discrete verification problems precede property prediction: (i)~\emph{feedstock source identifiability}---how much ordered monomer information is recoverable from an unlabeled product carbon tree---and (ii)~\emph{certified reachability and exclusion}---deciding whether a target tree $G$ can be generated from an exact feedstock multiset $F$ under a declared catalytic rule set $R$, with independently replayable certificates for both \textsc{yes} and \textsc{no} verdicts.
+
+Prior polyhedral work\cite{ke2026_p9} (building on subcubic joint-degree descriptions\cite{dusollier2025,bonte2026,amanatidis2018}) characterized the 9D edge-degree count vector
+\begin{equation}
+  v(G) = (m_{12}, m_{13}, m_{14}, m_{22}, m_{23}, m_{24}, m_{33}, m_{34}, m_{44}) \in \mathbb{Z}_{\ge 0}^9
+\end{equation}
+over connected simple graphs with $\Delta(G) \le 4$, yielding the asymptotic polytope $\Pzero$ and finite-$n$ slice $\Qfin$. Static degree and edge-degree counts cannot separate reachable from unreachable trees in general, nor can they identify monomer ordering. Table~\ref{tab:positioning} positions \textbf{VeriChem-PAO~V3} relative to related formal chemical graph-transformation systems. Every ``unreachable'' verdict in this work holds strictly relative to the declared rule set $R$ and multiset $F$ and never implies experimental impossibility.
+
+\begin{table}[t!]
+\centering
+\caption{Comparison of VeriChem-PAO~V3 with related chemical graph-transformation and formal verification frameworks.}\label{tab:positioning}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{3.9cm}>{\raggedright\arraybackslash}p{2.5cm}>{\raggedright\arraybackslash}p{2.7cm}@{}}
+\toprule
+Framework & Representation \& Rules & Primary Guarantee & Certified Exclusion? & Source Identifiability? \\
+\midrule
+\textbf{M\O D}\cite{andersen2016_mod} & Labeled chemical graphs, DPO rewrites, hyperflows & Algorithmic expansion \& ILP pathway search & No machine-checked exclusion & No \\
+\addlinespace
+\textbf{Gale--Lobski--Zanasi}\cite{gale2023_categorical} & Layered PROPs / string diagrams & Functorial synthesis-route diagrams and disconnection framework & No finite-feedstock certificates & No \\
+\addlinespace
+\textbf{MolLean}\cite{li2026_mollean} & Lean~4 stateful chemical reasoning kernel & Primitive/composite transformations, valence checks \& external witnesses & No oligomerization closure theorems & No \\
+\addlinespace
+\textbf{VeriChem-PAO~V3} \mbox{(this work)} & Pure-\texttt{Std} Lean~4.36.0 tree rewrites ($\regM/\regW/\regWadj/\regQ$) over $F$ & \textbf{T1--T4}, bijection verifier; 62 unique strict pos.\ + 322 unique pre-screen neg.\ (480 cases) & \textbf{Yes}: short \& closed-set certificates\cite{eriksson2017_unsolvability} & \textbf{Yes}: exact \textbf{T1} classification ($\le 2$ preimages) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Frozen Rules and Pure-\texttt{Std} Lean 4.36.0 Theorems}
+
+\subsection{State Space and Rule Set \texttt{v3.0-frozen}}
+
+Targets $G$ are unlabeled, connected, acyclic simple carbon trees with $\Delta(G) \le 4$; feedstocks $F$ are finite multisets of linear $\alpha$-olefin lengths $L_j \ge 4$ preserving multiplicities ($r = |F|$, $n = \sum_j L_j$). In \texttt{V3Rules.lean}, a catalytic state is $s = (T, \mathrm{site}, F_{\mathrm{rem}}, r_{\mathrm{used}}, R, \mathrm{closed})$ enforcing $r_{\mathrm{used}} + |F_{\mathrm{rem}}| = |F|$:
+\begin{itemize}
+  \item \textbf{Pure 1,2-insertion ($\regM$):} \texttt{init12} ($\mathrm{C}_0$), \texttt{insert12} ($L$) requiring $d(\mathrm{site}) = 1$, and terminal \texttt{hydrogenate} when $F_{\mathrm{rem}} = \emptyset$.
+  \item \textbf{Free chain-walking ($\regW$):} Adds \texttt{init21} ($\mathrm{C}_1$) and \texttt{insert21} ($L$); under $\regW$, both \texttt{insert12} and \texttt{insert21} may act at any site with $d(\mathrm{site}) \le 2$, and \texttt{chainWalk} ($u$) may move the active site to any vertex with $d(u) \le 2$.
+  \item \textbf{Adjacent-walk control ($\regWadj$):} Identical to $\regW$ except \texttt{chainWalk} ($u$) requires an edge between \texttt{site} and $u$ or an in-place no-op $u = \mathrm{site}$ (which leaves state and reachable trees unchanged).
+  \item \textbf{Restricted template coupling ($\regQ$):} Adds \texttt{coupleDimer} ($L_1, L_2$) and \texttt{coupleTrimer} ($L_1, L_2, L_3$) exclusively via rooted templates \texttt{mixedDimer} and \texttt{trimerQuat\allowbreak Macromonomer} (requiring $d(\mathrm{site}) \le 2$ if $r_{\mathrm{used}} = 1$, else $d(\mathrm{site}) \le 3$). Bare fragments are excluded from \texttt{V3Step} and rejected by \texttt{UntrustedV3Step.\allowbreak rawFragment}.
+\end{itemize}
+
+All seven V3 Lean modules compile cleanly in 102.0~s via \texttt{src/v3\_lean.sh} against the four read-only V2 base modules (\texttt{Core}, \texttt{Polytope}, \texttt{Catalysis}, \texttt{SubPolytopes}; 95 bundled theorems, while the separate sealed V2 archive holds 449, SHA-256 {\small\texttt{dc9f22ab\allowbreak e2036185\allowbreak 50973588\allowbreak 407aeced\allowbreak c743502e\allowbreak 063f8903\allowbreak 2d4352fd\allowbreak 2c70c570}}) with zero warnings, zero forbidden tokens (\texttt{sorry}, \texttt{admit}, \texttt{native\_decide}, \texttt{unsafe}, \texttt{implemented\_by}, and custom \texttt{axiom}), single-\mbox{namespace} hygiene, and standard axioms \texttt{\{propext, Classical.choice, Quot.sound\}} only (Table~\ref{tab:lean_v3}).
+
+\begin{table}[htbp]
+\centering
+\caption{Summary of pure-\texttt{Std} Lean~4.36.0 V3 modules audited via \texttt{V3Audit.lean} (289 theorems; standard axioms only; zero warnings; zero \texttt{.olean} binaries in tracked V3 directories).}\label{tab:lean_v3}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrl@{}}
+\toprule
+Module & Namespace & Theorems & Machine-Checked Content \\
+\midrule
+\texttt{V3Rules.lean} & \texttt{VeriChemV3Rules} & 72 & Frozen rules, conservation, $\Pzero$ cone, \texttt{checkBijection\_sound} \\
+\texttt{V3TheoremT1.lean} & \texttt{VeriChemV3T1} & 43 & \textbf{T1} iff-classification, preimage $\le 2$, unique given $F$, \texttt{VL-001/017} \\
+\texttt{V3TheoremT2.lean} & \texttt{VeriChemV3T2} & 60 & \textbf{T2} \texttt{EqualLenWDecomp} iff, \texttt{midJoin55} counterexample, $Y$-trees \\
+\texttt{V3CertsT3.lean} & \texttt{VeriChemV3Certs} & 50 & \textbf{T3} strict/raw/closed-set certs, dichotomy, 1-WL, 9 regressions/faults \\
+\texttt{V3TheoremT4.lean} & \texttt{VeriChemV3T4} & 25 & \textbf{T4} trace step-count bridge, $\Delta_4 \le 1$, $n_4=0$ $\regQ \to \regW$ \\
+\texttt{V3Replay480.lean} & \texttt{VeriChemV3Replay480} & 13 & 480-case \texttt{:=~rfl} replay (62 unique strict pos; 322 unique pre-screen neg) \\
+\texttt{V3ReversePeel.lean} & \texttt{VeriChemV3Reverse} & 26 & \textbf{T3d--f} reverse-peel, closed-set soundness, post-exhaust walk, \texttt{D22h} \\
+\midrule
+\textbf{Total V3} & 7 modules & \textbf{289} & Extends 4 V2 base modules (95 bundled / 449 V2 archive \texttt{dc9f22ab}\ldots) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Theorem 1 (T1): Exact Source Identifiability under \texorpdfstring{$\regM$}{M}}
+
+\begin{theorem}[T1: Exact $\regM$ source classification]\label{thm:t1}
+For any two ordered sequences $a :: b :: S$ and $a' :: b' :: S'$ with all monomer lengths $\ge 4$, their hydrogenated pure 1,2-insertion trees are unlabeled-isomorphic if and only if they are identical, or $S' = S$ and $(a', b') = (b - 2, a + 2)$. \textup{(\texttt{VeriChemV3T1.\allowbreak theorem\_T1\_iff}).}
+\end{theorem}
+
+Immediately following in Lean, \texttt{theorem\_T1\_preimage\_le\_two} bounds every preimage to at most two length sequences, and \texttt{theorem\_T1\_unique\_given\_feedstock} proves strict uniqueness once $F$ is fixed (with fixed point $(4,6)$ in \texttt{fixed\_point\_4\_6}). Intuitively, reading the comb backbone backward from its terminal tail recovers every later insertion length uniquely; only at the initial branch junction can swapping two carbons between the first pair---$(a,b)\leftrightarrow(b-2,a+2)$---preserve the unlabeled tree. Exhaustive enumeration over all $3^2 + 3^3 + 3^4 + 3^5 = 360$ sequences from $\{8,10,12\}$ yields 320 unlabeled trees (280 unique-source, 40 dual-source, 0 mismatches), witnessed by \texttt{VL-001} (\texttt{10-10} $\leftrightarrow$ \texttt{8-12}) and \texttt{VL-017} (\texttt{10-10-10} $\leftrightarrow$ \texttt{8-12-10}) (Figure~\ref{fig:t1}).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_t1_source_ambiguity.pdf}
+  \caption{(\textbf{A})~Enumeration of pure 1,2-insertion ($\regM$) sequences over $\{8,10,12\}$ for $r = 2$--$5$ (360 ordered sequences mapping onto 320 unlabeled trees: 280 unique-source, 40 dual-source). (\textbf{B})~Initial-pair swap symmetry $(a,b) \leftrightarrow (b-2,a+2)$ formalized in \texttt{V3TheoremT1.lean}, witnessed by \texttt{VL-001} and \texttt{VL-017}, and the fixed point $(4,6)$.}\label{fig:t1}
+\end{figure}
+
+\subsection{Theorem 2 (T2): Equal-Length \texorpdfstring{$\regW$}{W} Decomposition and Necessary Checker}
+
+Static degree counts $c(T)$ and 9D edge-degree vectors $v(T)$ do not decide $\regW$ reachability. Crucially, the exact iff-characterization in \texttt{V3TheoremT2.lean} requires a legal $\mathrm{C}_0/\mathrm{C}_1$ attachment decomposition, whereas the fast cut-edge test \texttt{checkT2EqualLenW} is strictly a \emph{one-way necessary} exclusion criterion:
+
+\begin{theorem}[T2: Equal-length $\regW$ decomposition and necessary checker]\label{thm:t2}
+For $r \ge 1$ identical monomers of length $L \ge 4$, a well-formed tree $G$ is reachable under $\regW$ from $F = L^r$ if and only if it admits an inductive equal-length cut-edge decomposition \textup{\texttt{EqualLenWDecomp r L G}} in which each attached monomer enters at $\mathrm{C}_0$ or $\mathrm{C}_1$ and the $r - 1$ bridge edges are uniquely determined as those leaving component sizes divisible by $L$ \textup{(\texttt{VeriChemV3T2.\allowbreak theorem\_T2\_\allowbreak equal\_length\_iff}; \texttt{theorem\_T2\_\allowbreak equal\_length\_\allowbreak cut\_edges\_unique})}.
+
+Let \textup{\texttt{checkT2EqualLenW r L G}} verify $n = rL$, $\Delta(G) \le 3$, exactly $r - 1$ edges yielding component sizes divisible by $L$, and residual components that are simple paths on $L$ vertices (induced degree $\le 2$). Then \textup{\texttt{checkT2EqualLenW r L G = false}} implies $\neg\,\mathrm{ReachableV3}\;\regW\;L^r\;G$ \textup{(\texttt{checkT2EqualLenW\_\allowbreak false\_imp\_\allowbreak unreachable})}. The converse fails even for $r = 2$: the 10-carbon tree \textup{\texttt{midJoin55}} (joining two 5-vertex paths at their midpoints) satisfies \textup{\texttt{checkT2EqualLenW}} on $(2, 5)$ yet is unreachable under $\regW$ from $[5,5]$ \textup{(\texttt{checkT2EqualLenW\_\allowbreak converse\_false\_5\_5})}.
+\end{theorem}
+
+On $F = [10,10]$ ($C_{20}\mathrm{H}_{42}$), $Y(1,8,10)$ and $Y(1,7,11)$ share identical $c = (3,16,1,0)$ and $v = (2,1,0,14,2,0,0,0,0)$, yet $Y(1,8,10)$ is $\regW$-reachable while $Y(1,7,11)$ is refuted by \texttt{checkT2EqualLenW} (Figure~\ref{fig:t2}A); geometrically, each equal-length monomer forms an $L$-vertex path block attached at $\mathrm{C}_0$ or $\mathrm{C}_1$, so every inter-block bridge cuts off a component whose vertex count is divisible by $L$. The tree $Y(2,7,10)$ witnesses $\regW \setminus \regM$.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_t2_t4_separations.pdf}
+  \caption{(\textbf{A})~Kernel-checked separation of $Y(1,8,10)$ (\textsc{yes}), $Y(1,7,11)$ (\textsc{no} via \textbf{T2} despite identical 4D degree and 9D edge-degree vectors), and $Y(2,7,10)$ ($\regW \setminus \regM$ witness) from $F=[10,10]$. (\textbf{B})~Exact \texttt{D1} $r=3$ reachability counts across all 10 trimer feedstocks from $\{8,10,12\}$ ($\mathrm{sym\_diff}=0$ across 48/48 sets), showing $\regM < \regWadj < \regW < \regQ$.}\label{fig:t2}
+\end{figure}
+
+\subsection{Theorem 3 (T3): Self-Contained Dichotomy, Strict Certificates, and 480-Case Replay}
+
+\begin{theorem}[T3: Certificate soundness and closure-checked dichotomy]\label{thm:t3}
+(a)~Accepting a \textup{\texttt{V3PosCert}} implies $\mathrm{ReachableV3}\;R\;F\;G$ \textup{(\texttt{verifyPosCert\_sound})}; accepting a raw edge-list proposal with explicit vertex bijection via \textup{\texttt{checkRaw\allowbreak GraphProposal\allowbreak StrictV3}} implies a valid closed \textup{\texttt{initV3}}/\textup{\texttt{runV3}} trace realizing a well-formed, valid-valence tree bijectively mapped onto the raw edges with exact conservation \textup{(\texttt{checkRaw\allowbreak GraphProposal\allowbreak StrictV3\_sound})}.
+(b)~Accepting a \textup{\texttt{V3Short\allowbreak NegCert}} (conservation, valence, \textbf{T4}, \textbf{T2} on $\regW$ or quaternary-free $\regQ$, no-quaternary $\regM/\regW/\regWadj$, or permutation 1-WL refutation on $\regM$) or a \textup{\texttt{V3Closed\allowbreak SetNegCert}} implies $\neg\,\mathrm{ReachableV3}\;R\;F\;G$ \textup{(\texttt{verifyShort\allowbreak NegCert\_sound}; \texttt{verifyClosed\allowbreak SetNegCert\_sound})}.
+(c)~For every search closure passing the closure check \textup{\texttt{isClosedInv reg F (exact\allowbreak ReachableClosure reg F fuel) = true}}, every state in the closure is proved genuinely reachable from \textup{\texttt{initV3}} via \textup{\texttt{runV3}}, yielding the dichotomy
+$\mathrm{ReachableV3}\;R\;F\;G \iff \exists s \in \mathrm{exact\allowbreak ReachableClosure}(R,F,\mathrm{fuel}),\; s.\mathrm{closed} \land s.F_{\mathrm{rem}}=\emptyset \land s.\mathrm{tree} \cong G$
+\textup{(\texttt{theorem\_T3\_\allowbreak closure\_dichotomy})}.
+(d)~Every reachable tree $G$ with $|F| \ge 2$ admits a strictly smaller reachable structural parent $(P, F_{\mathrm{prev}})$ linked by a \textup{\texttt{RevPeelStep}} over active sites with $d(u) \le 2$ ($d(u) = 1$ in $\regM$) \textup{(\texttt{VeriChemV3Reverse.\allowbreak theorem\_T3\_reverse\_peel\_complete})}; note that \textup{\texttt{RevPeelStep}} abstracts away metal-site position and walk history, so this is a \emph{necessary} structural-parent condition rather than a reverse sufficiency theorem. Conditionally, any finite set covering $(G, F)$ up to isomorphism and permutation that refutes every leaf or closes under all \textup{\texttt{RevPeelStep}} predecessors (\textup{\texttt{hclosed}}) certifies $\neg\,\mathrm{ReachableV3}\;R\;F\;G$ \textup{(\texttt{theorem\_T3\_reverse\_closed\_set\_sound})}. In addition, any \textup{\texttt{chainWalk}} executed after feedstock exhaustion ($F_{\mathrm{rem}} = \emptyset$) leaves the carbon tree unchanged and is eliminable prior to \textup{\texttt{hydrogenate}} \textup{(\texttt{theorem\_T3\_post\_exhaustion\_walk\_eliminable}, \textbf{T3f})}. No general fuel-existence theorem is claimed for \textup{\texttt{exactReachableClosure}} in (c).
+\end{theorem}
+
+In \texttt{V3CertsT3.lean}, \texttt{checkRawGraph\allowbreak ProposalV3} is explicitly scoped as a \emph{count-level candidate pre-screen} (its monomer guard was corrected to $n_4 = 0 \lor n_4 + 2 \le r$ so legal $\regQ$ monomer $[4]$ passes), whereas strict positive verification requires an explicit bijection (\texttt{regression\_Y1810\_\allowbreak vs\_Y1711\_\allowbreak strict\_rejected} rejects a \texttt{Y(1,8,10)} trace targeting \texttt{Y(1,7,11)}). All 5 fault-injection classes, the valid $\regQ$ control, the \texttt{M [4,4]} closed-set certificate, 3 tampered closed-set rejects, cyclic \texttt{chainWalk} closure, and both \texttt{Q [4]} monomer checks pass by \texttt{:=~rfl}. In \texttt{V3Replay480.lean}, kernel replay covers 80 valid blocks yielding \textbf{62 unique strict positive traces} (\textbf{50 unique unlabeled target trees}) and \textbf{322 unique count-level pre-screen rejections} across 400 negative cases (\textbf{480 total generated cases}, \texttt{H1--H8}; \texttt{H3} uses \texttt{maxRecDepth 16384}/\allowbreak\texttt{maxHeartbeats 1000000} purely for kernel reduction, zero \texttt{native\_decide}). Our hardened standalone Python verifier \texttt{src/v3\_verify.py} (zero imports from \texttt{src/v3\_search.py}; rejects duplicate JSON keys, enforces per-state key whitelists and exact per-branch \texttt{reason} verification across \texttt{B0}/\texttt{T4}/\texttt{T2}/\texttt{T1}/\texttt{reverse\_closed\_set\_neg}, and rechecks \texttt{short\_neg\_T1} decoded counts) mirrors \texttt{RevPeelStep} alongside sound \textbf{T4}/\texttt{T2} pruning and validates all \textbf{33 archived \texttt{reverse\_closed\_set\_neg} certificates} (12 \texttt{D2} + 19 \texttt{D2\_holdout} + 2 \texttt{D3}). While \textbf{T3f} justifies omitting post-exhaustion walks in the forward verifier, site-preserving tree-isomorphism merging and JSON-to-Lean bridging remain implementation-layer boundaries; these 33 JSON certificates are verified in Python rather than individually replayed inside Lean. A canonicalizer-decoupled pure-structural audit (\texttt{src/v3\_audit\_reverse\_33.py}, zero helper imports from \texttt{v3\_verify.py} $\to$ \texttt{results/v3/reverse33\_structural\_audit.json}) records 180 expanded states (including 1 extra $\mathrm{W}$ parent, \texttt{H039}) and 21 \textbf{T4}-pruned parent leaves ($i=-1$), totaling \textbf{201 non-monomer closed states} plus \textbf{26 branched monomer leaves encountered under \textbf{T4}-only cutoffs} (unpruned check without \textbf{T2/T4}: \textbf{207 non-monomer + 35 branched monomer}, 0 reachable linear monomers).
+
+\subsection{Theorem 4 (T4): Exact Trace Step-Count Bridge under \texorpdfstring{$\regQ$}{Q}}
+
+\begin{theorem}[T4: Exact $\regQ$ step-count inversion and quaternary-free reduction]\label{thm:t4}
+For every legal $\regQ$ trace $(s_0, \mathrm{steps}, s)$ realizing a well-formed tree $G$ from $F$ ($r = |F|$, $q = n_4(G)$, $m = m_{44}(G)$), letting $(i, d, t)$ denote the actual counts of ordinary insertions, \textup{\texttt{coupleDimer}}, and \textup{\texttt{coupleTrimer}} in \textup{\texttt{steps}},
+\begin{equation}
+  t = m, \qquad d + 2t = q, \qquad 1 + i + 2d + 3t = r,
+\end{equation}
+and the induced subgraph on degree-4 vertices has maximum degree $\le 1$ \textup{(\texttt{VeriChemV3T4.\allowbreak theorem\_T4\_\allowbreak step\_counts})}. Consequently, if $q = 0$, then $d = t = 0$ and $G$ is already reachable under $\regW$ \textup{(\texttt{theorem\_T4\_\allowbreak Q\_n4\_zero\_imp\_W})}.
+\end{theorem}
+
+Theorem~\ref{thm:t4} strictly strengthens the V2 bound $q \le \max(0, r - 2)$ (requiring $r \ge 2$ whenever a coupling occurs and respecting the active-site invariant \texttt{runV3\_metalSite\_deg\_le2\_or\_4} in \texttt{V3ReversePeel.lean}; e.g., $r=4, q=2, m=0$ gives $i = -1 < 0$), justifies applying \textbf{T2} exclusion to quaternary-free $\regQ$ targets, and matches logged V2 quaternary counts 95/95 (\texttt{(0,1,0)}: 32; \texttt{(1,1,0)}: 36; \texttt{(0,2,0)}: 8; \texttt{(0,0,1)}: 19).
+
+\FloatBarrier
+\section{Independent Verification, Synthetic Stress Test, and Isolated Holdout}
+
+\subsection{\texttt{D1}: 48-Set Exact Enumeration and \texorpdfstring{$\regWadj$}{W\_adj} Sensitivity}
+
+Forward BFS over frozen \texttt{init\_v3}/\texttt{step\_v3\_checked} and an independent adjacency-list block-splicing enumerator agree with \texttt{sym\_diff = 0} on all \textbf{48/48} sets over $\{8,10,12\}$, $r \in \{2,3\}$, $\{\regM, \regW, \regQ\}$ (SI Table~S5). All 16 multisets satisfy $\regWadj \subseteq \regW$, with all 6 $r=2$ pairs equal and all 10/10 $r=3$ trimers strictly separated (e.g., $[8,10,12]$: $|\regW|=1{,}086$ vs.\ $|\regWadj|=517$; Figure~\ref{fig:t2}B). Solver regressions confirm replayable \textsc{yes}/\textsc{no} handling on linear and branched single monomers ($\regM$ $[4]/[8]/[10]$, $\regQ$ $[4]$, and 4-carbon star trees across all four regimes and both \texttt{B1}/\texttt{B2}, enforcing \texttt{verify\_ok = True} and remaining-budget checks on every definitive exit), strict non-boolean integer validation for feedstocks and JSON certificates (rejecting floats, \texttt{null} fields, and conflicting short-negative headers), multiset unique-permutation generation, pure \texttt{B0} screening across all four regimes (including $\regWadj$, while \texttt{B1}/\texttt{B2} route $\regWadj$ to forward BFS), \textsc{invalid} on unknown/non-string regimes or non-boolean pruning flags, and unified \textsc{unknown} on zero or tiny positive budget.
+
+\subsection{\texttt{D2} Synthetic Stress Test and Separately Generated \texttt{D2\_holdout} Benchmark}
+
+To evaluate \textbf{T1+T2+T4} pruning with the hardened standalone verifier \texttt{src/v3\_verify.py} (zero imports from \texttt{v3\_search.py}; independently recomputes traces, bijections, short-negative tests, and rooted-AHU reverse closed-set closure from scratch; archived JSON certificates are verified in Python rather than individually replayed inside Lean), we report the separately generated synthetic holdout first, followed by the frozen biased hard-negative stress test (Table~\ref{tab:d2_ablation}, Figure~\ref{fig:d2}). All bootstrap intervals are reproduced deterministically by \texttt{src/v3\_audit\_bootstrap.py} (\texttt{results/v3/bootstrap\_sensitivity\_audit.json}); timing columns are frozen from the V3.2 embedded-verifier snapshot, making state-expansion counts the primary metric:
+\begin{enumerate}
+  \item \textbf{\texttt{D2\_holdout} separately generated, non-\textbf{T4}-targeted synthetic holdout} (60 distinct $C_{32}$--$C_{64}$ trees generated by \texttt{src/\allowbreak v3\_generate\_\allowbreak holdout.py}, seed \texttt{20261228}, SHA-256 {\small\mbox{\texttt{84d5e06583085d09}}}\ldots, zero overlap with \texttt{D0/D1/\allowbreak D2/D3}, no \textbf{T4} targeting, evaluated separately by \texttt{src/\allowbreak v3\_eval\_\allowbreak holdout.py} without \texttt{tracemalloc}): both \texttt{B1} and \texttt{B2} finish \textbf{60/60} with \textbf{0/60 \texttt{B2}-vs-\texttt{B1} disagreements} and \textbf{60/60 verified \texttt{B2} certificates} (incl.\ 19 \texttt{reverse\_closed\_set\_neg}). \texttt{B2} reduces expansions by \textbf{23.91\%} ($230 \to 175$, stratified CI [17.00\%, 32.56\%]; post-hoc cluster-bootstrap across 33 feedstock multisets: [13.92\%, 33.99\%]), $\regW+\regQ$ by \textbf{10.92\%} ([2.48\%, 21.25\%]), $\regM$ expansions by \textbf{64.29\%} ($56 \to 20$), $\regW$ by \textbf{2.04\%} ($98 \to 96$), $\regQ$ expansions/time by \textbf{22.37\%}/\textbf{27.15\%}, and V3.2 segmented verified time by \textbf{14.70\%} ($0.300 \to 0.256$~s, CI [1.75\%, 27.49\%]; $\regW+\regQ$: 15.39\%, CI [2.08\%, 29.04\%]; SI Table~S7). This point estimate lies 1.09 percentage points below our internal 25\% target (22 saved [$\regM$:16, $\regW$:2, $\regQ$:4], 38 tied, 0 increased, median 0.0; $\regM$ contributes 65.5\% of saved expansions; $\regW$ CI lower bound 0.00\%). On the 10 $\regM$-negative queries, \textbf{T1} inspects 150 permutations (expansions $22 \to 10$, frozen V3.2 time $18.70 \to 27.86$~ms). Because expansion counts are vertex-order sensitive, we run \textbf{20 independent random vertex renumberings} (\texttt{src/v3\_audit\_renumbering.py}, \texttt{seeds=20261228..20261247}; 2,400 verified solves, 0 disagreements): across all 60 \texttt{D2\_holdout} queries, mean reduction is \textbf{24.68\%} $\pm$ 1.38\% (range [21.21\%, 26.81\%]; mean $273.25 \to 205.95$; $\regM$ is invariant at 64.29\% $\pm$ 0.00\%, $\regW$ 1.72\% $\pm$ 0.29\%, $\regQ$ 30.32\% $\pm$ 1.90\%; SI~Section~S4). Sampling dependencies remain: \texttt{M} negatives used the \textbf{T1} decoder, \texttt{W}/\texttt{Q} negatives were screened by unpruned \texttt{B1}, \texttt{M}/\texttt{Q} negatives were regrafted from positives, and all \texttt{W} negatives have $r=4$. Absolute runtimes should not be compared across \texttt{D2\_holdout} and \texttt{D2}.
+  \item \textbf{\texttt{D2} frozen biased hard-negative stress test} (120 distinct $C_{38}$--$C_{70}$ target trees, each containing at least one $C_{14}$ monomer, SHA-256 {\small\mbox{\texttt{05fef4de99beb9b4}}}\ldots, zero overlap with 5,549 \texttt{D0/D1/D3} trees at the original freeze, 60/60 hard negatives passing \texttt{B0}, 12 $\regQ$ negatives targeting \textbf{T4}; negative-truth provenance: 48/60 screened by \textbf{T1/T2/T4} overlapping \texttt{B2}, 8/60 by unpruned \texttt{B1}, 4/60 \texttt{q\_neg\_broken\_dimer\_arm} by \texttt{B2}; \texttt{tracemalloc} enabled): across 840 runs (7 configs $\times$ 120 queries), there are 200 \textsc{unknown} (120 from \texttt{B0}, 80 from \texttt{B1\_fwd}) and 640 definitive answers; excluding the 120 \texttt{B1} self-comparisons yields \textbf{0/520 cross-config disagreements} (\textbf{0/120 \texttt{B2} vs.\ \texttt{B1}}). All \textbf{120/120 \texttt{B2} certificates} (60 \textsc{yes}, 60 \textsc{no}, incl.\ 12 \texttt{reverse\_closed\_set\_neg}) pass standalone verification in \texttt{results/v3/\allowbreak d2\_b2\_certificates.jsonl}, and a 5-mutation tamper audit rejects all 5 tested edits (swapped bijection, dropped permutation, bogus \textbf{T4} claim, bogus \textbf{T2} claim, dropped closed-set successor). Relative to \texttt{B1}, \texttt{B2} cuts archived-numbering state expansions by \textbf{49.06\%} ($693 \to 353$, $5.78 \to 2.94$ expansions/query, 59 saved / 61 tied / 0 increased, median 0.0, 95\% CI [35.45\%, 60.57\%]; 20-seed renumbering mean \textbf{49.43\%} $\pm$ 1.38\%, [47.34\%, 51.90\%], 4,800 verified solves, 0 disagreements), \textbf{$\regW+\regQ$} by \textbf{47.66\%} ([31.42\%, 60.83\%]), search-only time by \textbf{46.3\%} ($1.697 \to 0.911$~s), and V3.2 segmented verified time by \textbf{28.72\%} ($3.213 \to 2.291$~s, CI [11.81\%, 43.38\%]). However, runtime gains are sample-sensitive: disabling \textbf{T1} (\texttt{B2\_no\_T1}, $2.139$~s) is slightly faster than full \texttt{B2} ($2.291$~s) because full permutation re-verification raises $\regM$ time ($0.555 \to 0.675$~s; SI Table~S6), and after removing the 12 \textbf{T4}-targeted negatives, time reduction on the remaining 108 queries drops to \textbf{5.75\%} ($2.409 \to 2.270$~s, CI [$-8.35\%$, $17.60\%$]), while expansion reduction remains \textbf{26.03\%} (CI [20.59\%, 32.18\%]; excluding 12 preflight queries: \textbf{49.92\%}; positives only: \textbf{28.42\%}).
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Frozen 120-query \texttt{D2} biased hard-negative stress test ($C_{38}$--$C_{70}$; 100,000 max expansions, 5.0~s cap; timings are frozen from the V3.2 embedded-verifier snapshot with \texttt{tracemalloc} enabled, making Real Exp.\ the primary metric; separated search, trace-build incl.\ positive JSON serialization, and verify times; \texttt{B0}/\texttt{B1\_fwd} show real wall time with \textsc{unknown} penalized at 100,000 / 5.0~s in bootstrap).}\label{tab:d2_ablation}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Config & Done & Wrong & Real Exp. & Search (s) & Build (s) & Verify (s) & Total (s) & Max KB \\
+\midrule
+\texttt{B0} & 0/120 (0.0\%) & 0 & 0 & 0.019 & 0.000 & 0.000 & 0.019 & 7.7 \\
+\texttt{B1\_fwd} & 40/120 (33.3\%) & 0 & 42,128 & 402.479 & 0.075 & 2.337 & 404.891 & 14,415.3 \\
+\texttt{B1} & 120/120 (100.0\%) & 0 & 693 & 1.697 & 0.560 & 0.957 & 3.213 & 363.4 \\
+\texttt{B2\_no\_T4} & 120/120 (100.0\%) & 0 & 620 & 1.593 & 0.426 & 1.202 & 3.220 & 364.1 \\
+\texttt{B2\_no\_T1} & 120/120 (100.0\%) & 0 & 408 & 1.057 & 0.536 & 0.546 & 2.139 & 205.1 \\
+\texttt{B2\_no\_T2} & 120/120 (100.0\%) & 0 & 377 & 1.003 & 0.415 & 1.187 & 2.605 & 201.2 \\
+\textbf{\texttt{B2}} & \textbf{120/120 (100.0\%)} & \textbf{0} & \textbf{353} & \textbf{0.911} & \textbf{0.430} & \textbf{0.949} & \textbf{2.291} & \textbf{198.1} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_d2_blind_ablation.pdf}
+  \caption{(\textbf{A})~Real state expansions and frozen V3.2 embedded-verifier runtime on the 120-query \texttt{D2} biased hard-negative stress test (naming matches Table~\ref{tab:d2_ablation}; 0/520 cross-config disagreements, 0/120 \texttt{B2} vs.\ \texttt{B1}). (\textbf{B})~Stratified \texttt{(regime, truth)} paired bootstrap reductions (\texttt{B2} vs.\ \texttt{B1}, 2,000 resamples; \texttt{src/v3\_audit\_bootstrap.py}), including sensitivity excluding the 12 \textbf{T4}-targeted negatives.}\label{fig:d2}
+\end{figure}
+
+\section{Retrospective Literature Skeleton Evaluation (\texttt{D3})}
+
+Preserving the original 7-entry XML-only Grade-A baseline (\texttt{D3-A01--A07}), we retrospectively evaluated \textbf{12 Grade-A exact connectivities} (18 total entries; 14 feedstock evaluations; \textbf{56/56 cell certificates} verified in \texttt{results/v3/\allowbreak d3\_certificates.jsonl}; zero overlap with \texttt{D2}/\texttt{D2\_holdout}), \textbf{5 Grade-B} records, and \textbf{1 Grade-C} mixture boundary\cite{nifantev2020_fair,nifantev2020_octene,kuznetsov2020,liu2019_sciadv,zhao2020_xu,sato2013_us8373011} (Table~\ref{tab:d3_eval}, Figure~\ref{fig:d3_qspr}A). For patent-derived entries, Grade~A requires a traceable experimental example that reports isolation of the target component and provides direct characterization sufficient to assign its hydrogenated carbon skeleton. The isolation and structural evidence must refer to the same component. We report product composition and isolated-component purity separately. No mass-fraction threshold determines eligibility. Four promoted entries (\texttt{A08--A11}: \texttt{H3H}, \texttt{O3H}, \texttt{H4H}, \texttt{O4H}) come from archived CC-BY Figure~1 drawings in Kuznetsov et al.\cite{kuznetsov2020} (primary synthesis/NMR in Nifant'ev et al.\cite{nifantev2018}); \texttt{O3H} and \texttt{O4H} corroborate internal library entries (\texttt{VL-006}, \texttt{VL-026}), whereas \texttt{H3H} and \texttt{H4H} are unseen $L=6$ oligomers ($r=3,4$). In Example~1(3) and Figure~1 of \texttt{US8373011B2}, Sato and Kamimura report preparative GPC isolation of \texttt{D22h} (\texttt{A12}, 11-methyl-11,13-dioctyltricosane, $\mathrm{C}_{40}\mathrm{H}_{82}$, $n_4=1$; confirmed by 3-way AHU match across SMILES, IUPAC-name tree, and model control) and structural assignment by mass spectrometry ($m/z=562, 281$) and long-range $^{13}\mathrm{C}$~NMR correlations.\cite{sato2013_us8373011} \texttt{D22h} accounted for 76~mass\% of the $\mathrm{C}_{40}$ products and 70~mass\% of the distillation residue. Neither value measures the purity of the isolated component (not reported). The two verified $\regQ$ traces (\texttt{d22h\_distinct\_Q\_witnesses} in \texttt{V3ReversePeel.lean}; Route~1, 4 steps: \texttt{init12(10)} $\to$ \texttt{insert12(10)} $\to$ \texttt{coupleDimer(10,10)} $\to$ \texttt{hydrogenate}; Route~2, 5 steps, archived in \texttt{d3\_certificates.jsonl}: \texttt{init12(10)} $\to$ \texttt{coupleDimer(10,10)} $\to$ \texttt{chainWalk(1)} $\to$ \texttt{insert21(10)} $\to$ \texttt{hydrogenate}; \textbf{T4} $(i,d,t)=(1,1,0)$) establish that the model permits distinct routes to this skeleton. They do not identify the experimental reaction sequence. We retain \texttt{H22h} and \texttt{O22h} in Grade~B because the available records do not link an isolated component to direct characterization establishing its connectivity for either entry; for \texttt{H22h}, the reported 87\% selectivity and 98\% conversion come from separate experiments (SI Table~S8). Excluding \texttt{D22h} leaves 11 skeletons, 13 skeleton--feedstock pairs, and 52 verified certificates (SI Table~S8b); all 52 retained verdicts are unchanged, and removing \texttt{D22h} removes the sole literature $\regQ\setminus\regW$ separation from \texttt{D3}. Separately, Rule~(1) was relaxed so Grade~A denotes unambiguous carbon-skeleton connectivity, separating experimental/primary entries (\texttt{A-exp}: \texttt{A02, A03, A05, A07, A08--A12}) from review-sourced references (\texttt{A-ref}: \texttt{A01, A04, A06} from Ref.~\citenum{nifantev2020_fair}, \texttt{PMC7285168}); excluding \texttt{A-ref} leaves 9 skeletons, 10 pairs, and 40 verified certificates ($\regM$ 6/4, $\regW$ 7/3, $\regWadj$ 7/3, $\regQ$ 8/2; total 28/12, 1 $\regQ\setminus\regW$ pair), and excluding both \texttt{D22h} and \texttt{A-ref} leaves 8 skeletons, 9 pairs, and 36 certificates (27/9, 0 $\regQ\setminus\regW$ pairs; SI Table~S8b). Entries \texttt{A04}, \texttt{A09}, and \texttt{A11} overlap internal library entries (\texttt{VL-001}, \texttt{VL-006}, \texttt{VL-026}). Chemically, under pure 1,2-insertion, a reachable skeleton has at most two ordered sequences and only one once the feedstock multiset is fixed; pairing these structures with \textbf{T1} decoding under $L \ge 4$ shows that all 7 listed $\regM$-reachable, source-supported homo-oligomers (\texttt{A02}, \texttt{A03}, \texttt{A04}, \texttt{A08}, \texttt{A09}, \texttt{A10}, \texttt{A11}; excluding quaternary \texttt{D22h}) admit a second \textbf{T1} sequence yielding the \emph{identical unlabeled tree}. Under restricted coupling, two distinct routes generate the same reported $\mathrm{C}_{40}$ skeleton \texttt{D22h} with identical growth-step counts, yet neither establishes the experimental mechanism.
+
+\begin{table}[htbp]
+\centering
+\caption{Frozen \texttt{v3.0-frozen} evaluation on the 12 Grade-A connectivity skeletons (\texttt{D3}; 14 feedstock tests, 56/56 cell certificates verified, 12/12 double-entry SHA-16 match; \texttt{A-ref} denotes review-sourced entries from \texttt{PMC7285168}; Grade-B/C records in SI Table~S8).}\label{tab:d3_eval}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllc ccccl@{}}
+\toprule
+ID & Skeleton & Tested $F$ & $n_{\mathrm{C}}$ & $\regM$ & $\regW$ & $\regWadj$ & $\regQ$ & Tier / Provenance Role \\
+\midrule
+\texttt{D3-A01} & 3-methylheptane & 4-4 & 8 & YES & YES & YES & YES & \texttt{A-ref}: Hypothetical $[4,4]$ (Fig.~5b TS)\cite{nifantev2020_fair} \\
+\texttt{D3-A02} & 5-methylundecane (\texttt{H2H}) & 6-6 & 12 & YES & YES & YES & YES & \texttt{A-exp}: $L=6$ dimer (unseen)\cite{kuznetsov2020} \\
+\texttt{D3-A03} & 7-methylpentadecane (\texttt{O2H}) & 8-8 & 16 & YES & YES & YES & YES & \texttt{A-exp}: $L=8$ reference dimer\cite{kuznetsov2020} \\
+\texttt{D3-A04} & 9-methylnonadecane (\texttt{D2H}) & 10-10 & 20 & YES & YES & YES & YES & \texttt{A-ref}: $L=10$ dimer source\cite{nifantev2020_fair} \\
+\texttt{D3-A04} & 9-methylnonadecane (\texttt{D2H}) & 8-12 & 20 & YES & YES & YES & YES & \texttt{A-ref}: Model-inferred \textbf{T1} dual ($L\ge 4$) \\
+\texttt{D3-A05} & $n$-hexadecane (skeleton proj.) & 8-8 & 16 & \textbf{NO} & YES & YES & YES & \texttt{A-exp}: Proj.\ of $\sim$3\% linear $\mathrm{C}_{16}$\cite{nifantev2020_octene} \\
+\texttt{D3-A06} & 6-methylundecane ($Y(1,5,5)$) & 6-6 & 12 & NO & NO & NO & NO & \texttt{A-ref}: Hypothetical $[6,6]$ (Sec.~4.2)\cite{nifantev2020_fair} \\
+\texttt{D3-A07} & \texttt{C30-BPAOL1} ($Y(9,9,11)$) & 10-10-10 & 30 & NO & NO & NO & NO & \texttt{A-exp}: Furan-HDO negative control\cite{liu2019_sciadv} \\
+\texttt{D3-A07} & \texttt{C30-BPAOL1} ($Y(9,9,11)$) & 8-10-12 & 30 & NO & NO & NO & NO & \texttt{A-exp}: Furan-HDO negative control\cite{liu2019_sciadv} \\
+\addlinespace
+\texttt{D3-A08} & 7-butyl-5-methyltridecane (\texttt{H3H}) & 6-6-6 & 18 & YES & YES & YES & YES & \texttt{A-exp}: Fig.~1/Raman $L=6$ trimer (unseen)\cite{kuznetsov2020,nifantev2018} \\
+\texttt{D3-A09} & 9-hexyl-7-methylheptadecane (\texttt{O3H}) & 8-8-8 & 24 & YES & YES & YES & YES & \texttt{A-exp}: Fig.~1/Raman $L=8$ trimer (\texttt{VL-006})\cite{kuznetsov2020,nifantev2018} \\
+\texttt{D3-A10} & 7,9-dibutyl-5-methylpentadecane (\texttt{H4H}) & 6-6-6-6 & 24 & YES & YES & YES & YES & \texttt{A-exp}: Fig.~1/Raman $L=6$ tetramer (unseen)\cite{kuznetsov2020,nifantev2018} \\
+\texttt{D3-A11} & 9,11-dihexyl-7-methylnonadecane (\texttt{O4H}) & 8-8-8-8 & 32 & YES & YES & YES & YES & \texttt{A-exp}: Fig.~1/Raman $L=8$ tetramer (\texttt{VL-026})\cite{kuznetsov2020,nifantev2018} \\
+\texttt{D3-A12} & 11-methyl-11,13-dioctyltricosane (\texttt{D22h}) & 10-10-10-10 & 40 & \textbf{NO} & \textbf{NO} & \textbf{NO} & \textbf{YES} & \texttt{A-exp}: \texttt{US8373011B2} (76\% $\mathrm{C}_{40}$, $n_4=1$)\cite{sato2013_us8373011,nifantev2020_fair} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Exploratory QSPR Audit and Limitations}
+
+QSPR property modeling is kept strictly secondary in SI Section~S6 using the curated pure-alkane dataset ($n=80$ dynamic viscosity;\cite{ogbomo2026,chalk2022_thermoml,panwar2024} $n=76$ kinematic viscosity, $n=43$ melting point $T_m$,\cite{bradley2014_mp} and SI-only $n=38$ ASTM~D2270\cite{astm_d2270} VI). Provenance auditing (\texttt{results/v3/qspr\_provenance\_audit.json}) flags that 72/76 $\nu$ rows, 38/38 VI rows, and 8/8 $C_{30+}$ $\nu$/VI rows use \texttt{Ewen2026\_VDNSExpansion}-fitted densities (only 4/76 use experimental ThermoML density), \texttt{TM-020} ($\mathrm{C}_{29}$ nonacosane) is excluded from the $\le C_{28} \to C_{30+}$ split, and \texttt{Set\_C} uses \texttt{GFN2-xTB} 3D conformers on all 80/43 molecules. Inside $n_{\mathrm{C}} \le 28$, nested 4-fold \texttt{GroupKFold($n_{\mathrm{C}}$)} selects \texttt{Set\_A/Ridge} for all four viscosity targets and $T_m$, and \texttt{Set\_C/XGBoost} for $\Delta\log_{10}\nu$ and VI. Evaluated once on $C_{30+}$ ($n=8$--$10$, containing \textbf{zero} quaternary alkanes), nested \texttt{Set\_A/Ridge} suffers severe MAPIE 90\% cross-conformal\cite{barber2021_jackknife_plus} under-coverage (0.25--0.50; nominal only, without finite-sample guarantees under carbon-number shift; $T_m$ RMSE $= 33.96\,^\circ\mathrm{C}$), with viscosity RMSEs \textbf{3.04$\times$}, \textbf{2.36$\times$}, \textbf{2.85$\times$}, and \textbf{1.78$\times$} higher than the within-\texttt{Set\_B} CV winner (\texttt{Ridge}, 0.052--0.073, 100\% coverage; Figure~\ref{fig:d3_qspr}B). For \texttt{WP3}, RDKit~2D finite/non-constant descriptor selection is performed \emph{strictly inside each training fold} (\texttt{FiniteNonConstantFilter} inside the \texttt{Pipeline}): on 5-fold \texttt{GroupKFold($n_{\mathrm{C}}$)}, \texttt{VeriChem\_Nested} outperforms \texttt{MorganFP\_2048} and \texttt{WL\_GraphKernel\_KRR} on all six primary targets (95\% CI $>0$); across the 12 comparisons against \texttt{MorganFP\_plus\_3D} and \texttt{RDKit2D\_plus\_3D}, 11 CIs span zero (no confirmed difference, not formal equivalence) and one (\texttt{log10\_nu40} vs.\ \texttt{MorganFP\_plus\_3D}, $\Delta\mathrm{RMSE}=+0.0484$, CI [$+0.0127$, $+0.0857$]) favors \texttt{VeriChem\_Nested} (SI Tables~S11--S12). On $C_{30+}$, \texttt{RDKit2D\_plus\_3D/Ridge} suffers extreme extrapolation error dominated by the \texttt{RDKit2D} \texttt{Ipc} descriptor (finite predictions, RMSE 0.87--194.59): dynamic viscosity ($\eta$) is driven by \texttt{VP-080} ($\mathrm{C}_{48}$, missing density, $\max|z|=41{,}020.24$), whereas kinematic viscosity ($\nu$) is driven by \texttt{VP-079} ($\mathrm{C}_{38}$, $\max|z|=504.33$; post-hoc attribution in SI~Section~S6). Meanwhile, \texttt{WL\_GraphKernel\_KRR} ($21.05\,^\circ\mathrm{C}$) and \texttt{RDKit2D\_plus\_3D} ($23.96\,^\circ\mathrm{C}$) beat \texttt{Set\_A/Ridge} on $T_m$.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig4_d3_and_qspr_audit.pdf}
+  \caption{(\textbf{A})~Frozen \texttt{v3.0-frozen} verdicts on the 12 Grade-A \texttt{D3} skeletons (* unseen $L=6$ oligomer; $\dag$ hypothetical, model-inferred, or cross-chemistry feedstock test, incl.\ \texttt{A07}; $\ddag$ saturated projection of $\sim$3\% linear hexadecenes; $\S$ patent-isolated quaternary $\regQ\setminus\regW$ witness \texttt{D22h}, 76~mass\% of $\mathrm{C}_{40}$ products; sensitivities in SI Table~S8b). (\textbf{B})~Exploratory $C_{30+}$ viscosity extrapolation audit (\texttt{WP1/WP3}, fold-internal RDKit~2D filtering).}\label{fig:d3_qspr}
+\end{figure}
+
+\noindent\textbf{Limitations.} (1)~All exclusions are strictly rule-relative and omit radical rearrangements, barrier heights, and stereochemistry. (2)~Grade-A \texttt{D3} is a retrospective evaluation spanning dimers, trimers, tetramers ($r=2$--$4$), and one patent-isolated quaternary $\mathrm{C}_{40}$ component (\texttt{D22h}: 76~mass\% of $\mathrm{C}_{40}$ products, 70~mass\% of distillation residue; isolated-component purity not reported); however, \texttt{A08--A11} cite Ref.~\citenum{nifantev2018} for primary NMR assignments, \texttt{H22h}/\texttt{O22h} remain Grade~B without isolated-component direct characterization, and bulk properties are not assigned to isolated fractions. (3)~A pre-registered independent blind literature holdout and our internal 25\% \texttt{D2\_holdout} pruning target remain open (point estimate 23.91\%). No new wet experiments were conducted, $C_{30+}$ contains zero quaternary samples, and deep-learning GNNs (PyTorch/Chemprop) were absent from the archive environment.
+
+\FloatBarrier
+\section{Conclusions}
+
+VeriChem-PAO~V3 delivers 289 pure-\texttt{Std} Lean~4.36.0 theorems formalizing exact pure-1,2 feedstock identifiability (\textbf{T1}), equal-length $\regW$ decomposition with explicit necessary-test counterexample (\textbf{T2}), closure-checked dichotomy, a necessary reverse-peeling structural-parent condition, conditional reverse closed-set soundness, and post-exhaustion walk elimination (\textbf{T3}, 62 unique strict positive traces across 50 unique target trees and 322 unique count-level pre-screen rejections in 480 cases), and trace step-count inversion with quaternary-free $\regQ \to \regW$ reduction (\textbf{T4}). All 236 archived certificates---180 \texttt{B2} (120 \texttt{D2} + 60 \texttt{D2\_holdout}) plus 56 \texttt{D3} Grade-A (sensitivities: 11 skeletons / 52 certs excl.\ \texttt{D22h}, 9 skeletons / 40 certs excl.\ \texttt{A-ref}, and 8 skeletons / 36 certs excl.\ both; SI Table~S8b)---pass standalone replay in \texttt{src/v3\_verify.py}, with \textbf{0/222 \texttt{B2}-vs-\texttt{B1} disagreements} (120 \texttt{D2} + 60 \texttt{D2\_holdout} + 42 non-\texttt{W\_adj} \texttt{D3}; the 14 \texttt{W\_adj} cells are verified directly via forward BFS), establishing a reproducible foundation for rule-relative catalytic reachability verification.
+
+\begin{suppinfo}
+The Supporting Information PDF (\texttt{VeriChem\_PAO\_V3\_SI.pdf}) provides the complete V3 file inventory and abbreviations (Section~S1), Lean~4.36.0 module and deduplicated 480-case replay audit (Section~S2), complete \texttt{D1} 48-set and $\regWadj$ counts (Section~S3), \texttt{D2} stress-test timing/sensitivity and \texttt{D2\_holdout} tables (Section~S4), \texttt{D3} Grade-B/C manual compatibility records (Section~S5), and complete fold-internal \texttt{WP1/WP3} QSPR tables synchronized to the 28 December 2026 CSVs (Section~S6).
+\end{suppinfo}
+
+\section*{Data and Code Availability}
+
+All Lean~4.36.0 sources (\texttt{lean\_v3/}), entry guide (\texttt{README\_V3.md}), Python solvers and standalone verifier (\texttt{src/v3\_verify.py}, zero imports from \texttt{src/v3\_search.py}), frozen benchmarks (\texttt{data/v3/}), archived CC-BY figures (\texttt{data/raw/v3\_d3/}), replayable certificates (\texttt{results/v3/*.jsonl}), regression tests (\texttt{tests/test\_v3\_*.py}), figures, and full SHA-256 checksums (\texttt{SHA256SUMS\_V3.txt}) are verified via the single non-mutating command \mbox{\texttt{bash verify\_v3.sh -{}-paper}}, which checks all checksums, runs the full pytest suite (including standalone live replay of all 236 archived JSON certificates and boundary regressions), builds and audits all 289 Lean~4.36.0 theorems, and rebuilds both PDFs with zero warnings and identical text. Regenerating the underlying \texttt{D1}/\allowbreak\texttt{D2}/\allowbreak\texttt{D2\_holdout}/\allowbreak\texttt{D3}/\allowbreak\texttt{WP1}/\allowbreak\texttt{WP3} CSVs and audits is executed separately via \texttt{src/v3\_stage3\_*.py}, \texttt{src/v3\_eval\_holdout.py}, and \texttt{src/v3\_audit\_*.py} (exact package versions in \texttt{README\_V3.md}). The complete reproducibility archive is provided with the submission package and is publicly archived at \url{https://github.com/aaddbda/verichem-pao-lean} (versioned Zenodo DOI to be linked upon \texttt{v1.0.0} archival).
+
+\section*{Funding and Competing Interests}
+
+This research received no external funding. The author declares no competing financial interest.
+
+\section*{Declaration of Generative AI and AI-Assisted Technologies}
+
+During the preparation of this work, generative AI-assisted tools were used for code engineering, LaTeX typesetting, and formal-proof scaffolding. The reported verification scope covers the 289 Lean~4.36.0 theorems (zero \texttt{sorry}, standard axioms only), the 236 archived certificates, the audit scripts, and the automated regression tests executed by \texttt{verify\_v3.sh -{}-paper}; the author takes full responsibility for the content of this publication.
+
+{\raggedright\small
+\bibliography{refs_v3}
+}
+
+\end{document}

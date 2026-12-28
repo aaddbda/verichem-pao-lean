@@ -1,0 +1,258 @@
+{
+  "audit_name": "deterministic_bootstrap_sensitivity_audit",
+  "source_csvs": [
+    "results/v3/d2_blind_per_query.csv",
+    "results/v3/d2_holdout_per_query.csv"
+  ],
+  "timing_snapshot_provenance": "Frozen V3.2 benchmark snapshot (embedded verifier; tracemalloc ON for D2, OFF for D2_holdout). Expansion counts are the primary metric.",
+  "n_resamples": 2000,
+  "seed_d2": 20261227,
+  "seed_holdout": 20261228,
+  "ordering_rule": "rows sorted ascending by query_id; strata inserted in first-seen sorted order",
+  "revision_note": "Earlier V3.2 prose quoted [-8.27%, 17.79%] for D2 excl. 12 T4-neg elapsed_s and [1.54%, 28.40%] for D2_holdout W+Q elapsed_s using a different RNG-stream draw order (unsorted / shared-RNG call sequence). This canonical standalone script fixes query_id sorting and dedicated per-dataset seeds, reproducing [-8.35%, 17.60%] and [2.08%, 29.04%] deterministically (0.08-0.64 pp RNG-sampling delta).",
+  "d2_blind_120": {
+    "all_120": {
+      "expansions": {
+        "n_queries": 120,
+        "sum_B1": 693.0,
+        "sum_B2": 353.0,
+        "point_pct": 49.06,
+        "ci95_lo_pct": 35.45,
+        "ci95_hi_pct": 60.57
+      },
+      "elapsed_s": {
+        "n_queries": 120,
+        "sum_B1": 3.213417,
+        "sum_B2": 2.290522,
+        "point_pct": 28.72,
+        "ci95_lo_pct": 11.81,
+        "ci95_hi_pct": 43.38
+      }
+    },
+    "wq_80": {
+      "expansions": {
+        "n_queries": 80,
+        "sum_B1": 598.0,
+        "sum_B2": 313.0,
+        "point_pct": 47.66,
+        "ci95_lo_pct": 31.42,
+        "ci95_hi_pct": 60.83
+      },
+      "elapsed_s": {
+        "n_queries": 80,
+        "sum_B1": 2.658778,
+        "sum_B2": 1.61573,
+        "point_pct": 39.23,
+        "ci95_lo_pct": 24.33,
+        "ci95_hi_pct": 52.94
+      }
+    },
+    "m_40": {
+      "expansions": {
+        "n_queries": 40,
+        "sum_B1": 95.0,
+        "sum_B2": 40.0,
+        "point_pct": 57.89,
+        "ci95_lo_pct": 55.56,
+        "ci95_hi_pct": 59.6
+      },
+      "elapsed_s": {
+        "n_queries": 40,
+        "sum_B1": 0.554639,
+        "sum_B2": 0.674792,
+        "point_pct": -21.66,
+        "ci95_lo_pct": -80.33,
+        "ci95_hi_pct": 20.12
+      }
+    },
+    "w_40": {
+      "expansions": {
+        "n_queries": 40,
+        "sum_B1": 235.0,
+        "sum_B2": 217.0,
+        "point_pct": 7.66,
+        "ci95_lo_pct": 3.88,
+        "ci95_hi_pct": 13.25
+      },
+      "elapsed_s": {
+        "n_queries": 40,
+        "sum_B1": 1.271587,
+        "sum_B2": 1.151042,
+        "point_pct": 9.48,
+        "ci95_lo_pct": 0.1,
+        "ci95_hi_pct": 20.32
+      }
+    },
+    "q_40": {
+      "expansions": {
+        "n_queries": 40,
+        "sum_B1": 363.0,
+        "sum_B2": 96.0,
+        "point_pct": 73.55,
+        "ci95_lo_pct": 56.08,
+        "ci95_hi_pct": 82.92
+      },
+      "elapsed_s": {
+        "n_queries": 40,
+        "sum_B1": 1.387191,
+        "sum_B2": 0.464688,
+        "point_pct": 66.5,
+        "ci95_lo_pct": 47.4,
+        "ci95_hi_pct": 77.74
+      }
+    },
+    "excl_12_t4_neg_108": {
+      "expansions": {
+        "n_queries": 108,
+        "sum_B1": 461.0,
+        "sum_B2": 341.0,
+        "point_pct": 26.03,
+        "ci95_lo_pct": 20.59,
+        "ci95_hi_pct": 32.18
+      },
+      "elapsed_s": {
+        "n_queries": 108,
+        "sum_B1": 2.408893,
+        "sum_B2": 2.270433,
+        "point_pct": 5.75,
+        "ci95_lo_pct": -8.35,
+        "ci95_hi_pct": 17.6
+      }
+    },
+    "excl_12_preflight_108": {
+      "expansions": {
+        "n_queries": 108,
+        "sum_B1": 661.0,
+        "sum_B2": 331.0,
+        "point_pct": 49.92,
+        "ci95_lo_pct": 36.41,
+        "ci95_hi_pct": 60.91
+      },
+      "elapsed_s": {
+        "n_queries": 108,
+        "sum_B1": 3.022038,
+        "sum_B2": 2.157435,
+        "point_pct": 28.61,
+        "ci95_lo_pct": 11.12,
+        "ci95_hi_pct": 42.97
+      }
+    },
+    "positives_60": {
+      "expansions": {
+        "n_queries": 60,
+        "sum_B1": 292.0,
+        "sum_B2": 209.0,
+        "point_pct": 28.42,
+        "ci95_lo_pct": 21.89,
+        "ci95_hi_pct": 35.58
+      },
+      "elapsed_s": {
+        "n_queries": 60,
+        "sum_B1": 1.348413,
+        "sum_B2": 1.097909,
+        "point_pct": 18.58,
+        "ci95_lo_pct": 11.96,
+        "ci95_hi_pct": 25.03
+      }
+    }
+  },
+  "d2_holdout_60": {
+    "all_60": {
+      "expansions": {
+        "n_queries": 60,
+        "sum_B1": 230.0,
+        "sum_B2": 175.0,
+        "point_pct": 23.91,
+        "ci95_lo_pct": 17.0,
+        "ci95_hi_pct": 32.56
+      },
+      "elapsed_s": {
+        "n_queries": 60,
+        "sum_B1": 0.299646,
+        "sum_B2": 0.255596,
+        "point_pct": 14.7,
+        "ci95_lo_pct": 1.75,
+        "ci95_hi_pct": 27.49
+      }
+    },
+    "wq_40": {
+      "expansions": {
+        "n_queries": 40,
+        "sum_B1": 174.0,
+        "sum_B2": 155.0,
+        "point_pct": 10.92,
+        "ci95_lo_pct": 2.48,
+        "ci95_hi_pct": 21.25
+      },
+      "elapsed_s": {
+        "n_queries": 40,
+        "sum_B1": 0.258499,
+        "sum_B2": 0.21871,
+        "point_pct": 15.39,
+        "ci95_lo_pct": 2.08,
+        "ci95_hi_pct": 29.04
+      }
+    },
+    "m_20": {
+      "expansions": {
+        "n_queries": 20,
+        "sum_B1": 56.0,
+        "sum_B2": 20.0,
+        "point_pct": 64.29,
+        "ci95_lo_pct": 59.18,
+        "ci95_hi_pct": 68.75
+      },
+      "elapsed_s": {
+        "n_queries": 20,
+        "sum_B1": 0.041147,
+        "sum_B2": 0.036886,
+        "point_pct": 10.36,
+        "ci95_lo_pct": -23.73,
+        "ci95_hi_pct": 39.35
+      }
+    },
+    "w_20": {
+      "expansions": {
+        "n_queries": 20,
+        "sum_B1": 98.0,
+        "sum_B2": 96.0,
+        "point_pct": 2.04,
+        "ci95_lo_pct": 0.0,
+        "ci95_hi_pct": 5.26
+      },
+      "elapsed_s": {
+        "n_queries": 20,
+        "sum_B1": 0.126091,
+        "sum_B2": 0.122253,
+        "point_pct": 3.04,
+        "ci95_lo_pct": -9.36,
+        "ci95_hi_pct": 15.06
+      }
+    },
+    "q_20": {
+      "expansions": {
+        "n_queries": 20,
+        "sum_B1": 76.0,
+        "sum_B2": 59.0,
+        "point_pct": 22.37,
+        "ci95_lo_pct": 2.82,
+        "ci95_hi_pct": 41.67
+      },
+      "elapsed_s": {
+        "n_queries": 20,
+        "sum_B1": 0.132408,
+        "sum_B2": 0.096457,
+        "point_pct": 27.15,
+        "ci95_lo_pct": 4.34,
+        "ci95_hi_pct": 46.11
+      }
+    }
+  },
+  "d2_holdout_cluster_expansions": {
+    "n_clusters": 33,
+    "n_queries": 60,
+    "point_pct": 23.91,
+    "ci95_lo_pct": 13.92,
+    "ci95_hi_pct": 33.99
+  }
+}

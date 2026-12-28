@@ -1,0 +1,30 @@
+{
+  "rules_version": "v3.0-frozen",
+  "iso_count_pair": {
+    "A": "Y(1,8,10)",
+    "B": "Y(1,7,11)",
+    "shared_deg_counts": {
+      "n1": 3,
+      "n2": 16,
+      "n3": 1,
+      "n4": 0
+    },
+    "shared_edge_deg_vec": {
+      "m12": 2,
+      "m13": 1,
+      "m14": 0,
+      "m22": 14,
+      "m23": 2,
+      "m24": 0,
+      "m33": 0,
+      "m34": 0,
+      "m44": 0
+    },
+    "non_isomorphic": true
+  },
+  "d0_dimer_queries_total": 36,
+  "d0_dimer_yes": 17,
+  "d0_dimer_no": 19,
+  "exhaustive_y_and_linear_checks": 756,
+  "forward_vs_t2_symmetric_diff": 0
+}

@@ -1,0 +1,56 @@
+{
+  "seed": 20261227,
+  "source_generator": "src/audit_hallucinations.py",
+  "lean_file": "lean_v3/V3Replay480.lean",
+  "valid_count": 80,
+  "valid_unique_serialized_count": 62,
+  "valid_verifier": "verifyPosCert (strict trace + explicit vertex bijection)",
+  "valid_by_regime": {
+    "chainWalking": 35,
+    "metallocene12": 20,
+    "quaternaryCoupling": 25
+  },
+  "valid_by_monomer_len": {
+    "8": 27,
+    "10": 27,
+    "12": 26
+  },
+  "valid_batches": 4,
+  "negative_count": 400,
+  "negative_unique_serialized_count": 322,
+  "negative_verifier": "checkRawGraphProposalV3 (count-level candidate pre-screen, NOT strict bijection)",
+  "negative_by_class": {
+    "H1": 50,
+    "H2": 50,
+    "H3": 50,
+    "H4": 50,
+    "H5": 50,
+    "H6": 50,
+    "H7": 50,
+    "H8": 50
+  },
+  "negative_unique_by_class": {
+    "H1": 48,
+    "H2": 49,
+    "H3": 32,
+    "H4": 21,
+    "H5": 49,
+    "H6": 26,
+    "H7": 47,
+    "H8": 50
+  },
+  "negative_class_labels": {
+    "H1": "H1_PENTAVALENT",
+    "H2": "H2_RING_CLOSURE",
+    "H3": "H3_DISCONNECTED_CYCLIC_FOREST",
+    "H4": "H4_WRONG_STOICHIOMETRY",
+    "H5": "H5_QUAT_UNDER_METALLOCENE12",
+    "H6": "H6_M33_OR_M13_UNDER_METALLOCENE12",
+    "H7": "H7_QUAT_UNDER_CHAINWALKING",
+    "H8": "H8_FEEDSTOCK_MEMORY_VIOLATION"
+  },
+  "negative_batches": 8,
+  "total_cases": 480,
+  "total_unique_serialized_cases": 384,
+  "generation_time_s": 0.1243
+}

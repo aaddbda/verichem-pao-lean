@@ -1,0 +1,57 @@
+{
+  "seed": 20261227,
+  "rules_version": "v3.0-frozen",
+  "file": "data/v3/d2_blind_120.jsonl",
+  "sha256": "05fef4de99beb9b49429511620c37acdb54e2545d4a0f0951bce0dfc5a4c9ea9",
+  "total_queries": 120,
+  "unique_canonical_trees": 120,
+  "overlap_with_d0_d1_d3": 0,
+  "forbidden_counts": {
+    "d0_dimers": 36,
+    "d0_t1_360": 360,
+    "d0_virtual_lib": 248,
+    "d1_48sets_unique": 5173,
+    "d3_grade_a": 7,
+    "total_forbidden_unique": 5549
+  },
+  "counts_by_regime_truth": {
+    "M_YES": 20,
+    "M_NO": 20,
+    "W_YES": 20,
+    "W_NO": 20,
+    "Q_YES": 20,
+    "Q_NO": 20
+  },
+  "hard_neg_b0_pass_by_regime": {
+    "M": 20,
+    "W": 20,
+    "Q": 20
+  },
+  "q_pos_with_n4_ge1": 18,
+  "v3_4_audit_addendum": {
+    "carbon_range": "C38-C70",
+    "benchmark_role": "biased_hard_negative_stress_test",
+    "negative_truth_provenance": {
+      "total_negatives": 60,
+      "checked_by_t1_t2_t4_overlapping_b2": 48,
+      "checked_by_unpruned_b1": 8,
+      "checked_by_b2_q_neg_broken_dimer_arm": 4
+    },
+    "b1_agreement_denominators": {
+      "cross_config_excl_b1_self": "0/520",
+      "b2_vs_b1": "0/120"
+    },
+    "package_bootstrap_script": "src/v3_audit_bootstrap.py",
+    "package_bootstrap_json": "results/v3/bootstrap_sensitivity_audit.json",
+    "package_bootstrap_ci_excl_12_t4_neg_108_time": {
+      "point_pct": 5.75,
+      "ci95_lo_pct": -8.35,
+      "ci95_hi_pct": 17.60
+    },
+    "archived_reverse_closed_set_neg_certs": 12
+  },
+  "v3_6_audit_addendum": {
+    "historical_5549_note": "The 5,549 forbidden baseline reflected the original 7 XML-only D3 skeletons; of the 5 added in D3 (A08-A12), A09/A11 overlap D0 virtual library entries and A08/A10/A12 are new. Direct check confirms 0 overlap across all 120 D2, 60 D2_holdout, and 12 D3 trees.",
+    "per_query_savings": "59 saved / 61 tied / 0 increased; median saved = 0"
+  }
+}

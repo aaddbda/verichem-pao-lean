@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, data, formalization, or manuscript, please cite it as below."
+title: "Feedstock Identifiability and Verified Reachability of Poly-alpha-Olefin Carbon Skeletons"
+version: 1.0.0
+date-released: 2026-12-28
+license: Apache-2.0
+repository-code: "https://github.com/aaddbda/verichem-pao-lean"
+authors:
+  - family-names: Ke
+    given-names: Wangchaohong
+    affiliation: "School of Chemistry and Molecular Engineering, East China University of Science and Technology, 130 Meilong Road, Shanghai 200237, China"
+    email: kewangchaohong@gmail.com
+    orcid: "https://orcid.org/0009-0005-2875-719X"
+keywords:
+  - poly-alpha-olefin
+  - Lean 4 formal verification
+  - catalytic reachability
+  - feedstock identifiability
+  - unsolvability certificates
+  - chemical graph theory
+  - Weisfeiler-Lehman refinement

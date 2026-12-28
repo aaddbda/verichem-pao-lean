@@ -1,0 +1,41 @@
+{
+  "total_entries": 18,
+  "historical_xml_only_grade_a_baseline": 7,
+  "grade_a_count": 12,
+  "grade_b_count": 5,
+  "grade_c_count": 1,
+  "grade_a_double_entry_verified": 12,
+  "grade_a_unique_sources": [
+    "10.1126/sciadv.aav5487",
+    "10.3390/polym12051082",
+    "10.3390/polym12071590",
+    "10.3390/polym12092153",
+    "US8373011B2; 10.3390/polym12051082"
+  ],
+  "grade_a_alpha_olefin_monomer_lengths": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "raw_manifest_files": 7,
+  "raw_manifest_note": "7 locally cached open-access XML/PNG assets; US8373011B2 is an external patent record cited by number, example, figure, and URL.",
+  "d22h_patent_evidence": {
+    "patent_number": "US8373011B2",
+    "inventors": "Haruhito Sato and Hideto Kamimura",
+    "issued": "2013-02-12",
+    "locator": "Example 1(3) and Figure 1",
+    "url": "https://patents.google.com/patent/US8373011B2/en",
+    "isolation": "preparative GPC fractionation of C40 distillation residue",
+    "ms_peaks_mz": [
+      562,
+      281
+    ],
+    "nmr_basis": "long-range 13C NMR correlations (quaternary C separated from tertiary C by one methylene; quaternary C bearing methyl)",
+    "mass_pct_c40_products": 76,
+    "mass_pct_distillation_residue": 70,
+    "isolated_component_purity": "not_reported",
+    "iupac_3way_tree_match": true
+  },
+  "all_xml_complete": true
+}

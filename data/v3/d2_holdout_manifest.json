@@ -1,0 +1,55 @@
+{
+  "seed": 20261228,
+  "rules_version": "v3.0-frozen",
+  "role": "isolated_unbiased_holdout_benchmark",
+  "file": "data/v3/d2_holdout_60.jsonl",
+  "sha256": "84d5e06583085d094e3863719f306cd9bd7c0eb6b8084eb430d14e14dfd585a9",
+  "total_queries": 60,
+  "unique_canonical_trees": 60,
+  "overlap_with_d0_d1_d2_d3": 0,
+  "forbidden_counts": {
+    "d0_dimers": 36,
+    "d0_t1_360": 360,
+    "d0_virtual_lib": 248,
+    "d1_48sets_unique": 5173,
+    "d3_grade_a": 7,
+    "total_forbidden_unique": 5549,
+    "D2_frozen_120": 120
+  },
+  "counts_by_regime_truth": {
+    "M_YES": 10,
+    "M_NO": 10,
+    "W_YES": 10,
+    "W_NO": 10,
+    "Q_YES": 10,
+    "Q_NO": 10
+  },
+  "hard_neg_b0_pass_by_regime": {
+    "M": 10,
+    "W": 10,
+    "Q": 10
+  },
+  "negative_construction": "random_single_edge_regraft_no_t4_targeting",
+  "generation_time_s": 6.496,
+  "v3_4_audit_addendum": {
+    "carbon_range": "C32-C64",
+    "benchmark_role": "separately_generated_non_t4_targeted_synthetic_holdout",
+    "negative_truth_provenance": {
+      "w_and_q_negatives_verified_by": "unpruned_reverse_search_B1",
+      "m_negatives_verified_by": "T1_exact_decoder"
+    },
+    "package_bootstrap_script": "src/v3_audit_bootstrap.py",
+    "package_bootstrap_json": "results/v3/bootstrap_sensitivity_audit.json",
+    "package_bootstrap_ci_wq_40_time": {
+      "point_pct": 15.39,
+      "ci95_lo_pct": 2.08,
+      "ci95_hi_pct": 29.04
+    },
+    "archived_reverse_closed_set_neg_certs": 19
+  },
+  "v3_6_audit_addendum": {
+    "legacy_role_key_note": "Top-level legacy key 'role' is preserved unchanged from initial freeze; current benchmark role is 'separately_generated_non_t4_targeted_synthetic_holdout' (not claimed unbiased).",
+    "historical_5549_note": "The 5,549 forbidden baseline reflected the original 7 XML-only D3 skeletons; direct check confirms 0 overlap across all 120 D2, 60 D2_holdout, and 12 D3 trees.",
+    "per_query_savings": "22 saved (M:16, W:2, Q:4) / 38 tied / 0 increased; median saved = 0; M accounts for 36/55 = 65.5%"
+  }
+}

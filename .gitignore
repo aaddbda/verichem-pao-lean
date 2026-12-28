@@ -1,0 +1,11 @@
+*.olean
+__pycache__/
+.pytest_cache/
+.venv/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.zip
+.DS_Store

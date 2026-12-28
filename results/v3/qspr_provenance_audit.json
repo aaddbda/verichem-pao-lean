@@ -1,0 +1,202 @@
+{
+  "audit_name": "qspr_label_provenance_and_c30_ipc_attribution_audit",
+  "dynamic_viscosity_eta": {
+    "total_rows": 80,
+    "eta_40_source_counts": {
+      "Ewen2026_LB_NIST_Experimental": 75,
+      "NIST_TRC_ThermoML_Experimental": 4,
+      "Ewen2026_OOD_Landolt_Bornstein": 1
+    },
+    "eta_100_source_counts": {
+      "Ewen2026_LB_NIST_Experimental": 75,
+      "NIST_TRC_ThermoML_Experimental": 4,
+      "Ewen2026_OOD_Landolt_Bornstein": 1
+    },
+    "missing_density_rows": 4
+  },
+  "kinematic_viscosity_nu": {
+    "total_rows": 76,
+    "definition": "nu = eta / rho at both 40 C and 100 C (verified directly on 76/76 rows)",
+    "rho_40_source_counts": {
+      "Ewen2026_VDNSExpansion": 72,
+      "NIST_TRC_ThermoML_Experimental": 4
+    },
+    "rho_100_source_counts": {
+      "Ewen2026_VDNSExpansion": 72,
+      "NIST_TRC_ThermoML_Experimental": 4
+    },
+    "c30_plus_rows": 8,
+    "c30_plus_rho_40_source_counts": {
+      "Ewen2026_VDNSExpansion": 8
+    },
+    "c30_plus_rho_100_source_counts": {
+      "Ewen2026_VDNSExpansion": 8
+    },
+    "max_abs_diff_nu_vs_eta_over_rho_40": 4.8e-07,
+    "max_abs_diff_nu_vs_eta_over_rho_100": 4.8e-07,
+    "nu_equals_eta_over_rho_verified_rows": 76,
+    "nu_equals_eta_over_rho_all_rows_both_temps": true
+  },
+  "vi_normative_si_only": {
+    "total_rows": 38,
+    "rho_40_source_counts": {
+      "Ewen2026_VDNSExpansion": 38
+    },
+    "rho_100_source_counts": {
+      "Ewen2026_VDNSExpansion": 38
+    },
+    "derived_from_fitted_density_rows": 38,
+    "c30_plus_rows": 8,
+    "c30_plus_rho_40_source_counts": {
+      "Ewen2026_VDNSExpansion": 8
+    },
+    "c30_plus_rho_100_source_counts": {
+      "Ewen2026_VDNSExpansion": 8
+    }
+  },
+  "melting_point_C": {
+    "total_rows": 43,
+    "nC_le_28": 32,
+    "nC_eq_29": [
+      {
+        "molecule_id": "TM-020",
+        "nC": 29,
+        "name": "Nonacosane"
+      }
+    ],
+    "nC_ge_30": 10,
+    "split_note": "C29 Nonacosane (TM-020) is excluded from the <=C28 -> C30+ extrapolation split but retained in full 5-fold GroupKFold(nC)."
+  },
+  "set_c_3d_conformer_features": {
+    "viscosity_rows": 80,
+    "melting_point_rows": 43,
+    "viscosity_energy_source_counts": {
+      "GFN2-xTB": 80
+    },
+    "melting_point_energy_source_counts": {
+      "GFN2-xTB": 43
+    },
+    "n_xtb_ok_exp": 2400,
+    "n_xtb_failed_exp": 0,
+    "n_xtb_ok_tm": 1290,
+    "n_xtb_failed_tm": 0
+  },
+  "rdkit2d_c30_top_zscore_outliers_eta": [
+    {
+      "descriptor": "Ipc",
+      "max_abs_zscore_c30": 41020.24,
+      "train_max": 1393489.5676714263,
+      "c30_max": 13763571537.852062,
+      "max_molecule_id": "VP-080",
+      "max_nC": 48
+    },
+    {
+      "descriptor": "BertzCT",
+      "max_abs_zscore_c30": 7.02,
+      "train_max": 321.9185105301495,
+      "c30_max": 540.8457306866737
+    },
+    {
+      "descriptor": "NumAtomStereoCenters",
+      "max_abs_zscore_c30": 6.71,
+      "train_max": 4.0,
+      "c30_max": 6.0
+    },
+    {
+      "descriptor": "NumUnspecifiedAtomStereoCenters",
+      "max_abs_zscore_c30": 6.71,
+      "train_max": 4.0,
+      "c30_max": 6.0
+    },
+    {
+      "descriptor": "Chi4n",
+      "max_abs_zscore_c30": 6.62,
+      "train_max": 5.436014504283979,
+      "c30_max": 9.211276384074093
+    }
+  ],
+  "rdkit2d_c30_top_zscore_outliers_nu": [
+    {
+      "descriptor": "Ipc",
+      "max_abs_zscore_c30": 504.33,
+      "train_max": 1393489.5676714263,
+      "c30_max": 171045841.56923786,
+      "max_molecule_id": "VP-079",
+      "max_nC": 38
+    },
+    {
+      "descriptor": "NumAtomStereoCenters",
+      "max_abs_zscore_c30": 4.34,
+      "train_max": 4.0,
+      "c30_max": 4.0
+    },
+    {
+      "descriptor": "NumUnspecifiedAtomStereoCenters",
+      "max_abs_zscore_c30": 4.34,
+      "train_max": 4.0,
+      "c30_max": 4.0
+    },
+    {
+      "descriptor": "EState_VSA4",
+      "max_abs_zscore_c30": 4.16,
+      "train_max": 35.507436276968356,
+      "c30_max": 35.507436276968356
+    },
+    {
+      "descriptor": "VSA_EState5",
+      "max_abs_zscore_c30": 4.04,
+      "train_max": 5.404738494163096,
+      "c30_max": 5.514156848425547
+    }
+  ],
+  "rdkit2d_ipc_attribution": {
+    "log10_eta40": {
+      "n_train": 70,
+      "n_test": 10,
+      "alpha": 31.622776601683793,
+      "max_error_id": "VP-080",
+      "max_error_nC": 48,
+      "max_abs_z_ipc": 41020.24,
+      "reproduced_rmse": 194.587523,
+      "archived_rmse": 194.587523,
+      "rmse_zeroing_ipc_term_posthoc": 0.165523,
+      "note": "Post-hoc attribution only (subtracting beta_Ipc * z_Ipc with all other coefficients fixed); NOT a retrained model."
+    },
+    "log10_eta100": {
+      "n_train": 70,
+      "n_test": 10,
+      "alpha": 31.622776601683793,
+      "max_error_id": "VP-080",
+      "max_error_nC": 48,
+      "max_abs_z_ipc": 41020.24,
+      "reproduced_rmse": 63.996898,
+      "archived_rmse": 63.996898,
+      "rmse_zeroing_ipc_term_posthoc": 0.104006,
+      "note": "Post-hoc attribution only (subtracting beta_Ipc * z_Ipc with all other coefficients fixed); NOT a retrained model."
+    },
+    "log10_nu40": {
+      "n_train": 68,
+      "n_test": 8,
+      "alpha": 31.622776601683793,
+      "max_error_id": "VP-079",
+      "max_error_nC": 38,
+      "max_abs_z_ipc": 504.33,
+      "reproduced_rmse": 2.651442,
+      "archived_rmse": 2.651442,
+      "rmse_zeroing_ipc_term_posthoc": 0.173102,
+      "note": "Post-hoc attribution only (subtracting beta_Ipc * z_Ipc with all other coefficients fixed); NOT a retrained model."
+    },
+    "log10_nu100": {
+      "n_train": 68,
+      "n_test": 8,
+      "alpha": 31.622776601683793,
+      "max_error_id": "VP-079",
+      "max_error_nC": 38,
+      "max_abs_z_ipc": 504.33,
+      "reproduced_rmse": 0.872922,
+      "archived_rmse": 0.872922,
+      "rmse_zeroing_ipc_term_posthoc": 0.099552,
+      "note": "Post-hoc attribution only (subtracting beta_Ipc * z_Ipc with all other coefficients fixed); NOT a retrained model."
+    }
+  }
+}

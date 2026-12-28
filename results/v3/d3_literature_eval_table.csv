@@ -1,0 +1,15 @@
+entry_id,grade,sample_name,feedstock_tested,nC,M,W,W_adj,Q,M_cert,W_cert,Q_cert,source_doi
+D3-A01,A,3-methylheptane (H2 of 3-methyleneheptane),4-4,8,YES,YES,YES,YES,positive_trace_bijection,positive_trace_bijection,positive_trace_bijection,10.3390/polym12051082
+D3-A02,A,5-methylundecane (H2H; H2 of 5-methyleneundecane),6-6,12,YES,YES,YES,YES,positive_trace_bijection,positive_trace_bijection,positive_trace_bijection,10.3390/polym12092153
+D3-A03,A,7-methylpentadecane (O2H; H2 of 7-methylenepentadecane),8-8,16,YES,YES,YES,YES,positive_trace_bijection,positive_trace_bijection,positive_trace_bijection,10.3390/polym12092153
+D3-A04,A,9-methylnonadecane (D2H; H2 of 9-methylenenonadecane),10-10,20,YES,YES,YES,YES,positive_trace_bijection,positive_trace_bijection,positive_trace_bijection,10.3390/polym12051082
+D3-A04,A,9-methylnonadecane (D2H; H2 of 9-methylenenonadecane),8-12,20,YES,YES,YES,YES,positive_trace_bijection,positive_trace_bijection,positive_trace_bijection,10.3390/polym12051082
+D3-A05,A,n-hexadecane (H2 of linear hexadecenes -CH=CH-),8-8,16,NO,YES,YES,YES,short_neg_T1,positive_trace_bijection,positive_trace_bijection,10.3390/polym12071590
+D3-A06,A,6-methylundecane (H2 of 6-methyleneundecane),6-6,12,NO,NO,NO,NO,short_neg_T1,short_neg_T2,short_neg_T2,10.3390/polym12051082
+D3-A07,A,C30-BPAOL1 (10-nonylhenicosane),10-10-10,30,NO,NO,NO,NO,short_neg_T1,short_neg_T2,short_neg_T2,10.1126/sciadv.aav5487
+D3-A07,A,C30-BPAOL1 (10-nonylhenicosane),8-10-12,30,NO,NO,NO,NO,short_neg_T1,reverse_closed_set_neg,reverse_closed_set_neg,10.1126/sciadv.aav5487
+D3-A08,A,7-butyl-5-methyltridecane (H3H; 1-hexene trimer),6-6-6,18,YES,YES,YES,YES,positive_trace_bijection,positive_trace_bijection,positive_trace_bijection,10.3390/polym12092153
+D3-A09,A,9-hexyl-7-methylheptadecane (O3H; 1-octene trimer),8-8-8,24,YES,YES,YES,YES,positive_trace_bijection,positive_trace_bijection,positive_trace_bijection,10.3390/polym12092153
+D3-A10,A,"7,9-dibutyl-5-methylpentadecane (H4H; 1-hexene tetramer)",6-6-6-6,24,YES,YES,YES,YES,positive_trace_bijection,positive_trace_bijection,positive_trace_bijection,10.3390/polym12092153
+D3-A11,A,"9,11-dihexyl-7-methylnonadecane (O4H; 1-octene tetramer)",8-8-8-8,32,YES,YES,YES,YES,positive_trace_bijection,positive_trace_bijection,positive_trace_bijection,10.3390/polym12092153
+D3-A12,A,"11-methyl-11,13-dioctyltricosane (D22h; C40 quaternary dimer-of-dimer)",10-10-10-10,40,NO,NO,NO,YES,short_neg_B0,short_neg_B0,positive_trace_bijection,US8373011B2; 10.3390/polym12051082

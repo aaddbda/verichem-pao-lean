@@ -1,0 +1,40 @@
+{
+  "lean_version": "4.36.0",
+  "ci_wall_time_s": 102.0,
+  "axioms_used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "forbidden_token_hits": 0,
+  "olean_count": 0,
+  "total_v3_theorems": 289,
+  "theorem_counts_by_module": {
+    "V3CertsT3.lean": 50,
+    "V3Replay480.lean": 13,
+    "V3ReversePeel.lean": 26,
+    "V3Rules.lean": 72,
+    "V3TheoremT1.lean": 43,
+    "V3TheoremT2.lean": 60,
+    "V3TheoremT4.lean": 25
+  },
+  "replay480_total_cases": 480,
+  "replay480_valid_unique": 62,
+  "replay480_negative_unique": 322,
+  "new_regressions_verified": [
+    "VeriChemV3T4.theorem_T4_step_counts",
+    "VeriChemV3T4.theorem_T4_Q_n4_zero_imp_W",
+    "VeriChemV3T2.checkT2EqualLenW_converse_false_5_5",
+    "VeriChemV3Certs.checkRawGraphProposalStrictV3_sound",
+    "VeriChemV3Certs.exactReachableClosure_sound",
+    "VeriChemV3Certs.theorem_T3_closure_dichotomy",
+    "VeriChemV3Certs.regression_Y1810_vs_Y1711_strict_rejected",
+    "VeriChemV3Certs.regression_Q_monomer4_prescreen_accepted",
+    "VeriChemV3Certs.regression_Q_monomer4_pos_accepted",
+    "VeriChemV3Reverse.theorem_T3_reverse_peel_complete",
+    "VeriChemV3Reverse.theorem_T3_reverse_closed_set_sound",
+    "VeriChemV3Reverse.runV3_metalSite_deg_le2_or_4",
+    "VeriChemV3Reverse.d22h_distinct_Q_witnesses",
+    "VeriChemV3Reverse.theorem_T3_post_exhaustion_walk_eliminable"
+  ]
+}

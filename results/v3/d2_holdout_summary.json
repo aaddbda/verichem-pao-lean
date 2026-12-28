@@ -1,0 +1,85 @@
+{
+  "seed": 20261228,
+  "rules_version": "v3.0-frozen",
+  "manifest_sha256": "84d5e06583085d094e3863719f306cd9bd7c0eb6b8084eb430d14e14dfd585a9",
+  "total_queries": 60,
+  "total_runs": 120,
+  "definitive_answers_total": 120,
+  "unknown_answers_total": 0,
+  "wrong_definitive_answers_total": 0,
+  "b1_completed": 60,
+  "b2_completed": 60,
+  "b2_certificates_verified_ok": 60,
+  "b2_vs_b1_all_expansions": {
+    "sum_B1": 230.0,
+    "sum_B2": 175.0,
+    "point_reduction": 0.23913,
+    "ci95_lo": 0.169999,
+    "ci95_hi": 0.325596
+  },
+  "b2_vs_b1_all_time_s": {
+    "sum_B1": 0.299646,
+    "sum_B2": 0.255596,
+    "point_reduction": 0.147007,
+    "ci95_lo": 0.017474,
+    "ci95_hi": 0.274866
+  },
+  "b2_vs_b1_wq_expansions": {
+    "sum_B1": 174.0,
+    "sum_B2": 155.0,
+    "point_reduction": 0.109195,
+    "ci95_lo": 0.024751,
+    "ci95_hi": 0.212507
+  },
+  "b2_vs_b1_by_regime": {
+    "M": {
+      "expansions": {
+        "sum_B1": 56.0,
+        "sum_B2": 20.0,
+        "point_reduction": 0.642857,
+        "ci95_lo": 0.591837,
+        "ci95_hi": 0.6875
+      },
+      "time_s": {
+        "sum_B1": 0.041147,
+        "sum_B2": 0.036886,
+        "point_reduction": 0.103556,
+        "ci95_lo": -0.237303,
+        "ci95_hi": 0.393483
+      }
+    },
+    "W": {
+      "expansions": {
+        "sum_B1": 98.0,
+        "sum_B2": 96.0,
+        "point_reduction": 0.020408,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.052632
+      },
+      "time_s": {
+        "sum_B1": 0.126091,
+        "sum_B2": 0.122253,
+        "point_reduction": 0.030438,
+        "ci95_lo": -0.093648,
+        "ci95_hi": 0.150648
+      }
+    },
+    "Q": {
+      "expansions": {
+        "sum_B1": 76.0,
+        "sum_B2": 59.0,
+        "point_reduction": 0.223684,
+        "ci95_lo": 0.028159,
+        "ci95_hi": 0.416693
+      },
+      "time_s": {
+        "sum_B1": 0.132408,
+        "sum_B2": 0.096457,
+        "point_reduction": 0.271517,
+        "ci95_lo": 0.043408,
+        "ci95_hi": 0.461098
+      }
+    }
+  },
+  "elapsed_s": 1.365
+}
