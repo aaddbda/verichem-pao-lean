@@ -3,6 +3,7 @@
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0%20(pure%20Std)-blue.svg)](https://github.com/leanprover/lean4)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-green.svg)](LICENSE)
 [![CI](https://github.com/aaddbda/verichem-pao-lean/actions/workflows/ci.yml/badge.svg)](https://github.com/aaddbda/verichem-pao-lean/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25717968.svg)](https://doi.org/10.5281/zenodo.25717968)
 
 Self-contained pure-`Std` **Lean 4.36.0** formalization, standalone certificate verifier, synthetic/literature benchmarks, and reproducibility archive for:
 
@@ -102,5 +103,7 @@ bash verify_v3.sh --paper
 ## Citation & License
 
 - Code, formalizations, and data are licensed under the **Apache License 2.0** (`LICENSE`).
-- See [`CITATION.cff`](CITATION.cff) for structured citation metadata (versioned Zenodo DOI to be linked upon `v1.0.0` archival).
+- See [`CITATION.cff`](CITATION.cff) for structured citation metadata.
+  - **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25717968`](https://doi.org/10.5281/zenodo.25717968)
+  - **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25717969`](https://doi.org/10.5281/zenodo.25717969)
 - Author: Wangchaohong Ke (`kewangchaohong@gmail.com`, ORCID: [0009-0005-2875-719X](https://orcid.org/0009-0005-2875-719X)), School of Chemistry and Molecular Engineering, East China University of Science and Technology (ECUST).

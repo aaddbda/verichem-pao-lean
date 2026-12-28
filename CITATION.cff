@@ -5,6 +5,15 @@ version: 1.0.0
 date-released: 2026-12-28
 license: Apache-2.0
 repository-code: "https://github.com/aaddbda/verichem-pao-lean"
+doi: 10.5281/zenodo.25717968
+url: "https://doi.org/10.5281/zenodo.25717968"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25717968"
+    description: "Zenodo Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25717969"
+    description: "Zenodo Version DOI (v1.0.0)"
 authors:
   - family-names: Ke
     given-names: Wangchaohong
